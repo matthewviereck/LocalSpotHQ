@@ -620,59 +620,6 @@
     "action_link": "https://kennettcollaborative.org/holidayvillagemarket/"
   },
   {
-    "id": "discovered_malvern_christmas_on_king_20261128",
-    "type": "event",
-    "title": "Christmas on King",
-    "venue_info": {
-      "name": "King Street & Burke Park, Malvern",
-      "location": {
-        "lat": 40.0361,
-        "lng": -75.5131
-      }
-    },
-    "raw_date_string": "Nov 28, 2026",
-    "attributes": {
-      "category": "Festival",
-      "vibes": [
-        "Outdoor",
-        "Family-Friendly",
-        "Holiday"
-      ],
-      "price": "Free",
-      "time": "12:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.malvern.org/Calendar.aspx?EID=576"
-  },
-  {
-    "id": "discovered_kf_raymond_amish_comic_20261128",
-    "type": "event",
-    "title": "Raymond the Amish Comic: No More Landlords Tour",
-    "venue_info": {
-      "name": "The Kennett Flash, Kennett Square",
-      "location": {
-        "lat": 39.8463,
-        "lng": -75.7116
-      }
-    },
-    "raw_date_string": "Nov 28, 2026",
-    "attributes": {
-      "category": "Comedy",
-      "vibes": [
-        "Indoor",
-        "BYOB"
-      ],
-      "price": "$20-$23",
-      "time": "8:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettflash.org/event/raymond-the-amish-comic-no-more-landlords-tour/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
     "id": "discovered_kf_tarkus_elp_20270116",
     "type": "event",
     "title": "Tarkus: A Tribute to Emerson, Lake and Palmer",
@@ -1187,34 +1134,6 @@
       "image": ""
     },
     "action_link": "https://midnightinthesquare.com/"
-  },
-  {
-    "id": "discovered_downingtown_tree_lighting_20261128",
-    "type": "event",
-    "title": "Downingtown Christmas Tree Lighting Ceremony",
-    "venue_info": {
-      "name": "Kerr Park, Downingtown",
-      "location": {
-        "lat": 40.0063,
-        "lng": -75.7017
-      }
-    },
-    "raw_date_string": "Nov 28, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Free",
-        "Outdoor",
-        "Holiday",
-        "Family Friendly"
-      ],
-      "price": "Free",
-      "time": "5:30 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.downingtown.org/Calendar.aspx?EID=1476"
   },
   {
     "id": "discovered_downingtown_log_house_santa_20261205",
@@ -1739,34 +1658,6 @@
       "image": ""
     },
     "action_link": "https://kennettbrewfest.com/winterfest"
-  },
-  {
-    "id": "discovered_light_up_upper_uwchlan_20261128",
-    "type": "event",
-    "title": "Light Up Upper Uwchlan: 10th Annual Township Tree Lighting",
-    "venue_info": {
-      "name": "Upland Farm Park, Chester Springs",
-      "location": {
-        "lat": 40.0858,
-        "lng": -75.6666
-      }
-    },
-    "raw_date_string": "Nov 28, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Free",
-        "Holiday",
-        "Family Friendly",
-        "Outdoor"
-      ],
-      "price": "Free",
-      "time": "4:00 PM - 6:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.upperuwchlan-pa.gov/Calendar.aspx?EID=2574"
   },
   {
     "id": "discovered_book_restoration_workshop_20270130",
@@ -2372,32 +2263,6 @@
     "action_link": "https://www.brandywinebattlefield.org/events/"
   },
   {
-    "id": "discovered_winterthur_holiday_nights_20261127",
-    "type": "event",
-    "title": "Holiday Nights at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Nov 27 - 28, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Evening"
-      ],
-      "price": "Ticketed",
-      "time": "5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/holiday-nights-5/"
-  },
-  {
     "id": "discovered_winterthur_holiday_nights_20261204",
     "type": "event",
     "title": "Holiday Nights at Winterthur",
@@ -2676,7 +2541,7 @@
         "Holiday"
       ],
       "price": "$13.50",
-      "time": "3:00 PM"
+      "time": "3:00 PM & 7:30 PM"
     },
     "media": {
       "image": ""
@@ -2972,33 +2837,6 @@
       "image": ""
     },
     "action_link": "https://historicsugartown.org/events/holiday-craft-market-2025-2/"
-  },
-  {
-    "id": "discovered_santa_on_the_firetruck_20261128",
-    "type": "event",
-    "title": "Santa on the Firetruck",
-    "venue_info": {
-      "name": "Downtown West Chester, West Chester",
-      "location": {
-        "lat": 39.9601,
-        "lng": -75.6055
-      }
-    },
-    "raw_date_string": "Nov 28, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Free",
-        "Outdoor",
-        "Holiday"
-      ],
-      "price": "Free",
-      "time": "3:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.greaterwestchester.com/santafiretruck.html"
   },
   {
     "id": "discovered_santa_on_the_firetruck_20261205",
@@ -3842,30 +3680,6 @@
     "action_link": "https://www.winterthur.org/calendar/the-perfect-pair-a-cider-and-cheese-tasting/"
   },
   {
-    "id": "discovered_ksq_small_business_saturday_20261128",
-    "type": "event",
-    "title": "Small Business Saturday in Kennett Square",
-    "venue_info": {
-      "name": "State Street, Kennett Square",
-      "location": {
-        "lat": 39.8465,
-        "lng": -75.7116
-      }
-    },
-    "raw_date_string": "Nov 28, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Shopping",
-        "Holiday"
-      ]
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettcollaborative.org/event/small-business-saturday/"
-  },
-  {
     "id": "discovered_apricity_holiday_market_20261213",
     "type": "event",
     "title": "Apricity Gardens Holiday Market",
@@ -4156,5 +3970,30 @@
       "image": ""
     },
     "action_link": "https://mycchc.org/calendar-events/saturday-crafternoons-holiday-activities-for-the-family/2026-12-12/"
+  },
+  {
+    "id": "discovered_enchanted_christmas_ball_20261220",
+    "type": "event",
+    "title": "Enchanted Christmas Ball at Beale Manor",
+    "venue_info": {
+      "name": "Beale Manor, Parkesburg",
+      "location": {
+        "lat": 39.957,
+        "lng": -75.918
+      }
+    },
+    "raw_date_string": "Dec 20, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Holiday",
+        "Family"
+      ],
+      "time": "11:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.mychesco.com/a/news/health-medical/family-medicine/storybook-characters-bring-christmas-ball-to-parkesburg/"
   }
 ]
