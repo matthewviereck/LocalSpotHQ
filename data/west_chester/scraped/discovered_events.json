@@ -26,58 +26,6 @@
     "action_link": "https://yellowsprings.org/events/ceramics-national/"
   },
   {
-    "id": "discovered_santa_s_express_20261127",
-    "type": "event",
-    "title": "Santa's Express",
-    "venue_info": {
-      "name": "West Chester Railroad, West Chester",
-      "location": {
-        "lat": 39.9591,
-        "lng": -75.5967
-      }
-    },
-    "raw_date_string": "Nov 27 - 29, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family Friendly",
-        "Holiday"
-      ],
-      "price": "",
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://wcrailroad.com/santas-express/"
-  },
-  {
-    "id": "discovered_keystone_breakers_and_cordelia_blue_20261129",
-    "type": "event",
-    "title": "Keystone Breakers and Cordelia Blue",
-    "venue_info": {
-      "name": "The Kennett Flash, Kennett Square",
-      "location": {
-        "lat": 39.847,
-        "lng": -75.713
-      }
-    },
-    "raw_date_string": "Nov 29, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "All Ages"
-      ],
-      "price": "$15-$23",
-      "time": "6:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettflash.org/event/keystone-breakers-and-cordelia-blue/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
     "id": "discovered_john_flynn_s_annual_holiday_20261203",
     "type": "event",
     "title": "John Flynn's Annual Holiday Concert",
@@ -488,32 +436,6 @@
       "image": ""
     },
     "action_link": "https://longwoodgardens.org/events-performances/events/longwood-christmas_1"
-  },
-  {
-    "id": "discovered_christmas_tree_train_20261129",
-    "type": "event",
-    "title": "Christmas Tree Train",
-    "venue_info": {
-      "name": "West Chester Railroad, West Chester",
-      "location": {
-        "lat": 39.9591,
-        "lng": -75.5967
-      }
-    },
-    "raw_date_string": "Nov 29, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family Friendly",
-        "Holiday"
-      ],
-      "price": "Ticket + tree ($90 at Wiggins)",
-      "time": "8:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://wcrailroad.com/christmas-tree-train/"
   },
   {
     "id": "discovered_christmas_tree_train_20261206",
@@ -955,31 +877,6 @@
       "image": ""
     },
     "action_link": "https://longwoodgardens.org/events-performances/events/garden-railway"
-  },
-  {
-    "id": "discovered_ahm_model_train_weekend_20261127",
-    "type": "event",
-    "title": "Model Train Weekend",
-    "venue_info": {
-      "name": "American Helicopter Museum, West Chester",
-      "location": {
-        "lat": 39.9787,
-        "lng": -75.5843
-      }
-    },
-    "raw_date_string": "Nov 27 - 29, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family Friendly"
-      ],
-      "price": "$15 adults, $14 seniors/children",
-      "time": "10:00 AM - 5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.helicoptermuseum.org/event-details/model-train-weekend-3"
   },
   {
     "id": "discovered_ahm_santafest_20261212",
@@ -2048,33 +1945,6 @@
     "action_link": "https://www.farmhousepeopleslight.com/santabrunch"
   },
   {
-    "id": "discovered_breakfast_with_the_trains_20261129",
-    "type": "event",
-    "title": "Breakfast with the Trains",
-    "venue_info": {
-      "name": "Brandywine Museum of Art, Chadds Ford",
-      "location": {
-        "lat": 39.8693,
-        "lng": -75.5933
-      }
-    },
-    "raw_date_string": "Nov 29, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Family-Friendly"
-      ],
-      "price": "$35 ($25 members)",
-      "time": "8:30 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.brandywine.org/museum/events/breakfast-trains-5"
-  },
-  {
     "id": "discovered_breakfast_with_the_trains_20261212",
     "type": "event",
     "title": "Breakfast with the Trains",
@@ -2154,34 +2024,6 @@
       "image": ""
     },
     "action_link": "https://www.winterthur.org/calendar/a-christmas-carol/"
-  },
-  {
-    "id": "discovered_chester_county_ballet_the_nutc_20261128",
-    "type": "event",
-    "title": "Chester County Ballet: The Nutcracker",
-    "venue_info": {
-      "name": "Villa Maria Academy, Malvern",
-      "location": {
-        "lat": 40.039,
-        "lng": -75.527
-      }
-    },
-    "raw_date_string": "Nov 28 - 29, 2026",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Holiday",
-        "Indoor",
-        "Family-Friendly",
-        "Dance"
-      ],
-      "price": "$18-$40",
-      "time": "12:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/arts-culture/chester-county-ballet-brings-the-nutcracker-to-malvern/"
   },
   {
     "id": "discovered_bookbinding_workshop_level_i_20270313",
