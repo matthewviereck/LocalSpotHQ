@@ -1,11 +1,38 @@
 [
   {
-    "title": "PECO work closes Copeland School Road in East Bradford on December weekdays",
-    "category": "Development",
-    "summary": "Daytime closures for utility restoration start Tuesday, Dec. 1 and cover 14 weekdays, with drivers detoured via Sunset Hollow Road, New Street, Business 322 and Route 30. Local access stays open.",
-    "date": "2026-11-28",
-    "loc": "Copeland School Road, East Bradford",
-    "link": "https://www.mychesco.com/a/news/traffic/east-bradford-drivers-face-a-frustrating-december-detour/",
+    "title": "Kennett Community Grocer is open on Cypress Street",
+    "category": "Now Open",
+    "summary": "The member-owned food co-op opened its doors at 629 E. Cypress St. after a donor preview, stocking goods from about 125 local producers under a farm-stop consignment model. A Rotary-backed cafe sits just inside the entrance.",
+    "date": "2026-12-01",
+    "loc": "629 E. Cypress St., Kennett Square",
+    "link": "https://www.dailylocal.com/2026/12/01/holliday-kennett-community-grocer-opens-its-doors-to-member-owners-and-the-public/",
+    "img": ""
+  },
+  {
+    "title": "Everything Downingtown helps return a wallet lost in England",
+    "category": "News",
+    "summary": "A shop owner in the Cotswolds town of Burford found a Downingtown man's wallet and tracked him down through the 30,000-member Everything Downingtown Facebook group. Members later named her an honorary Downingtowner.",
+    "date": "2026-12-01",
+    "loc": "Downingtown",
+    "link": "https://vista.today/2026/12/downingtown-man-lost-wallet-england/",
+    "img": ""
+  },
+  {
+    "title": "Santa rides a new float at Friday's West Chester Christmas Parade",
+    "category": "News",
+    "summary": "The Dec. 4 parade and courthouse tree lighting start at 6:30 p.m. with a redesigned Santa float, more than 85 parade units and eight competing high school bands, plus a nod to the 1777 Philadelphia Campaign's 250th. Downtown streets close from 4:30 to 10 p.m.",
+    "date": "2026-11-30",
+    "loc": "Downtown West Chester",
+    "link": "https://www.dailylocal.com/2026/11/30/santa-gets-a-makeover-for-west-chester-christmas-parade-and-tree-lighting-december-4th/",
+    "img": ""
+  },
+  {
+    "title": "Chester County is the only Philly suburb weighing a 2027 tax hike",
+    "category": "News",
+    "summary": "The proposed $782.2 million county budget would raise property taxes 5.29%, about $47 a year for the average owner, as state and federal grants shrink. Commissioners vote Dec. 16, and Commissioner Eric Roe plans an amendment to drop the increase.",
+    "date": "2026-11-29",
+    "loc": "Chester County Government, West Chester",
+    "link": "https://www.mychesco.com/a/news/government/chester-county-alone-among-philly-suburbs-weighs-tax-hike/",
     "img": ""
   },
   {
@@ -15,15 +42,6 @@
     "date": "2026-11-27",
     "loc": "U.S. 202 (West Chester Bypass), West Goshen",
     "link": "https://www.mychesco.com/a/news/traffic/u-s-202-drivers-face-a-brutal-stretch-of-overnight-delays/",
-    "img": ""
-  },
-  {
-    "title": "Two SS. Peter and Paul eighth graders win full Catholic high school scholarships",
-    "category": "News",
-    "summary": "Robert Eyre and Melanie Smith are among six Chester County students named 2027 Neumann Scholars by the Connelly Foundation, each award worth about $50,000 over four years. SS. Peter and Paul was the only county school with more than one winner.",
-    "date": "2026-11-27",
-    "loc": "SS. Peter and Paul School, West Chester",
-    "link": "https://www.mychesco.com/a/education/six-chester-county-students-win-full-high-school-scholarships/",
     "img": ""
   },
   {
@@ -87,15 +105,6 @@
     "date": "2026-11-23",
     "loc": "905 Westtown Road, West Goshen",
     "link": "https://www.inquirer.com/news/pennsylvania/west-goshen-demolition-forsythe-farm-20261123.html",
-    "img": ""
-  },
-  {
-    "title": "Hometown Christmas Parade returns Dec. 4 with more marching bands",
-    "category": "News",
-    "summary": "The chamber's parade steps off at 7 p.m. Friday, Dec. 4, after a 6:30 p.m. lighting of the 28-foot tree at the Historic Chester County Courthouse. Organizers added marching bands this year, and float competitions return.",
-    "date": "2026-11-19",
-    "loc": "High and Market streets, West Chester",
-    "link": "https://vista.today/2026/11/chester-county-christmas-parades-2026/",
     "img": ""
   }
 ]
