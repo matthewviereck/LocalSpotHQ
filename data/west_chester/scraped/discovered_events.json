@@ -2549,33 +2549,6 @@
     "action_link": "https://www.wcupa.edu/campusCalendar/default.aspx?event=1402361290"
   },
   {
-    "id": "discovered_wcu_statesmen_steel_band_20261130",
-    "type": "event",
-    "title": "WCU Statesmen & Steel Band: A Tribute to Sonny Rollins",
-    "venue_info": {
-      "name": "Madeleine Wing Adler Theatre, West Chester",
-      "location": {
-        "lat": 39.9481,
-        "lng": -75.6018
-      }
-    },
-    "raw_date_string": "Nov 30, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "Free",
-        "Jazz"
-      ],
-      "price": "Free",
-      "time": "7:30 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.wcupa.edu/campusCalendar/default.aspx?event=1401586933"
-  },
-  {
     "id": "discovered_wcu_wind_ensemble_20261206",
     "type": "event",
     "title": "WCU Wind Ensemble Concert: Midwest Clinic Preview",
