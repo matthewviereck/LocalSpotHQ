@@ -1659,5 +1659,130 @@
       "image": ""
     },
     "action_link": "https://souljoels.com/shop/tickets/salsadecember/"
+  },
+  {
+    "id": "discovered_steel_river_miracle_34th_w1_20261204",
+    "type": "event",
+    "title": "Miracle on 34th Street – Steel River Playhouse (Opening Weekend)",
+    "venue_info": {
+      "name": "Steel River Playhouse, 245 E High St, Pottstown",
+      "location": {
+        "lat": 40.2454,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 4-6, 2026",
+    "attributes": {
+      "category": "Theater",
+      "time": "Fri-Sat 7:30 PM / Sun 2:00 PM",
+      "vibes": [
+        "Musical Theater",
+        "Holiday Show",
+        "Family Friendly",
+        "Classic Story",
+        "Pottstown",
+        "Indoor",
+        "Community Theater"
+      ],
+      "price": "$54"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.steelriver.org"
+  },
+  {
+    "id": "discovered_steel_river_miracle_34th_w2_20261211",
+    "type": "event",
+    "title": "Miracle on 34th Street – Steel River Playhouse (Second Weekend)",
+    "venue_info": {
+      "name": "Steel River Playhouse, 245 E High St, Pottstown",
+      "location": {
+        "lat": 40.2454,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 11-13, 2026",
+    "attributes": {
+      "category": "Theater",
+      "time": "Fri-Sat 7:30 PM / Sun 2:00 PM",
+      "vibes": [
+        "Musical Theater",
+        "Holiday Show",
+        "Family Friendly",
+        "Classic Story",
+        "Pottstown",
+        "Indoor",
+        "Community Theater"
+      ],
+      "price": "$54"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.steelriver.org"
+  },
+  {
+    "id": "discovered_steel_river_miracle_34th_w3_20261218",
+    "type": "event",
+    "title": "Miracle on 34th Street – Steel River Playhouse (Closing Weekend)",
+    "venue_info": {
+      "name": "Steel River Playhouse, 245 E High St, Pottstown",
+      "location": {
+        "lat": 40.2454,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 18-20, 2026",
+    "attributes": {
+      "category": "Theater",
+      "time": "Fri-Sat 7:30 PM / Sun 2:00 PM",
+      "vibes": [
+        "Musical Theater",
+        "Holiday Show",
+        "Family Friendly",
+        "Classic Story",
+        "Pottstown",
+        "Indoor",
+        "Community Theater"
+      ],
+      "price": "$54"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.steelriver.org"
+  },
+  {
+    "id": "discovered_bunchafunk_rivet_pottstown_20261212",
+    "type": "event",
+    "title": "Bunchafunk Live at Rivet – 9-Piece Funk & Soul Dance Band",
+    "venue_info": {
+      "name": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
+      "location": {
+        "lat": 40.2454,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 12, 2026 8:00 PM",
+    "attributes": {
+      "category": "Live Music",
+      "time": "8:00 PM (Doors 7:00 PM)",
+      "vibes": [
+        "Funk",
+        "Soul",
+        "Jazz",
+        "Dance Music",
+        "Live Band",
+        "All Ages",
+        "Pottstown",
+        "Saturday Night"
+      ],
+      "price": "$12 advance / $15 door"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventbrite.com/e/bunchafunk-live-at-rivet-tickets-1963676223445"
   }
 ]
