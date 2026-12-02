@@ -3810,5 +3810,31 @@
       "image": ""
     },
     "action_link": "https://www.mychesco.com/a/news/health-medical/family-medicine/storybook-characters-bring-christmas-ball-to-parkesburg/"
+  },
+  {
+    "id": "discovered_glen_eagle_snowflake_stroll_20261205",
+    "type": "event",
+    "title": "Snowflake Stroll at Glen Eagle Square",
+    "venue_info": {
+      "name": "Glen Eagle Square, Glen Mills",
+      "location": {
+        "lat": 39.8957,
+        "lng": -75.5398
+      }
+    },
+    "raw_date_string": "Dec 5, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Family Friendly"
+      ],
+      "price": "Free",
+      "time": "1:00 PM - 5:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.mychesco.com/a/news/regional/glen-eagle-square-welcomes-santa-and-families-for-snowflake-stroll/"
   }
 ]
