@@ -1,5 +1,23 @@
 [
   {
+    "title": "Dublin Brewing Company aims for a Dec. 11 grand opening in Downingtown",
+    "category": "Opening Soon",
+    "summary": "After more than four years of permitting and construction delays, owner and Dublin native Brendan FitzGerald is targeting Dec. 11 to open his Irish-style brewpub. The 6,500-square-foot space has a brewhouse, kitchen, taproom and event room.",
+    "date": "2026-12-02",
+    "loc": "137 Wallace Ave, Downingtown",
+    "link": "https://vista.today/2026/12/dublin-brewing-company-grand-opening/",
+    "img": ""
+  },
+  {
+    "title": "WCU's 105th Holiday Program adds a second show on Dec. 5",
+    "category": "News",
+    "summary": "After years of sellouts, the Wells School of Music will stage its annual holiday concert twice on Saturday, Dec. 5, at 3 and 7:30 p.m. in Asplundh Concert Hall. Tickets are $13.50 and the orchestras, jazz ensemble and choirs all take part.",
+    "date": "2026-12-02",
+    "loc": "Asplundh Concert Hall, 700 S. High St, West Chester",
+    "link": "https://vista.today/2026/12/west-chester-university-holiday-concert-2026/",
+    "img": ""
+  },
+  {
     "title": "Kennett Community Grocer is open on Cypress Street",
     "category": "Now Open",
     "summary": "The member-owned food co-op opened its doors at 629 E. Cypress St. after a donor preview, stocking goods from about 125 local producers under a farm-stop consignment model. A Rotary-backed cafe sits just inside the entrance.",
@@ -18,6 +36,15 @@
     "img": ""
   },
   {
+    "title": "WCU's Dr. Tammy James wins PASSHE's Keeper of the Flame Award",
+    "category": "News",
+    "summary": "The state university system honored the West Chester University public health professor and student-retention leader, who oversees the school's new One Stop Student Support Center. She founded the COMPASS retention program in 2019.",
+    "date": "2026-12-01",
+    "loc": "West Chester University, West Chester",
+    "link": "https://vista.today/2026/12/wcu-tammy-james-keeper-of-the-flame-award/",
+    "img": ""
+  },
+  {
     "title": "Santa rides a new float at Friday's West Chester Christmas Parade",
     "category": "News",
     "summary": "The Dec. 4 parade and courthouse tree lighting start at 6:30 p.m. with a redesigned Santa float, more than 85 parade units and eight competing high school bands, plus a nod to the 1777 Philadelphia Campaign's 250th. Downtown streets close from 4:30 to 10 p.m.",
@@ -33,6 +60,15 @@
     "date": "2026-11-29",
     "loc": "Chester County Government, West Chester",
     "link": "https://www.mychesco.com/a/news/government/chester-county-alone-among-philly-suburbs-weighs-tax-hike/",
+    "img": ""
+  },
+  {
+    "title": "Daytime lane closures on West Miner Street through Dec. 31",
+    "category": "Development",
+    "summary": "Utility installation work is closing lanes on West Miner Street between South Wayne Avenue and Potter Alley during the day through the end of the year.",
+    "date": "2026-11-28",
+    "loc": "W. Miner St, West Chester",
+    "link": "https://patch.com/pennsylvania/westchester/patch-am-west-miner-street-utility-work-brings-daytime-lane-cl-nodx",
     "img": ""
   },
   {
@@ -87,24 +123,6 @@
     "date": "2026-11-24",
     "loc": "Routes 30 and 100, Exton",
     "link": "https://vista.today/2026/11/exton-mall-redevelopment-ruling/",
-    "img": ""
-  },
-  {
-    "title": "West Chester kicks off holiday shopping weekends with deals and free parking",
-    "category": "News",
-    "summary": "Starting Black Friday, most of the borough's 180 independent shops and restaurants offer 20 to 30 percent discounts and spend-and-save deals under more than 100,000 lights. Street parking is free Nov. 27 to 29, and carolers roam the shopping district.",
-    "date": "2026-11-24",
-    "loc": "Downtown West Chester",
-    "link": "https://vista.today/2026/11/west-chester-shop-small-lights-up/",
-    "img": ""
-  },
-  {
-    "title": "Judge pauses demolition of West Goshen's Forsythe Farm if residents post $25,000",
-    "category": "Development",
-    "summary": "A Commonwealth Court judge halted the teardown of the vacant fieldstone farmhouse at 905 Westtown Road while Save Forsythe Farm appeals, but only if the group files a $25,000 bond by Nov. 30. Supporters had raised just over $7,000 as of Monday.",
-    "date": "2026-11-23",
-    "loc": "905 Westtown Road, West Goshen",
-    "link": "https://www.inquirer.com/news/pennsylvania/west-goshen-demolition-forsythe-farm-20261123.html",
     "img": ""
   }
 ]
