@@ -2,9 +2,9 @@
   {
     "id": "discovered_first_friday_december_holiday_20261204",
     "type": "event",
-    "title": "Phoenixville First Friday – Holiday Edition & Tree Lighting",
+    "title": "Phoenixville First Friday \u2013 Holiday Edition & Tree Lighting",
     "venue_info": {
-      "name": "Downtown Phoenixville – Bridge & Main Streets",
+      "name": "Downtown Phoenixville \u2013 Bridge & Main Streets",
       "location": {
         "lat": 40.1304,
         "lng": -75.5155
@@ -33,9 +33,9 @@
   {
     "id": "discovered_celtic_christmas_sunnybrook_20261220",
     "type": "event",
-    "title": "Celtic Christmas Experience – Live at SunnyBrook Ballroom",
+    "title": "Celtic Christmas Experience \u2013 Live at SunnyBrook Ballroom",
     "venue_info": {
-      "name": "SoulJoel's at SunnyBrook – SunnyBrook Ballroom, Pottstown",
+      "name": "SoulJoel's at SunnyBrook \u2013 SunnyBrook Ballroom, Pottstown",
       "location": {
         "lat": 40.2451,
         "lng": -75.6496
@@ -66,7 +66,7 @@
     "type": "event",
     "title": "New Year's Eve at SunnyBrook Ballroom w/ The Uptown Band",
     "venue_info": {
-      "name": "SoulJoel's at SunnyBrook – SunnyBrook Ballroom, Pottstown",
+      "name": "SoulJoel's at SunnyBrook \u2013 SunnyBrook Ballroom, Pottstown",
       "location": {
         "lat": 40.2451,
         "lng": -75.6496
@@ -95,7 +95,7 @@
   {
     "id": "discovered_wood_brothers_colonial_20261209",
     "type": "event",
-    "title": "The Wood Brothers with Tyler Ramsey – Live at Colonial Theatre",
+    "title": "The Wood Brothers with Tyler Ramsey \u2013 Live at Colonial Theatre",
     "venue_info": {
       "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
       "location": {
@@ -125,7 +125,7 @@
   {
     "id": "discovered_tab_benoit_bonerama_colonial_20261216",
     "type": "event",
-    "title": "Tab Benoit with Bonerama – Soul of the Swamp Tour",
+    "title": "Tab Benoit with Bonerama \u2013 Soul of the Swamp Tour",
     "venue_info": {
       "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
       "location": {
@@ -155,7 +155,7 @@
   {
     "id": "discovered_rachael_vilray_colonial_20261211",
     "type": "event",
-    "title": "Rachael & Vilray – Live at Colonial Theatre",
+    "title": "Rachael & Vilray \u2013 Live at Colonial Theatre",
     "venue_info": {
       "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
       "location": {
@@ -216,7 +216,7 @@
   {
     "id": "discovered_forge_twas_night_20261204",
     "type": "event",
-    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas – Forge Theatre",
+    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas \u2013 Forge Theatre",
     "venue_info": {
       "name": "Forge Theatre, 241 First Avenue, Phoenixville",
       "location": {
@@ -248,7 +248,7 @@
   {
     "id": "discovered_forge_twas_night_20261205",
     "type": "event",
-    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas – Forge Theatre",
+    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas \u2013 Forge Theatre",
     "venue_info": {
       "name": "Forge Theatre, 241 First Avenue, Phoenixville",
       "location": {
@@ -280,7 +280,7 @@
   {
     "id": "discovered_forge_twas_night_20261206",
     "type": "event",
-    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas – Forge Theatre (Matinee)",
+    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas \u2013 Forge Theatre (Matinee)",
     "venue_info": {
       "name": "Forge Theatre, 241 First Avenue, Phoenixville",
       "location": {
@@ -312,7 +312,7 @@
   {
     "id": "discovered_forge_twas_night_20261211",
     "type": "event",
-    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas – Forge Theatre",
+    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas \u2013 Forge Theatre",
     "venue_info": {
       "name": "Forge Theatre, 241 First Avenue, Phoenixville",
       "location": {
@@ -344,7 +344,7 @@
   {
     "id": "discovered_forge_twas_night_20261212",
     "type": "event",
-    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas – Forge Theatre",
+    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas \u2013 Forge Theatre",
     "venue_info": {
       "name": "Forge Theatre, 241 First Avenue, Phoenixville",
       "location": {
@@ -376,7 +376,7 @@
   {
     "id": "discovered_forge_twas_night_20261213",
     "type": "event",
-    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas – Forge Theatre (Matinee)",
+    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas \u2013 Forge Theatre (Matinee)",
     "venue_info": {
       "name": "Forge Theatre, 241 First Avenue, Phoenixville",
       "location": {
@@ -440,7 +440,7 @@
   {
     "id": "discovered_joe_derosa_home_holidays2_colonial_20261219",
     "type": "event",
-    "title": "Joe DeRosa: Home for the Holidays 2 – Lost in Phoenixville",
+    "title": "Joe DeRosa: Home for the Holidays 2 \u2013 Lost in Phoenixville",
     "venue_info": {
       "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
       "location": {
@@ -469,7 +469,7 @@
   {
     "id": "discovered_philly_show_sports_cards_oaks_20261211",
     "type": "event",
-    "title": "The Philly Show – Sports Card & Memorabilia Show",
+    "title": "The Philly Show \u2013 Sports Card & Memorabilia Show",
     "venue_info": {
       "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
       "location": {
@@ -480,7 +480,7 @@
     "raw_date_string": "Dec 11-13, 2026",
     "attributes": {
       "category": "Community Event",
-      "time": "Fri 1–8 PM / Sat–Sun 9:30 AM",
+      "time": "Fri 1\u20138 PM / Sat\u2013Sun 9:30 AM",
       "vibes": [
         "Sports Cards",
         "Memorabilia",
@@ -597,7 +597,7 @@
   {
     "id": "discovered_anthony_green_east_coast_winters_20261217",
     "type": "event",
-    "title": "Anthony Green – East Coast Winters '26 at Colonial Theatre",
+    "title": "Anthony Green \u2013 East Coast Winters '26 at Colonial Theatre",
     "venue_info": {
       "name": "The Colonial Theatre",
       "location": {
@@ -621,36 +621,6 @@
       "image": ""
     },
     "action_link": "https://thecolonialtheatre.com/events/live-music"
-  },
-  {
-    "id": "discovered_christmas_vacation_bingo_souljoels_20261202",
-    "type": "event",
-    "title": "Christmas Vacation Themed Bingo Night at SoulJoel's",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 2, 2026 7:00 PM",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Holiday Movie",
-        "Bingo",
-        "Christmas Vacation",
-        "Wednesday Night",
-        "Pottstown",
-        "Holiday Fun",
-        "Interactive"
-      ],
-      "price": "$10"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.eventticketscenter.com/christmas-vacation-themed-bingo-pottstown-12-02-2026/8094988/t"
   },
   {
     "id": "discovered_elf_themed_bingo_souljoels_20261216",
@@ -715,7 +685,7 @@
   {
     "id": "discovered_stone_cold_jackal_souljoels_20261205",
     "type": "event",
-    "title": "Stone Cold & The Jackal – Live Comedy at SoulJoel's",
+    "title": "Stone Cold & The Jackal \u2013 Live Comedy at SoulJoel's",
     "venue_info": {
       "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
       "location": {
@@ -745,7 +715,7 @@
   {
     "id": "discovered_oaks_gun_show_20261218",
     "type": "event",
-    "title": "Oaks Gun Show – Eagle Shows at Greater Philadelphia Expo Center",
+    "title": "Oaks Gun Show \u2013 Eagle Shows at Greater Philadelphia Expo Center",
     "venue_info": {
       "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
       "location": {
@@ -756,7 +726,7 @@
     "raw_date_string": "Dec 18-20, 2026",
     "attributes": {
       "category": "Community Event",
-      "time": "Fri 1–7 PM / Sat 9 AM–5 PM / Sun 9 AM–4 PM",
+      "time": "Fri 1\u20137 PM / Sat 9 AM\u20135 PM / Sun 9 AM\u20134 PM",
       "vibes": [
         "Gun Show",
         "Firearms",
@@ -775,7 +745,7 @@
   {
     "id": "discovered_phoenixville_christmas_spectacular_20261205",
     "type": "event",
-    "title": "The Phoenixville Christmas Spectacular – Feet First Dance at Colonial Theatre",
+    "title": "The Phoenixville Christmas Spectacular \u2013 Feet First Dance at Colonial Theatre",
     "venue_info": {
       "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
       "location": {
@@ -806,7 +776,7 @@
   {
     "id": "discovered_oaks_christmas_market_20261205",
     "type": "event",
-    "title": "Oaks Christmas Market – 3rd Annual Holiday Gift Show",
+    "title": "Oaks Christmas Market \u2013 3rd Annual Holiday Gift Show",
     "venue_info": {
       "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
       "location": {
@@ -817,7 +787,7 @@
     "raw_date_string": "Dec 5-6, 2026",
     "attributes": {
       "category": "Festival",
-      "time": "Sat 9 AM–6 PM / Sun 9 AM–3 PM",
+      "time": "Sat 9 AM\u20136 PM / Sun 9 AM\u20133 PM",
       "vibes": [
         "Holiday Market",
         "Craft Fair",
@@ -839,7 +809,7 @@
   {
     "id": "discovered_ursinus_sounds_season_20261204",
     "type": "event",
-    "title": "Ursinus College: Wind & String Ensembles – Sounds of the Season",
+    "title": "Ursinus College: Wind & String Ensembles \u2013 Sounds of the Season",
     "venue_info": {
       "name": "Lenfest Theater, Ursinus College, Collegeville",
       "location": {
@@ -902,7 +872,7 @@
   {
     "id": "discovered_elf_themed_bingo_souljoels_20261217",
     "type": "event",
-    "title": "Elf Themed Bingo Night at SoulJoel's – Thursday Showing",
+    "title": "Elf Themed Bingo Night at SoulJoel's \u2013 Thursday Showing",
     "venue_info": {
       "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
       "location": {
@@ -932,7 +902,7 @@
   {
     "id": "discovered_wonderful_life_radio_play_colonial_20261210",
     "type": "event",
-    "title": "It's a Wonderful Life: The Radio Play – The Colonial Theatre",
+    "title": "It's a Wonderful Life: The Radio Play \u2013 The Colonial Theatre",
     "venue_info": {
       "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
       "location": {
@@ -963,7 +933,7 @@
   {
     "id": "discovered_start_making_sense_colonial_20261226",
     "type": "event",
-    "title": "Start Making Sense – Talking Heads Tribute at Colonial Theatre",
+    "title": "Start Making Sense \u2013 Talking Heads Tribute at Colonial Theatre",
     "venue_info": {
       "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
       "location": {
@@ -1023,7 +993,7 @@
   {
     "id": "discovered_die_hard_film_colonial_20261223",
     "type": "event",
-    "title": "Die Hard – Holiday Film Series Finale at Colonial Theatre",
+    "title": "Die Hard \u2013 Holiday Film Series Finale at Colonial Theatre",
     "venue_info": {
       "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
       "location": {
@@ -1085,7 +1055,7 @@
   {
     "id": "discovered_historic_trappe_candlelight_sat_20261205",
     "type": "event",
-    "title": "Historic Trappe Candlelight Tour – Evening at the Muhlenberg House",
+    "title": "Historic Trappe Candlelight Tour \u2013 Evening at the Muhlenberg House",
     "venue_info": {
       "name": "Muhlenberg House, Historic Trappe, 201 W Main St, Trappe",
       "location": {
@@ -1096,7 +1066,7 @@
     "raw_date_string": "December 5, 2026 3:00 PM",
     "attributes": {
       "category": "Community Event",
-      "time": "3:00 PM – 9:00 PM",
+      "time": "3:00 PM \u2013 9:00 PM",
       "vibes": [
         "Historic Site",
         "Candlelight Tour",
@@ -1116,7 +1086,7 @@
   {
     "id": "discovered_historic_trappe_candlelight_sun_20261206",
     "type": "event",
-    "title": "Historic Trappe Candlelight Tour – Sunday Afternoon at the Muhlenberg House",
+    "title": "Historic Trappe Candlelight Tour \u2013 Sunday Afternoon at the Muhlenberg House",
     "venue_info": {
       "name": "Muhlenberg House, Historic Trappe, 201 W Main St, Trappe",
       "location": {
@@ -1127,7 +1097,7 @@
     "raw_date_string": "December 6, 2026 12:00 PM",
     "attributes": {
       "category": "Community Event",
-      "time": "12:00 PM – 4:00 PM",
+      "time": "12:00 PM \u2013 4:00 PM",
       "vibes": [
         "Historic Site",
         "Candlelight Tour",
@@ -1147,7 +1117,7 @@
   {
     "id": "discovered_indenhofen_holiday_open_house_20261205",
     "type": "event",
-    "title": "IndenHofen Farmstead Holiday Open House – Skippack Historical Society",
+    "title": "IndenHofen Farmstead Holiday Open House \u2013 Skippack Historical Society",
     "venue_info": {
       "name": "IndenHofen Farmstead / Skippack Historical Society, Skippack Pike & Evansburg Rd, Skippack",
       "location": {
@@ -1190,7 +1160,7 @@
     "raw_date_string": "December 5, 2026 4:00 PM",
     "attributes": {
       "category": "Community Event",
-      "time": "4:00 PM – 8:00 PM",
+      "time": "4:00 PM \u2013 8:00 PM",
       "vibes": [
         "Annual Tradition",
         "Holiday",
@@ -1202,7 +1172,7 @@
         "Phoenixville",
         "Family Friendly"
       ],
-      "price": "$30–$35"
+      "price": "$30\u2013$35"
     },
     "media": {
       "image": ""
@@ -1223,7 +1193,7 @@
     "raw_date_string": "December 11, 2026 5:00 PM",
     "attributes": {
       "category": "Community Event",
-      "time": "5:00 PM – 8:00 PM (timed entry slots: 5–6:30 PM or 6:30–8 PM)",
+      "time": "5:00 PM \u2013 8:00 PM (timed entry slots: 5\u20136:30 PM or 6:30\u20138 PM)",
       "vibes": [
         "Holiday Lights",
         "Outdoor",
@@ -1254,7 +1224,7 @@
     "raw_date_string": "December 12, 2026 5:00 PM",
     "attributes": {
       "category": "Community Event",
-      "time": "5:00 PM – 8:00 PM (timed entry slots: 5–6:30 PM or 6:30–8 PM)",
+      "time": "5:00 PM \u2013 8:00 PM (timed entry slots: 5\u20136:30 PM or 6:30\u20138 PM)",
       "vibes": [
         "Holiday Lights",
         "Outdoor",
@@ -1274,7 +1244,7 @@
   {
     "id": "discovered_weihnachtsmarkt_trappe_20261127",
     "type": "event",
-    "title": "Historic Trappe Weihnachtsmarkt – Pennsylvania German Christmas Market",
+    "title": "Historic Trappe Weihnachtsmarkt \u2013 Pennsylvania German Christmas Market",
     "venue_info": {
       "name": "Muhlenberg House, Historic Trappe, 201 W Main St, Trappe",
       "location": {
@@ -1285,7 +1255,7 @@
     "raw_date_string": "Nov 27-29 & Dec 4-6, 2026",
     "attributes": {
       "category": "Festival",
-      "time": "Fri-Sat 10 AM–4 PM / Sun 12–4 PM",
+      "time": "Fri-Sat 10 AM\u20134 PM / Sun 12\u20134 PM",
       "vibes": [
         "German Christmas Market",
         "Artisan Vendors",
@@ -1304,41 +1274,9 @@
     "action_link": "https://historictrappe.org/christmas/"
   },
   {
-    "id": "discovered_trappe_tree_lighting_20261202",
-    "type": "event",
-    "title": "Historic Trappe Tree Lighting Ceremony at Speaker's House",
-    "venue_info": {
-      "name": "Speaker's House, Historic Trappe, Trappe",
-      "location": {
-        "lat": 40.1976,
-        "lng": -75.4779
-      }
-    },
-    "raw_date_string": "December 2, 2026 6:30 PM",
-    "attributes": {
-      "category": "Community Event",
-      "time": "6:30 PM",
-      "vibes": [
-        "Free",
-        "Family Friendly",
-        "Tree Lighting",
-        "Holiday",
-        "Historic Site",
-        "Trappe",
-        "Evening Event",
-        "Annual"
-      ],
-      "price": "Free"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://historictrappe.org/christmas/"
-  },
-  {
     "id": "discovered_valley_forge_march_in_20261219",
     "type": "event",
-    "title": "March In to Valley Forge – 249th Anniversary Commemoration",
+    "title": "March In to Valley Forge \u2013 249th Anniversary Commemoration",
     "venue_info": {
       "name": "Valley Forge National Historical Park, 1400 N Outer Line Dr, King of Prussia",
       "location": {
@@ -1349,7 +1287,7 @@
     "raw_date_string": "December 19, 2026 11:00 AM",
     "attributes": {
       "category": "Community Event",
-      "time": "11:00 AM – 3:00 PM",
+      "time": "11:00 AM \u2013 3:00 PM",
       "vibes": [
         "History",
         "Revolutionary War",
@@ -1370,7 +1308,7 @@
   {
     "id": "discovered_grinch_film_colonial_20261212",
     "type": "event",
-    "title": "How the Grinch Stole Christmas (2000) – Holiday Film at Colonial Theatre",
+    "title": "How the Grinch Stole Christmas (2000) \u2013 Holiday Film at Colonial Theatre",
     "venue_info": {
       "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
       "location": {
@@ -1400,7 +1338,7 @@
   {
     "id": "discovered_ally_piper_holiday_souljoels_20261205",
     "type": "event",
-    "title": "Ally The Piper – Holiday Session Acoustic Tour",
+    "title": "Ally The Piper \u2013 Holiday Session Acoustic Tour",
     "venue_info": {
       "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
       "location": {
@@ -1459,7 +1397,7 @@
   {
     "id": "discovered_girls_night_out_live_souljoels_20261210",
     "type": "event",
-    "title": "Australia's Girls Night Out Live – Wild Nights 2026 World Tour",
+    "title": "Australia's Girls Night Out Live \u2013 Wild Nights 2026 World Tour",
     "venue_info": {
       "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
       "location": {
@@ -1517,7 +1455,7 @@
   {
     "id": "discovered_ben_bailey_early_souljoels_20261212",
     "type": "event",
-    "title": "Ben Bailey – Live Comedy at SoulJoel's (Early Show)",
+    "title": "Ben Bailey \u2013 Live Comedy at SoulJoel's (Early Show)",
     "venue_info": {
       "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
       "location": {
@@ -1546,7 +1484,7 @@
   {
     "id": "discovered_ben_bailey_late_souljoels_20261212",
     "type": "event",
-    "title": "Ben Bailey – Live Comedy at SoulJoel's (Late Show)",
+    "title": "Ben Bailey \u2013 Live Comedy at SoulJoel's (Late Show)",
     "venue_info": {
       "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
       "location": {
@@ -1604,7 +1542,7 @@
   {
     "id": "discovered_philly_watch_show_christmas_oaks_20261218",
     "type": "event",
-    "title": "Philadelphia Watch Show – Christmas Edition",
+    "title": "Philadelphia Watch Show \u2013 Christmas Edition",
     "venue_info": {
       "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
       "location": {
@@ -1663,7 +1601,7 @@
   {
     "id": "discovered_steel_river_miracle_34th_w1_20261204",
     "type": "event",
-    "title": "Miracle on 34th Street – Steel River Playhouse (Opening Weekend)",
+    "title": "Miracle on 34th Street \u2013 Steel River Playhouse (Opening Weekend)",
     "venue_info": {
       "name": "Steel River Playhouse, 245 E High St, Pottstown",
       "location": {
@@ -1694,7 +1632,7 @@
   {
     "id": "discovered_steel_river_miracle_34th_w2_20261211",
     "type": "event",
-    "title": "Miracle on 34th Street – Steel River Playhouse (Second Weekend)",
+    "title": "Miracle on 34th Street \u2013 Steel River Playhouse (Second Weekend)",
     "venue_info": {
       "name": "Steel River Playhouse, 245 E High St, Pottstown",
       "location": {
@@ -1725,7 +1663,7 @@
   {
     "id": "discovered_steel_river_miracle_34th_w3_20261218",
     "type": "event",
-    "title": "Miracle on 34th Street – Steel River Playhouse (Closing Weekend)",
+    "title": "Miracle on 34th Street \u2013 Steel River Playhouse (Closing Weekend)",
     "venue_info": {
       "name": "Steel River Playhouse, 245 E High St, Pottstown",
       "location": {
@@ -1756,7 +1694,7 @@
   {
     "id": "discovered_bunchafunk_rivet_pottstown_20261212",
     "type": "event",
-    "title": "Bunchafunk Live at Rivet – 9-Piece Funk & Soul Dance Band",
+    "title": "Bunchafunk Live at Rivet \u2013 9-Piece Funk & Soul Dance Band",
     "venue_info": {
       "name": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
       "location": {
@@ -1784,5 +1722,100 @@
       "image": ""
     },
     "action_link": "https://www.eventbrite.com/e/bunchafunk-live-at-rivet-tickets-1963676223445"
+  },
+  {
+    "id": "discovered_ryerss_farm_holiday_open_house_20261205",
+    "type": "event",
+    "title": "Ryerss Farm Holiday Open House \u2013 Santa, Horses & Hot Cocoa",
+    "venue_info": {
+      "name": "Ryerss Farm for Aged Equines, 1710 Ridge Rd, Pottstown",
+      "location": {
+        "lat": 40.2454,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 5, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "time": "12:00 PM \u2013 3:00 PM",
+      "vibes": [
+        "Free",
+        "Family Friendly",
+        "Horses",
+        "Santa",
+        "Hot Chocolate",
+        "Giving Tree",
+        "Outdoor",
+        "Pottstown",
+        "Holiday"
+      ],
+      "price": "Free (donations welcome)"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.ryerssfarm.org/events/holiday-open-house-2026"
+  },
+  {
+    "id": "discovered_sunnybrook_holiday_village_20261219",
+    "type": "event",
+    "title": "2nd Annual Holiday Village Inside SunnyBrook Ballroom",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 19, 2026",
+    "attributes": {
+      "category": "Festival",
+      "time": "11:00 AM \u2013 4:00 PM",
+      "vibes": [
+        "Free",
+        "Holiday Market",
+        "Family Friendly",
+        "Indoor",
+        "Pottstown",
+        "Vendors",
+        "Annual"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/upcoming-events/"
+  },
+  {
+    "id": "discovered_high_noon_colonial_20270123",
+    "type": "event",
+    "title": "High Noon: A Tribute to Lynyrd Skynyrd & Southern Rock",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "January 23, 2027 8:00 PM",
+    "attributes": {
+      "category": "Live Music",
+      "time": "8:00 PM",
+      "vibes": [
+        "Lynyrd Skynyrd Tribute",
+        "Southern Rock",
+        "Classic Rock",
+        "Live Band",
+        "Indoor",
+        "Phoenixville",
+        "Saturday Night"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/events/live-music/high-noon/"
   }
 ]
