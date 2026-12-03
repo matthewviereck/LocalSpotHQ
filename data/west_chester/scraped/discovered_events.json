@@ -1711,31 +1711,6 @@
     "action_link": "https://www.peopleslight.org/whats-on/events/2026/from-seed-to-blossom/"
   },
   {
-    "id": "discovered_polar_express_pajama_night_20261202",
-    "type": "event",
-    "title": "\"The Polar Express\" Read-Aloud Pajama Night",
-    "venue_info": {
-      "name": "Brandywine Museum of Art, Chadds Ford",
-      "location": {
-        "lat": 39.8696,
-        "lng": -75.5928
-      }
-    },
-    "raw_date_string": "Dec 2, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family",
-        "Holiday"
-      ],
-      "price": ""
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.brandywine.org/museum/events/polar-express-read-aloud-pajama-night-5"
-  },
-  {
     "id": "discovered_polar_express_pajama_night_20261211",
     "type": "event",
     "title": "\"The Polar Express\" Read-Aloud Pajama Night",
@@ -3704,33 +3679,6 @@
       "image": ""
     },
     "action_link": "https://historicsugartown.org/events/bookbinding-workshop-level-ii/2027-03-27/"
-  },
-  {
-    "id": "discovered_cchc_lights_on_20261202",
-    "type": "event",
-    "title": "Season of Lights: Lights On!",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9619,
-        "lng": -75.6047
-      }
-    },
-    "raw_date_string": "Dec 2, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Family Friendly",
-        "Indoor"
-      ],
-      "price": "$10 adults; $7 seniors; $5 children",
-      "time": "5:00 PM - 7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://mycchc.org/calendar-events/season-of-lights-lights-on-3/"
   },
   {
     "id": "discovered_cchc_crafternoon_tin_punching_20261205",
