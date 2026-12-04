@@ -183,37 +183,6 @@
     "action_link": "https://thecolonialtheatre.com/events/live-music/rachael-vilray/"
   },
   {
-    "id": "discovered_ana_gasteyer_sugar_booze_colonial_20261203",
-    "type": "event",
-    "title": "Ana Gasteyer: Sugar & Booze Holiday Spectacular",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "December 3, 2026 8:00 PM",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Saturday Night Live Alum",
-        "Holiday Show",
-        "Broadway",
-        "Comedy",
-        "Holiday Music",
-        "Live Performance",
-        "Indoor",
-        "Phoenixville"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/live-theatre/ana-gasteyer-sugar-booze-holiday-spectacular/"
-  },
-  {
     "id": "discovered_forge_twas_night_20261204",
     "type": "event",
     "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas \u2013 Forge Theatre",
@@ -1817,5 +1786,128 @@
       "image": ""
     },
     "action_link": "https://thecolonialtheatre.com/events/live-music/high-noon/"
+  },
+  {
+    "id": "discovered_jj_ratigan_jingle_mingle_20261205",
+    "type": "event",
+    "title": "Jingle Mingle – JJ Ratigan Brewing Holiday Night",
+    "venue_info": {
+      "name": "JJ Ratigan Brewing, 227 East High St, Pottstown",
+      "location": {
+        "lat": 40.2454,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 5, 2026 9:00 PM",
+    "attributes": {
+      "category": "Community Event",
+      "time": "9:00 PM – 1:00 AM",
+      "vibes": [
+        "Ugly Sweater Contest",
+        "Live Music",
+        "Bingo",
+        "Drink Specials",
+        "Holiday Night Out",
+        "Pottstown"
+      ],
+      "price": "Free RSVP"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.exploretock.com/jj-ratigan-brewing-pottstown/event/631174"
+  },
+  {
+    "id": "discovered_tell_me_lies_colonial_20270115",
+    "type": "event",
+    "title": "Tell Me Lies – A Celebration of Fleetwood Mac",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "January 15, 2027 8:00 PM",
+    "attributes": {
+      "category": "Live Music",
+      "time": "8:00 PM",
+      "vibes": [
+        "Fleetwood Mac Tribute",
+        "Classic Rock",
+        "Live Band",
+        "Indoor",
+        "Phoenixville",
+        "Friday Night"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/events/live-music/"
+  },
+  {
+    "id": "discovered_page4_gaming_expo_20270114",
+    "type": "event",
+    "title": "Philadelphia Area Gaming Expo (PAGE 4)",
+    "venue_info": {
+      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
+      "location": {
+        "lat": 40.1325,
+        "lng": -75.4699
+      }
+    },
+    "raw_date_string": "Jan 14-17, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "time": "Thu–Sun all day",
+      "vibes": [
+        "Tabletop Games",
+        "Board Games",
+        "RPG",
+        "Gaming Convention",
+        "Family Friendly",
+        "Oaks",
+        "Indoor"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://tabletop.events/conventions/philadelphia-area-gaming-expo-page-4"
+  },
+  {
+    "id": "discovered_chocolate_wine_whiskey_oaks_20270123",
+    "type": "event",
+    "title": "Philly Chocolate, Wine & Whiskey Festival 2027",
+    "venue_info": {
+      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
+      "location": {
+        "lat": 40.1325,
+        "lng": -75.4699
+      }
+    },
+    "raw_date_string": "January 23, 2027 11:30 AM",
+    "attributes": {
+      "category": "Food & Drink",
+      "time": "11:30 AM – 9:00 PM",
+      "vibes": [
+        "21+",
+        "Chocolate Tasting",
+        "Wine Tasting",
+        "Whiskey Tasting",
+        "Craft Beer",
+        "Indoor",
+        "Oaks",
+        "Annual"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventeny.com/events/philly-chocolate-wine-whiskey-festival-2027-28125"
   }
 ]
