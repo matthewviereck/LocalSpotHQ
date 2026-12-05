@@ -2756,33 +2756,6 @@
     "action_link": "https://www.wcpubliclibrary.org/holidayhometour"
   },
   {
-    "id": "discovered_immaculata_carol_night_20261204",
-    "type": "event",
-    "title": "The 105th Celebration of Carol Night at Immaculata",
-    "venue_info": {
-      "name": "Immaculata University Rotunda (Villa Maria Hall), Malvern",
-      "location": {
-        "lat": 40.0343,
-        "lng": -75.557
-      }
-    },
-    "raw_date_string": "Dec 4, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Free",
-        "Holiday",
-        "Choral"
-      ],
-      "price": "Free",
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.immaculata.edu/event/the-105th-celebration-of-carol-night/"
-  },
-  {
     "id": "discovered_brc_pictures_with_santa_20261205",
     "type": "event",
     "title": "Pictures with Santa and His Animals",
@@ -3496,32 +3469,6 @@
     "action_link": "https://www.mychesco.com/a/entertainment/family-fun/hundreds-of-lights-will-transform-springton-manor-farm/"
   },
   {
-    "id": "discovered_kennett_flash_encore_20261204",
-    "type": "event",
-    "title": "The Kennett Flash Encore 2026 (Fundraiser)",
-    "venue_info": {
-      "name": "The Kennett Flash, Kennett Square",
-      "location": {
-        "lat": 39.847,
-        "lng": -75.713
-      }
-    },
-    "raw_date_string": "Dec 4, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Fundraiser",
-        "Indoor"
-      ],
-      "price": "$52.50-$102.50",
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettflash.org/event/the-kennett-flash-encore-2026/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
     "id": "discovered_brandywine_ice_rink_20261218",
     "type": "event",
     "title": "Brandywine Ice Rink",
@@ -3756,5 +3703,57 @@
       "image": ""
     },
     "action_link": "https://easttown.org/Calendar.aspx?EID=5463"
+  },
+  {
+    "id": "discovered_gingerbread_display_20261205",
+    "type": "event",
+    "title": "Gingerbread Creation Display and Competition",
+    "venue_info": {
+      "name": "Chester County Welcome Center, Historic Courthouse, West Chester",
+      "location": {
+        "lat": 39.9599,
+        "lng": -75.6052
+      }
+    },
+    "raw_date_string": "Dec 5 - Jan 4, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Holiday"
+      ],
+      "price": "Free",
+      "time": "Mon-Sat 10 AM - 4 PM, Sun noon - 4 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.mychesco.com/a/entertainment/gingerbread-creations-bring-sweet-holiday-fun-to-west-chester/"
+  },
+  {
+    "id": "discovered_borowski_december_20261206",
+    "type": "event",
+    "title": "Michael Borowski Performs George Winston's \"December\"",
+    "venue_info": {
+      "name": "St. Matthew's Lutheran Church, Chester Springs",
+      "location": {
+        "lat": 40.0937,
+        "lng": -75.6338
+      }
+    },
+    "raw_date_string": "Dec 6, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Free",
+        "Holiday"
+      ],
+      "price": "Free",
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.mychesco.com/a/entertainment/music/george-winstons-december-comes-to-life-in-chester-springs/"
   }
 ]
