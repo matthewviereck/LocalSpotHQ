@@ -1,14 +1,5 @@
 [
   {
-    "title": "Eagleview's Holiday Spectacular and tree lighting is this afternoon",
-    "category": "News",
-    "summary": "The free town center celebration runs 2 to 5 p.m. Saturday, Dec. 5, with ice carving, cookie decorating, Santa photos and live music, ending with the tree lighting at 4:50 p.m.",
-    "date": "2026-12-05",
-    "loc": "Eagleview Town Center, Exton",
-    "link": "https://vista.today/2026/12/eagleview-holiday-spectacular-tree-lighting-2026/",
-    "img": ""
-  },
-  {
     "title": "Vanguard names Sara Devereux its next chief investment officer",
     "category": "News",
     "summary": "The Malvern firm's head of fixed income takes over investment management from Gregory Davis on Jan. 1, 2027, overseeing about 850 investment professionals. Davis stays on as president.",
@@ -33,6 +24,15 @@
     "date": "2026-12-05",
     "loc": "Brandywine Museum of Art, Chadds Ford",
     "link": "https://www.mychesco.com/a/entertainment/family-fun/brandywine-museum-opens-ice-rink-with-a-day-of-winter-festivities/",
+    "img": ""
+  },
+  {
+    "title": "Trulieve moves its medical dispensary to Route 100 in Exton",
+    "category": "Now Open",
+    "summary": "The relocated medical marijuana dispensary is already serving patients at 801 N. Pottstown Pike, with a ribbon-cutting grand opening set for Friday, Dec. 11.",
+    "date": "2026-12-05",
+    "loc": "801 N. Pottstown Pike, Exton",
+    "link": "https://www.mychesco.com/a/news/business/trulieve-expands-medical-marijuana-access-with-exton-move/",
     "img": ""
   },
   {
@@ -72,6 +72,15 @@
     "img": ""
   },
   {
+    "title": "WCU sends off 1,114 winter graduates in four ceremonies Dec. 11-12",
+    "category": "News",
+    "summary": "West Chester University holds winter commencement at Hollinger Field House on Friday evening and Saturday, Dec. 11-12, for 838 undergraduates and 276 graduate students. Tickets are required, ceremonies are livestreamed, and the Sharpless and New Street garages park free.",
+    "date": "2026-12-04",
+    "loc": "Hollinger Field House, West Chester University",
+    "link": "https://www.mychesco.com/a/education/colleges-universities/wcu/west-chester-university-prepares-for-1114-winter-graduates/",
+    "img": ""
+  },
+  {
     "title": "Two Church Farm School seniors named QuestBridge finalists",
     "category": "News",
     "summary": "Alston Phipps and Nolan Gomez are now in the running for full four-year scholarships to leading colleges through the national QuestBridge match.",
@@ -96,6 +105,15 @@
     "date": "2026-12-03",
     "loc": "Downtown West Chester",
     "link": "https://vista.today/2026/12/chester-county-holiday-pop-up-bars/",
+    "img": ""
+  },
+  {
+    "title": "More than 30 gingerbread entries are on display at the Historic Courthouse",
+    "category": "News",
+    "summary": "The Chester County Welcome Center's second gingerbread competition is up at 21 W. Market St., with free public voting through Dec. 22 and winners named Dec. 23. The center also collects Toys for Tots donations through Dec. 10.",
+    "date": "2026-12-03",
+    "loc": "Historic Courthouse, 21 W. Market St., West Chester",
+    "link": "https://www.mychesco.com/a/entertainment/gingerbread-creations-bring-sweet-holiday-fun-to-west-chester/",
     "img": ""
   },
   {
@@ -126,39 +144,12 @@
     "img": ""
   },
   {
-    "title": "WCU's 105th Holiday Program adds a second show on Dec. 5",
-    "category": "News",
-    "summary": "After years of sellouts, the Wells School of Music will stage its annual holiday concert twice on Saturday, Dec. 5, at 3 and 7:30 p.m. in Asplundh Concert Hall. Tickets are $13.50 and the orchestras, jazz ensemble and choirs all take part.",
-    "date": "2026-12-02",
-    "loc": "Asplundh Concert Hall, 700 S. High St, West Chester",
-    "link": "https://vista.today/2026/12/west-chester-university-holiday-concert-2026/",
-    "img": ""
-  },
-  {
     "title": "Residents post $25,000 to keep Forsythe Farm standing during appeal",
     "category": "Development",
     "summary": "Save Forsythe Farm raised more than $26,000 in about two weeks and delivered the court-required check Monday, pausing demolition of the West Goshen farmhouse while it appeals. The group is now raising $35,000 for legal costs.",
     "date": "2026-12-01",
     "loc": "905 Westtown Road, West Goshen",
     "link": "https://www.inquirer.com/news/pennsylvania/forsythe-farm-west-goshen-20261201.html",
-    "img": ""
-  },
-  {
-    "title": "Chester County is the only Philly suburb weighing a 2027 tax hike",
-    "category": "News",
-    "summary": "The proposed $782.2 million county budget would raise property taxes 5.29%, about $47 a year for the average owner, as state and federal grants shrink. Commissioners vote Dec. 16, and Commissioner Eric Roe plans an amendment to drop the increase.",
-    "date": "2026-11-29",
-    "loc": "Chester County Government, West Chester",
-    "link": "https://www.mychesco.com/a/news/government/chester-county-alone-among-philly-suburbs-weighs-tax-hike/",
-    "img": ""
-  },
-  {
-    "title": "Overnight lane closures coming to northbound Route 202 starting Dec. 8",
-    "category": "News",
-    "summary": "PennDOT plans nearly two weeks of overnight lane restrictions on the northbound West Chester Bypass for bridge repairs in West Whiteland, East Goshen and West Goshen. Drivers should expect backups and allow extra time.",
-    "date": "2026-11-27",
-    "loc": "U.S. 202 (West Chester Bypass), West Goshen",
-    "link": "https://www.mychesco.com/a/news/traffic/u-s-202-drivers-face-a-brutal-stretch-of-overnight-delays/",
     "img": ""
   }
 ]
