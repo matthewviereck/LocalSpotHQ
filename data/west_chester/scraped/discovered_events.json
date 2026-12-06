@@ -26,59 +26,6 @@
     "action_link": "https://yellowsprings.org/events/ceramics-national/"
   },
   {
-    "id": "discovered_coatesville_christmas_parade_20261205",
-    "type": "event",
-    "title": "Coatesville Christmas Parade",
-    "venue_info": {
-      "name": "Gateway Park, Coatesville",
-      "location": {
-        "lat": 39.9829,
-        "lng": -75.8241
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Free",
-        "Outdoor",
-        "Family Friendly",
-        "Holiday"
-      ],
-      "price": "Free"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://coatesvillechristmasparade.com/"
-  },
-  {
-    "id": "discovered_goodnight_moonshine_featuring_molly_of_20261205",
-    "type": "event",
-    "title": "Goodnight Moonshine featuring Molly of Red Molly",
-    "venue_info": {
-      "name": "The Kennett Flash, Kennett Square",
-      "location": {
-        "lat": 39.847,
-        "lng": -75.713
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "All Ages"
-      ],
-      "price": "$25-$28",
-      "time": "8:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettflash.org/event/goodnight-moonshine-featuring-molly-of-red-molly-2/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
     "id": "discovered_santa_s_express_20261205",
     "type": "event",
     "title": "Santa's Express",
@@ -879,33 +826,6 @@
     "action_link": "https://www.helicoptermuseum.org/event-details/santafest-1"
   },
   {
-    "id": "discovered_jingle_run_20261205",
-    "type": "event",
-    "title": "Jingle Run 5K & Family Walk",
-    "venue_info": {
-      "name": "Downtown West Chester, West Chester",
-      "location": {
-        "lat": 39.9598,
-        "lng": -75.6046
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Sports",
-      "vibes": [
-        "Outdoor",
-        "Family",
-        "Fundraiser"
-      ],
-      "price": "$40",
-      "time": "9:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://runsignup.com/Race/PA/WestChester/jinglecarecenterfoundationrun2026"
-  },
-  {
     "id": "discovered_barley_best_christmas_pageant_20261204",
     "type": "event",
     "title": "The Best Christmas Pageant Ever (Barley Sheaf Players)",
@@ -1007,33 +927,6 @@
     "action_link": "https://midnightinthesquare.com/"
   },
   {
-    "id": "discovered_downingtown_log_house_santa_20261205",
-    "type": "event",
-    "title": "Log House Santa at Kerr Park",
-    "venue_info": {
-      "name": "Kerr Park, Downingtown",
-      "location": {
-        "lat": 40.0063,
-        "lng": -75.7017
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Free",
-        "Holiday",
-        "Family Friendly"
-      ],
-      "price": "Free",
-      "time": "10:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.downingtown.org/Calendar.aspx?EID=1485"
-  },
-  {
     "id": "discovered_downingtown_christmas_parade_20261212",
     "type": "event",
     "title": "Downingtown Good Neighbor Christmas Parade",
@@ -1111,32 +1004,6 @@
       "image": ""
     },
     "action_link": "https://brandywine.org/trains"
-  },
-  {
-    "id": "discovered_wild_wreath_workshop_rushton_20261205",
-    "type": "event",
-    "title": "Wild Wreath Workshop at Rushton Conservation Center",
-    "venue_info": {
-      "name": "Rushton Conservation Center, Newtown Square",
-      "location": {
-        "lat": 39.987,
-        "lng": -75.466
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Holiday",
-        "Workshop",
-        "Nature"
-      ],
-      "time": "10:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://wctrust.org/events/the-healing-harvest-fire-cider-workshop-3-3/?occurrence=2026-12-05"
   },
   {
     "id": "discovered_holiday_pops_immaculata_20261211",
@@ -2026,32 +1893,6 @@
     "action_link": "https://www.brandywinebattlefield.org/events/"
   },
   {
-    "id": "discovered_winterthur_holiday_nights_20261204",
-    "type": "event",
-    "title": "Holiday Nights at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 4 - 5, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Evening"
-      ],
-      "price": "Ticketed",
-      "time": "5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/holiday-nights-8/"
-  },
-  {
     "id": "discovered_longwood_nye_20261231",
     "type": "event",
     "title": "New Year's Eve at Longwood Gardens",
@@ -2286,32 +2127,6 @@
     "action_link": "https://kennettflash.org/event/the-hoppin-john-orchestra-mardi-gras-show-3/kennett-flash/kennett-square-pennsylvania/"
   },
   {
-    "id": "discovered_wcu_holiday_program_105_20261205",
-    "type": "event",
-    "title": "WCU 105th Annual Holiday Program",
-    "venue_info": {
-      "name": "Emilie K. Asplundh Concert Hall, West Chester",
-      "location": {
-        "lat": 39.95,
-        "lng": -75.599
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "Holiday"
-      ],
-      "price": "$13.50",
-      "time": "3:00 PM & 7:30 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.wcupa.edu/campusCalendar/default.aspx?event=1402589741"
-  },
-  {
     "id": "discovered_wc_photos_santa_concert_20261212",
     "type": "event",
     "title": "Photos with Santa & Free Holiday Concert",
@@ -2521,60 +2336,6 @@
     "action_link": "https://www.mychesco.com/a/entertainment/arts-culture/salt-brings-disneys-newsies-to-chester-springs-for-the-holidays/"
   },
   {
-    "id": "discovered_sugartown_holiday_craft_market_20261205",
-    "type": "event",
-    "title": "Historic Sugartown Holiday Craft Market",
-    "venue_info": {
-      "name": "Historic Sugartown, Malvern",
-      "location": {
-        "lat": 40.0284,
-        "lng": -75.5344
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Holiday",
-        "Outdoor",
-        "Family Friendly"
-      ],
-      "price": "$10 adults; children free",
-      "time": "12:00 PM - 4:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://historicsugartown.org/events/holiday-craft-market-2025-2/"
-  },
-  {
-    "id": "discovered_santa_on_the_firetruck_20261205",
-    "type": "event",
-    "title": "Santa on the Firetruck",
-    "venue_info": {
-      "name": "Downtown West Chester, West Chester",
-      "location": {
-        "lat": 39.9601,
-        "lng": -75.6055
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Free",
-        "Outdoor",
-        "Holiday"
-      ],
-      "price": "Free",
-      "time": "3:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.greaterwestchester.com/santafiretruck.html"
-  },
-  {
     "id": "discovered_santa_on_the_firetruck_20261219",
     "type": "event",
     "title": "Santa on the Firetruck",
@@ -2727,60 +2488,6 @@
       "image": ""
     },
     "action_link": "https://bvsymphony.org/event/masterworks-3-concert/"
-  },
-  {
-    "id": "discovered_wcpl_holiday_home_tour_20261205",
-    "type": "event",
-    "title": "West Chester Public Library Holiday Home Tour",
-    "venue_info": {
-      "name": "West Chester Public Library, West Chester",
-      "location": {
-        "lat": 39.964,
-        "lng": -75.603
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Holiday",
-        "Historic",
-        "Tour"
-      ],
-      "price": "$45 advance, $55 day of",
-      "time": "10:00 AM - 3:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.wcpubliclibrary.org/holidayhometour"
-  },
-  {
-    "id": "discovered_brc_pictures_with_santa_20261205",
-    "type": "event",
-    "title": "Pictures with Santa and His Animals",
-    "venue_info": {
-      "name": "Myrick Conservation Center (Brandywine Red Clay Alliance), West Chester",
-      "location": {
-        "lat": 39.9056,
-        "lng": -75.6823
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Outdoor",
-        "Animals"
-      ],
-      "price": "$10 members / $20 non-members",
-      "time": "12:00 PM - 2:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://brandywineredclay.org/event/pictures-with-santa-and-his-animals/"
   },
   {
     "id": "discovered_esherick_winter_solstice_20261221",
@@ -2941,33 +2648,6 @@
     "action_link": "https://mycchc.org/calendar-events/exhibition-tour-whose-revolution/2026-12-19/"
   },
   {
-    "id": "discovered_arc_holiday_fun_fest_20261205",
-    "type": "event",
-    "title": "The Arc of Chester County Holiday Fun Fest",
-    "venue_info": {
-      "name": "The Arc of Chester County, West Chester",
-      "location": {
-        "lat": 39.9815,
-        "lng": -75.5668
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Inclusive",
-        "Indoor"
-      ],
-      "price": "$8 kids / $12 adults / $40 family",
-      "time": "9:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/family-fun/the-arc-of-chester-county-brings-inclusive-holiday-fun-to-chester-county/"
-  },
-  {
     "id": "discovered_bryn_mawr_rehab_art_exhibition_20261108",
     "type": "event",
     "title": "Bryn Mawr Rehab Art Ability Exhibition and Sale",
@@ -3021,32 +2701,6 @@
     "action_link": "https://kennettflash.org/event/nina-camps-heather-mae/kennett-flash/kennett-square-pennsylvania/"
   },
   {
-    "id": "discovered_brandywine_singers_vivaldi_gloria_20261205",
-    "type": "event",
-    "title": "The Brandywine Singers: Vivaldi Gloria and Other Holiday Favorites",
-    "venue_info": {
-      "name": "Church of the Holy Trinity, West Chester",
-      "location": {
-        "lat": 39.9573,
-        "lng": -75.6037
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Holiday",
-        "Classical"
-      ],
-      "price": "$25",
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/music/brandywine-singers-bring-vivaldis-gloria-to-west-chester/"
-  },
-  {
     "id": "discovered_drumroll_please_launch_party_20261211",
     "type": "event",
     "title": "Drumroll Please Project Launch Party: Benefit Concert for Coatesville VA Veterans",
@@ -3071,33 +2725,6 @@
       "image": ""
     },
     "action_link": "https://www.drumrollpleaseproject.org/launch"
-  },
-  {
-    "id": "discovered_cchc_holiday_history_stroll_20261205",
-    "type": "event",
-    "title": "Holiday History Stroll",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9619,
-        "lng": -75.6047
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Outdoor",
-        "History",
-        "Holiday"
-      ],
-      "price": "$20",
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-05/1/"
   },
   {
     "id": "discovered_cchc_holiday_history_stroll_20261206",
@@ -3547,33 +3174,6 @@
     "action_link": "https://historicsugartown.org/events/bookbinding-workshop-level-ii/2027-03-27/"
   },
   {
-    "id": "discovered_cchc_crafternoon_tin_punching_20261205",
-    "type": "event",
-    "title": "Crafternoons: Holiday Tin Punching",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9619,
-        "lng": -75.6047
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Family Friendly",
-        "Crafts"
-      ],
-      "price": "Free with admission",
-      "time": "12:00 PM - 4:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://mycchc.org/calendar-events/saturday-crafternoons-holiday-activities-for-the-family/2026-12-05/"
-  },
-  {
     "id": "discovered_cchc_crafternoon_cookies_lanterns_20261212",
     "type": "event",
     "title": "Crafternoons: Cookie Decorating & Paper Lanterns",
@@ -3624,32 +3224,6 @@
       "image": ""
     },
     "action_link": "https://www.mychesco.com/a/news/health-medical/family-medicine/storybook-characters-bring-christmas-ball-to-parkesburg/"
-  },
-  {
-    "id": "discovered_glen_eagle_snowflake_stroll_20261205",
-    "type": "event",
-    "title": "Snowflake Stroll at Glen Eagle Square",
-    "venue_info": {
-      "name": "Glen Eagle Square, Glen Mills",
-      "location": {
-        "lat": 39.8957,
-        "lng": -75.5398
-      }
-    },
-    "raw_date_string": "Dec 5, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Free",
-        "Family Friendly"
-      ],
-      "price": "Free",
-      "time": "1:00 PM - 5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/news/regional/glen-eagle-square-welcomes-santa-and-families-for-snowflake-stroll/"
   },
   {
     "id": "discovered_jenkins_winter_luminary_nights_20261211",
@@ -3755,5 +3329,32 @@
       "image": ""
     },
     "action_link": "https://www.mychesco.com/a/entertainment/music/george-winstons-december-comes-to-life-in-chester-springs/"
+  },
+  {
+    "id": "discovered_west_goshen_winter_wonderlights_20261206",
+    "type": "event",
+    "title": "West Goshen Winter Wonderlights",
+    "venue_info": {
+      "name": "West Goshen Community Park, West Chester",
+      "location": {
+        "lat": 39.9789,
+        "lng": -75.5689
+      }
+    },
+    "raw_date_string": "Dec 6 - 31, 2026",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free",
+        "Outdoor",
+        "Family-Friendly"
+      ],
+      "price": "Free",
+      "time": "Sunset - 9:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.westgoshen.org/m/newsflash/home/detail/967"
   }
 ]
