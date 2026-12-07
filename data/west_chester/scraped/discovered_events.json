@@ -26,32 +26,6 @@
     "action_link": "https://yellowsprings.org/events/ceramics-national/"
   },
   {
-    "id": "discovered_santa_s_express_20261205",
-    "type": "event",
-    "title": "Santa's Express",
-    "venue_info": {
-      "name": "West Chester Railroad, West Chester",
-      "location": {
-        "lat": 39.9591,
-        "lng": -75.5967
-      }
-    },
-    "raw_date_string": "Dec 5 - 6, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family Friendly",
-        "Holiday"
-      ],
-      "price": "",
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://wcrailroad.com/santas-express/"
-  },
-  {
     "id": "discovered_flight_nights_holiday_hijinks_20261209",
     "type": "event",
     "title": "Flight Nights: Holiday Hijinks",
@@ -359,32 +333,6 @@
     "action_link": "https://longwoodgardens.org/events-performances/events/longwood-christmas_1"
   },
   {
-    "id": "discovered_christmas_tree_train_20261206",
-    "type": "event",
-    "title": "Christmas Tree Train",
-    "venue_info": {
-      "name": "West Chester Railroad, West Chester",
-      "location": {
-        "lat": 39.9591,
-        "lng": -75.5967
-      }
-    },
-    "raw_date_string": "Dec 6, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family Friendly",
-        "Holiday"
-      ],
-      "price": "Ticket + tree ($90 at Wiggins)",
-      "time": "8:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://wcrailroad.com/christmas-tree-train/"
-  },
-  {
     "id": "discovered_christmas_tree_train_20261213",
     "type": "event",
     "title": "Christmas Tree Train",
@@ -409,32 +357,6 @@
       "image": ""
     },
     "action_link": "https://wcrailroad.com/christmas-tree-train/"
-  },
-  {
-    "id": "discovered_ksq_holiday_village_market_20261205",
-    "type": "event",
-    "title": "Kennett Square Holiday Village Market",
-    "venue_info": {
-      "name": "The Creamery of Kennett Square, Kennett Square",
-      "location": {
-        "lat": 39.8437,
-        "lng": -75.7138
-      }
-    },
-    "raw_date_string": "Dec 5 - 6, 2026",
-    "attributes": {
-      "category": "Festival",
-      "vibes": [
-        "Outdoor",
-        "Shopping",
-        "Family Friendly"
-      ],
-      "time": "11:00 AM - 5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettcollaborative.org/holidayvillagemarket/"
   },
   {
     "id": "discovered_ksq_holiday_village_market_20261212",
@@ -565,87 +487,6 @@
       "image": ""
     },
     "action_link": "https://www.brandywine.org/museum/events/sensory-friendly-evening-brandywine-railroad-2"
-  },
-  {
-    "id": "discovered_hibernia_candlelight_tours_20261204",
-    "type": "event",
-    "title": "Hibernia Mansion Candlelight Tours: Sights + Sounds of the Holidays",
-    "venue_info": {
-      "name": "Hibernia County Park, Coatesville",
-      "location": {
-        "lat": 40.021,
-        "lng": -75.847
-      }
-    },
-    "raw_date_string": "Dec 4 - 6, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Historic",
-        "Holiday",
-        "Family-Friendly"
-      ],
-      "price": "$10 adults, $5 kids 6-10 (cash only)",
-      "time": "5:30 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.chesco.org/5454/Hibernia-Mansion-Candlelight-Tours"
-  },
-  {
-    "id": "discovered_cccg_holiday_craft_fair_20261205",
-    "type": "event",
-    "title": "Chester County Craft Guild Holiday Fine Craft Fair",
-    "venue_info": {
-      "name": "Ludwigs Corner Fire Hall, Chester Springs",
-      "location": {
-        "lat": 40.1033,
-        "lng": -75.7023
-      }
-    },
-    "raw_date_string": "Dec 5 - 6, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Indoor",
-        "Shopping",
-        "Holiday"
-      ],
-      "price": "$5",
-      "time": "10:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://chestercountycraftguild.org/event/2026-holiday-fine-craft-fair/"
-  },
-  {
-    "id": "discovered_bvs_historic_holiday_concert_20261206",
-    "type": "event",
-    "title": "Brandywine Valley Symphony: Historic Holiday Concert with BVS Brass Quintet",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9622,
-        "lng": -75.6049
-      }
-    },
-    "raw_date_string": "Dec 6, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Family-Friendly"
-      ],
-      "price": "$36",
-      "time": "3:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://bvsymphony.org/event/historic-holiday-concert/"
   },
   {
     "id": "discovered_ccchoral_winter_holiday_concert_20261212",
@@ -1575,33 +1416,6 @@
     "action_link": "https://kennettflash.org/event/kid-charlemagne-tribute-to-steely-dan/kennett-flash/kennett-square-pennsylvania/"
   },
   {
-    "id": "discovered_immaculata_symphony_christmas_20261206",
-    "type": "event",
-    "title": "Immaculata Symphony Christmas Concert",
-    "venue_info": {
-      "name": "Immaculata University Alumnae Hall, Malvern",
-      "location": {
-        "lat": 40.0343,
-        "lng": -75.557
-      }
-    },
-    "raw_date_string": "Dec 6, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Family-Friendly"
-      ],
-      "price": "$10",
-      "time": "3:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://immaculatasymphony.org/event/christmas-concert-3/"
-  },
-  {
     "id": "discovered_immaculata_symphony_youth_conc_20270221",
     "type": "event",
     "title": "Immaculata Symphony Youth Concert: Film Music Favorites",
@@ -1785,33 +1599,6 @@
       "image": ""
     },
     "action_link": "https://www.brandywine.org/museum/events/breakfast-trains-7"
-  },
-  {
-    "id": "discovered_a_christmas_carol_at_winterthu_20261204",
-    "type": "event",
-    "title": "A Christmas Carol at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 4 - 6, 2026",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Holiday",
-        "Indoor",
-        "Family-Friendly"
-      ],
-      "price": "$25 performance only",
-      "time": "6:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/a-christmas-carol/"
   },
   {
     "id": "discovered_bookbinding_workshop_level_i_20270313",
@@ -2258,32 +2045,6 @@
     "action_link": "https://www.winterthur.org/calendar/holiday-nights-5/"
   },
   {
-    "id": "discovered_wcu_wind_ensemble_20261206",
-    "type": "event",
-    "title": "WCU Wind Ensemble Concert: Midwest Clinic Preview",
-    "venue_info": {
-      "name": "Madeleine Wing Adler Theatre, West Chester",
-      "location": {
-        "lat": 39.9481,
-        "lng": -75.6018
-      }
-    },
-    "raw_date_string": "Dec 6, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "Free"
-      ],
-      "price": "Free",
-      "time": "3:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.wcupa.edu/campusCalendar/default.aspx?event=1402829872"
-  },
-  {
     "id": "discovered_cchc_season_of_lights_20261202",
     "type": "event",
     "title": "Season of Lights at the Chester County History Center",
@@ -2727,33 +2488,6 @@
     "action_link": "https://www.drumrollpleaseproject.org/launch"
   },
   {
-    "id": "discovered_cchc_holiday_history_stroll_20261206",
-    "type": "event",
-    "title": "Holiday History Stroll",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9619,
-        "lng": -75.6047
-      }
-    },
-    "raw_date_string": "Dec 6, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Outdoor",
-        "History",
-        "Holiday"
-      ],
-      "price": "$20",
-      "time": "1:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-06/"
-  },
-  {
     "id": "discovered_cchc_holiday_history_stroll_20261213",
     "type": "event",
     "title": "Holiday History Stroll",
@@ -2883,32 +2617,6 @@
       "image": ""
     },
     "action_link": "https://www.winterthur.org/calendar/brunch-with-santa-17/"
-  },
-  {
-    "id": "discovered_jenkins_wreath_workshop_20261205",
-    "type": "event",
-    "title": "Holiday Greens Wreath Workshop at Jenkins Arboretum",
-    "venue_info": {
-      "name": "Jenkins Arboretum & Garden, Devon",
-      "location": {
-        "lat": 40.0597,
-        "lng": -75.4358
-      }
-    },
-    "raw_date_string": "Dec 5 - 6, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Workshop",
-        "Holiday"
-      ],
-      "price": "$65 ($55 members)",
-      "time": "10:00 AM - 12:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/lifestyle/holidays/create-your-own-holiday-wreath-at-jenkins-arboretum-in-devon/"
   },
   {
     "id": "discovered_kennett_menorah_lighting_20261210",
@@ -3252,33 +2960,6 @@
     "action_link": "https://www.jenkinsarboretum.org/luminary/"
   },
   {
-    "id": "discovered_berwyn_tree_lighting_20261206",
-    "type": "event",
-    "title": "Annual Berwyn Tree Lighting",
-    "venue_info": {
-      "name": "Berwyn Train Station, Berwyn",
-      "location": {
-        "lat": 40.048,
-        "lng": -75.4423
-      }
-    },
-    "raw_date_string": "Dec 6, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Free",
-        "Outdoor",
-        "Holiday"
-      ],
-      "price": "Free",
-      "time": "5:30 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://easttown.org/Calendar.aspx?EID=5463"
-  },
-  {
     "id": "discovered_gingerbread_display_20261205",
     "type": "event",
     "title": "Gingerbread Creation Display and Competition",
@@ -3303,32 +2984,6 @@
       "image": ""
     },
     "action_link": "https://www.mychesco.com/a/entertainment/gingerbread-creations-bring-sweet-holiday-fun-to-west-chester/"
-  },
-  {
-    "id": "discovered_borowski_december_20261206",
-    "type": "event",
-    "title": "Michael Borowski Performs George Winston's \"December\"",
-    "venue_info": {
-      "name": "St. Matthew's Lutheran Church, Chester Springs",
-      "location": {
-        "lat": 40.0937,
-        "lng": -75.6338
-      }
-    },
-    "raw_date_string": "Dec 6, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Free",
-        "Holiday"
-      ],
-      "price": "Free",
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/music/george-winstons-december-comes-to-life-in-chester-springs/"
   },
   {
     "id": "discovered_west_goshen_winter_wonderlights_20261206",
@@ -3356,5 +3011,55 @@
       "image": ""
     },
     "action_link": "https://www.westgoshen.org/m/newsflash/home/detail/967"
+  },
+  {
+    "id": "discovered_lenape_brass_holiday_20261217",
+    "type": "event",
+    "title": "Lenape Brass Ensemble Presents: Holiday Favorites",
+    "venue_info": {
+      "name": "The Kennett Flash, Kennett Square",
+      "location": {
+        "lat": 39.847,
+        "lng": -75.713
+      }
+    },
+    "raw_date_string": "Dec 17, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Holiday",
+        "All Ages"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://kennettflash.org/event/lenape-brass-ensemble-presents-holiday-favorites-2/kennett-flash/kennett-square-pennsylvania/"
+  },
+  {
+    "id": "discovered_sahara_moon_20270402",
+    "type": "event",
+    "title": "Sahara Moon",
+    "venue_info": {
+      "name": "The Kennett Flash, Kennett Square",
+      "location": {
+        "lat": 39.847,
+        "lng": -75.713
+      }
+    },
+    "raw_date_string": "Apr 2, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "All Ages"
+      ],
+      "time": "8:00 PM",
+      "price": "$20 - $23"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://kennettflash.org/event/sahara-moon/kennett-flash/kennett-square-pennsylvania/"
   }
 ]
