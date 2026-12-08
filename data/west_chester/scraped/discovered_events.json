@@ -101,7 +101,7 @@
     "media": {
       "image": ""
     },
-    "action_link": "https://kennettflash.org/event/charlie-brown-holiday-jazz-vince-guaraldi-interpreted-and-performed-by-dave-mattock/kennett-flash/kennett-square-pennsylvania/"
+    "action_link": "https://kennettflash.org/event/sold-out-charlie-brown-holiday-jazz-vince-guaraldi-interpreted-and-performed-by-dave-mattock/kennett-flash/kennett-square-pennsylvania/"
   },
   {
     "id": "discovered_bruce_klauber_swings_frank_sinatra_20261212",
@@ -3061,5 +3061,82 @@
       "image": ""
     },
     "action_link": "https://kennettflash.org/event/sahara-moon/kennett-flash/kennett-square-pennsylvania/"
+  },
+  {
+    "id": "discovered_brandywine_winter_fun_fest_20261218",
+    "type": "event",
+    "title": "Winter Fun Fest: Brandywine Ice Rink Opening Day",
+    "venue_info": {
+      "name": "Brandywine Museum of Art, Chadds Ford",
+      "location": {
+        "lat": 39.8697,
+        "lng": -75.5917
+      }
+    },
+    "raw_date_string": "Dec 18, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family",
+        "Outdoor",
+        "Holiday"
+      ],
+      "price": "Ticketed"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brandywine.org/museum/events/winter-fun-fest"
+  },
+  {
+    "id": "discovered_longwood_holiday_mocktails_20261210",
+    "type": "event",
+    "title": "Holiday Mocktails and Cocktails Workshop",
+    "venue_info": {
+      "name": "Longwood Gardens, Kennett Square",
+      "location": {
+        "lat": 39.8712,
+        "lng": -75.675
+      }
+    },
+    "raw_date_string": "Dec 10, 2026",
+    "attributes": {
+      "category": "Food & Drink",
+      "vibes": [
+        "Holiday",
+        "Date Night"
+      ],
+      "price": "Ticketed",
+      "time": "6:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.longwoodgardens.org/events-performances/events/holiday-mocktails-and-cocktails"
+  },
+  {
+    "id": "discovered_longwood_spring_blooms_20270326",
+    "type": "event",
+    "title": "Spring Blooms at Longwood Gardens",
+    "venue_info": {
+      "name": "Longwood Gardens, Kennett Square",
+      "location": {
+        "lat": 39.8712,
+        "lng": -75.675
+      }
+    },
+    "raw_date_string": "Mar 26 - May 2, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Outdoor",
+        "Family"
+      ],
+      "price": "Included with admission"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.longwoodgardens.org/events-performances/calendar"
   }
 ]
