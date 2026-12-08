@@ -1520,5 +1520,35 @@
       "image": ""
     },
     "action_link": "https://souljoels.com/shop/tickets/kevinfarley/"
+  },
+  {
+    "id": "discovered_patrick_warburton_souljoels_20270114",
+    "type": "event",
+    "title": "Patrick Warburton – Live Comedy at SoulJoel's",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "January 14-16, 2027",
+    "attributes": {
+      "category": "Comedy",
+      "time": "Thu Jan 14 at 7 PM / Fri-Sat Jan 15-16 at 6 PM & 8:30 PM",
+      "vibes": [
+        "Stand-Up Comedy",
+        "Puddy from Seinfeld",
+        "Family Guy",
+        "Weekend Run",
+        "Pottstown",
+        "GA $40 / VIP $75"
+      ],
+      "price": "$40 GA / $75 VIP"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/shop/tickets/patrickwarburton/"
   }
 ]
