@@ -26,32 +26,6 @@
     "action_link": "https://yellowsprings.org/events/ceramics-national/"
   },
   {
-    "id": "discovered_flight_nights_holiday_hijinks_20261209",
-    "type": "event",
-    "title": "Flight Nights: Holiday Hijinks",
-    "venue_info": {
-      "name": "People's Light, Malvern",
-      "location": {
-        "lat": 40.0445,
-        "lng": -75.5432
-      }
-    },
-    "raw_date_string": "Dec 9, 2026",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Evening",
-        "Holiday"
-      ],
-      "price": "",
-      "time": "6:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.peopleslight.org/whats-on/flight-nights/"
-  },
-  {
     "id": "discovered_a_not_so_silent_night_mama_20261210",
     "type": "event",
     "title": "A Not So Silent Night: Mama's Black Sheep Holiday Tour",
@@ -130,32 +104,6 @@
     "action_link": "https://kennettflash.org/event/bruce-klauber-swings-frank-sinatra/kennett-flash/kennett-square-pennsylvania/"
   },
   {
-    "id": "discovered_santa_s_express_20261212",
-    "type": "event",
-    "title": "Santa's Express",
-    "venue_info": {
-      "name": "West Chester Railroad, West Chester",
-      "location": {
-        "lat": 39.9591,
-        "lng": -75.5967
-      }
-    },
-    "raw_date_string": "Dec 12 - 13, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family Friendly",
-        "Holiday"
-      ],
-      "price": "",
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://wcrailroad.com/santas-express/"
-  },
-  {
     "id": "discovered_yellow_springs_holiday_stroll_20261213",
     "type": "event",
     "title": "Yellow Springs Holiday Stroll",
@@ -232,32 +180,6 @@
     "action_link": "https://kennettflash.org/event/caligula-blushed-2/kennett-flash/kennett-square-pennsylvania/"
   },
   {
-    "id": "discovered_santa_s_express_20261219",
-    "type": "event",
-    "title": "Santa's Express",
-    "venue_info": {
-      "name": "West Chester Railroad, West Chester",
-      "location": {
-        "lat": 39.9591,
-        "lng": -75.5967
-      }
-    },
-    "raw_date_string": "Dec 19 - 20, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family Friendly",
-        "Holiday"
-      ],
-      "price": "",
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://wcrailroad.com/santas-express/"
-  },
-  {
     "id": "discovered_the_2027_kennett_flash_jazz_20270114",
     "type": "event",
     "title": "The 2027 Kennett Flash Jazz Jam",
@@ -331,32 +253,6 @@
       "image": ""
     },
     "action_link": "https://longwoodgardens.org/events-performances/events/longwood-christmas_1"
-  },
-  {
-    "id": "discovered_christmas_tree_train_20261213",
-    "type": "event",
-    "title": "Christmas Tree Train",
-    "venue_info": {
-      "name": "West Chester Railroad, West Chester",
-      "location": {
-        "lat": 39.9591,
-        "lng": -75.5967
-      }
-    },
-    "raw_date_string": "Dec 13, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family Friendly",
-        "Holiday"
-      ],
-      "price": "Ticket + tree ($90 at Wiggins)",
-      "time": "8:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://wcrailroad.com/christmas-tree-train/"
   },
   {
     "id": "discovered_ksq_holiday_village_market_20261212",
@@ -2124,32 +2020,6 @@
     "action_link": "https://www.greaterwestchester.com/santafiretruck.html"
   },
   {
-    "id": "discovered_wreaths_across_america_paoli_20261219",
-    "type": "event",
-    "title": "Wreaths Across America at Paoli Memorial Grounds",
-    "venue_info": {
-      "name": "Paoli Memorial Grounds, Malvern",
-      "location": {
-        "lat": 40.0409,
-        "lng": -75.5213
-      }
-    },
-    "raw_date_string": "Dec 19, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Outdoor",
-        "Free"
-      ],
-      "price": "Free",
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.malvern.org/Calendar.aspx?EID=644"
-  },
-  {
     "id": "discovered_plein_air_inside_out_20270319",
     "type": "event",
     "title": "Plein Air Inside Out",
@@ -3055,7 +2925,7 @@
         "All Ages"
       ],
       "time": "8:00 PM",
-      "price": "$20 - $23"
+      "price": "$20-$23"
     },
     "media": {
       "image": ""
@@ -3138,5 +3008,55 @@
       "image": ""
     },
     "action_link": "https://www.longwoodgardens.org/events-performances/calendar"
+  },
+  {
+    "id": "discovered_flight_nights_canceled_flights_20270512",
+    "type": "event",
+    "title": "Flight Nights: Canceled Flights",
+    "venue_info": {
+      "name": "People's Light, Malvern",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.5432
+      }
+    },
+    "raw_date_string": "May 12, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Evening"
+      ],
+      "price": "$40",
+      "time": "6:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://tickets.peopleslight.org/106840/106847"
+  },
+  {
+    "id": "discovered_flight_nights_canceled_flights_20270609",
+    "type": "event",
+    "title": "Flight Nights: Canceled Flights",
+    "venue_info": {
+      "name": "People's Light, Malvern",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.5432
+      }
+    },
+    "raw_date_string": "Jun 9, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Evening"
+      ],
+      "price": "$40",
+      "time": "6:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://tickets.peopleslight.org/106840/106847"
   }
 ]
