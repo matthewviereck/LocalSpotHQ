@@ -62,36 +62,6 @@
     "action_link": "https://souljoels.com/shop/tickets/theuptownbandnye/"
   },
   {
-    "id": "discovered_wood_brothers_colonial_20261209",
-    "type": "event",
-    "title": "The Wood Brothers with Tyler Ramsey – Live at Colonial Theatre",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "December 9, 2026 7:30 PM",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Americana",
-        "Folk Rock",
-        "Roots",
-        "Blues",
-        "Live Music",
-        "Indoor",
-        "Phoenixville"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/live-music/the-wood-brothers/"
-  },
-  {
     "id": "discovered_tab_benoit_bonerama_colonial_20261216",
     "type": "event",
     "title": "Tab Benoit with Bonerama – Soul of the Swamp Tour",
@@ -794,35 +764,6 @@
       "image": ""
     },
     "action_link": "https://thecolonialtheatre.com/films/"
-  },
-  {
-    "id": "discovered_kellina_holt_unplugged_souljoels_20261209",
-    "type": "event",
-    "title": "SoulJoel's Unplugged with Kellina Holt",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 9, 2026 7:00 PM",
-    "attributes": {
-      "category": "Live Music",
-      "time": "7:00 PM",
-      "vibes": [
-        "Acoustic",
-        "Singer-Songwriter",
-        "Intimate",
-        "Wednesday Night",
-        "Pottstown"
-      ],
-      "price": "$10 advance / $15 door"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/kellinaholt/"
   },
   {
     "id": "discovered_girls_night_out_live_souljoels_20261210",
@@ -1550,5 +1491,66 @@
       "image": ""
     },
     "action_link": "https://souljoels.com/shop/tickets/patrickwarburton/"
+  },
+  {
+    "id": "discovered_home_alone_film_colonial_20261219",
+    "type": "event",
+    "title": "Home Alone – Holiday Film Screening at Colonial Theatre",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "December 19, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Holiday Film",
+        "Macaulay Culkin",
+        "Classic",
+        "Family Friendly",
+        "Indoor",
+        "Saturday",
+        "Phoenixville"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/films/crowd-pleasers/home-alone"
+  },
+  {
+    "id": "discovered_its_a_wonderful_life_film_colonial_20261220",
+    "type": "event",
+    "title": "It's a Wonderful Life (1946) – Holiday Film at Colonial Theatre",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "December 20, 2026 1:30 PM",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Holiday Film",
+        "Jimmy Stewart",
+        "Classic",
+        "Family Friendly",
+        "Annual Tradition",
+        "Indoor",
+        "Sunday Afternoon",
+        "Phoenixville"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/films/annual-film-screenings/its-a-wonderful-life"
   }
 ]
