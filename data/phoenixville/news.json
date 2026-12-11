@@ -1,5 +1,32 @@
 [
   {
+    "title": "Dunham's Sports opens an 88,000-square-foot store in North Coventry",
+    "category": "Now Open",
+    "summary": "The sporting goods chain's first store in this part of the state holds its grand opening weekend starting Friday, Dec. 11, at the Shoppes at Coventry after a soft opening earlier in the week. The store employs about 55 people.",
+    "date": "2026-12-10",
+    "loc": "Shoppes at Coventry, 351 W. Schuylkill Road, North Coventry",
+    "link": "https://www.pottsmerc.com/2026/12/10/dunhams-sports-is-opening-in-chester-county/",
+    "img": ""
+  },
+  {
+    "title": "State grant will put a new roof on Barkley Elementary",
+    "category": "News",
+    "summary": "Phoenixville Area School District was awarded $623,116 in state school-facility money for a roof replacement at Barkley Elementary. Owen J. Roberts got $1 million for middle and high school roofs, and Spring-Ford got $1 million for HVAC work at Upper Providence Elementary.",
+    "date": "2026-12-10",
+    "loc": "Barkley Elementary School, Phoenixville",
+    "link": "https://www.mychesco.com/a/education/chester-county-schools-secure-2-87-million-for-facility-repairs/",
+    "img": ""
+  },
+  {
+    "title": "Pottstown's PART buses may cost a quarter more; hearing is Dec. 14",
+    "category": "News",
+    "summary": "A proposed 10 percent fare increase would lift the regular PART fare from $2.50 to $2.75 and the student and disabled fare from $1.25 to $1.35, the first increase in six years. The public hearing is 7 p.m. Monday, Dec. 14, at borough hall.",
+    "date": "2026-12-10",
+    "loc": "Pottstown Borough Hall, Pottstown",
+    "link": "https://www.pottsmerc.com/2026/12/10/10-part-bus-fare-hike-subject-of-dec-14-hearing/",
+    "img": ""
+  },
+  {
     "title": "LGBT Equality Alliance moving its headquarters from Phoenixville to Exton",
     "category": "News",
     "summary": "The LGBT Equality Alliance of Chester County will relocate to 748 Springdale Drive in Exton in January 2027, saying its Phoenixville space can no longer hold many of its 230-plus yearly gatherings. The group, which revived Phoenixville Pride in 2016, says the new site adds parking, accessibility and larger rooms.",
@@ -56,7 +83,7 @@
   {
     "title": "Keron Booth Jr. scores 54 as Phoenixville opens with a double-overtime win",
     "category": "News",
-    "summary": "The Phantoms' senior point guard put up 54 points, 40 of them after halftime, in a 95-86 win over Central Bucks South at the program's tip-off tournament. Phoenixville plays Downingtown East in Saturday's title game.",
+    "summary": "The Phantoms' senior point guard put up 54 points, 40 of them after halftime, in a 95-86 double-overtime win over Central Bucks South at the program's tip-off tournament.",
     "date": "2026-12-05",
     "loc": "Phoenixville Area High School, Phoenixville",
     "link": "https://www.pottsmerc.com/2026/12/05/mercury-roundup-dec-4-unstoppable-booth-opens-season-with-54-point-outburst-in-phoenixville-2ot-win-over-cb-south/",
@@ -99,48 +126,12 @@
     "img": ""
   },
   {
-    "title": "Rush-hour lane closures on U.S. 422 near Sanatoga start Dec. 7",
-    "category": "News",
-    "summary": "PennDOT will close the left lane in each direction for three days of bridge beam removal in North Coventry and Lower Pottsgrove, with both directions restricted between 9 a.m. and 2 p.m. It is part of the $83.6 million rebuild of 422 between Sanatoga and Porter Road.",
-    "date": "2026-12-04",
-    "loc": "U.S. 422, North Coventry and Lower Pottsgrove",
-    "link": "https://www.mychesco.com/a/news/traffic/u-s-422-commuters-hit-with-a-double-dose-of-traffic-trouble/",
-    "img": ""
-  },
-  {
-    "title": "West Pottsgrove weighs a 53% township tax increase",
-    "category": "Development",
-    "summary": "Commissioners advertised a $4.5 million 2027 budget that lifts the millage from 7.5 to 11.5 after years of drawing down reserves once built on Pottstown Landfill tipping fees.",
-    "date": "2026-12-04",
-    "loc": "West Pottsgrove Township",
-    "link": "https://www.pottsmerc.com/2026/12/04/4-5-million-west-pottsgrove-budget-would-hike-taxes-53/",
-    "img": ""
-  },
-  {
-    "title": "Pottstown approves a three-year union contract with 13% raises",
-    "category": "Development",
-    "summary": "Borough council unanimously approved the contract for its non-uniformed AFSCME workers, with raises starting at 2.5% on Jan. 1, 2027 and reaching 13% by 2029. One councilman warned rising health care premiums could eat into the gains.",
-    "date": "2026-12-04",
-    "loc": "Pottstown Borough Hall, Pottstown",
-    "link": "https://www.pottsmerc.com/2026/12/04/new-pottstown-worker-contract-raises-wages-13-over-3-years/",
-    "img": ""
-  },
-  {
     "title": "Firebird Festival expects 10,000; organizers urge skipping nearby parking",
     "category": "News",
     "summary": "The Firebird burns at 6 p.m. Dec. 12 at Reservoir Park, with festivities from 3 p.m. Organizers suggest the procession from Studio 323 or the Firebird Express bus instead of parking near the park.",
     "date": "2026-12-04",
     "loc": "Reservoir Park, 601 Franklin Ave., Phoenixville",
     "link": "https://patch.com/pennsylvania/phoenixville/patch-am-heading-firebird-festival-plan-crowds-par-nodx-20261204",
-    "img": ""
-  },
-  {
-    "title": "Upper Providence budget would raise township taxes about 33%",
-    "category": "Development",
-    "summary": "The proposed $50.4 million 2027 budget lifts the township millage from 2.75 to 3.65, roughly $90 a year per $100,000 of assessed value, largely to add three career firefighters and save for a ladder truck. Supervisors are set to adopt it Monday, Dec. 7.",
-    "date": "2026-12-03",
-    "loc": "Upper Providence Township (Oaks, Mont Clare)",
-    "link": "https://www.pottsmerc.com/2026/12/03/50-4-million-upper-providence-budget-would-raise-taxes-33/",
     "img": ""
   },
   {
@@ -153,30 +144,12 @@
     "img": ""
   },
   {
-    "title": "Pottsgrove Manor research uncovers Black ironworkers tied to the Potts family",
-    "category": "News",
-    "summary": "Site supervisor Justin Clement will share what volunteers transcribing Potts business papers have learned about free and enslaved African American workers at a free Dec. 9 noon lecture at the Schwenkfelder Library in Pennsburg, in person or on Zoom.",
-    "date": "2026-12-01",
-    "loc": "Pottsgrove Manor, Pottstown",
-    "link": "https://www.pottsmerc.com/2026/12/01/learn-about-african-american-workers-in-historic-iron-industry/",
-    "img": ""
-  },
-  {
     "title": "Haaz's hot chicken and smash burger spot coming to Lower Pottsgrove",
     "category": "Opening Soon",
     "summary": "The fast-casual eatery plans to open within a few weeks at 1380 N. Charlotte St., in the building last used by Larry's Family Restaurant. The menu runs from Nashville hot chicken and smash burgers to gyros and dessert waffles.",
     "date": "2026-11-28",
     "loc": "1380 N. Charlotte St., Lower Pottsgrove",
     "link": "https://www.wfmz.com/features/eat-sip-shop/eat-sip-shop-beef-up-your-holiday-celebrations-with-help-from-new-lehigh-valley-butcher-shop/article_dc14185e-c722-4e91-be14-a78afc71507d.html",
-    "img": ""
-  },
-  {
-    "title": "Mainstreet Brass plays a free Christmas concert at St. John's Lutheran on Dec. 6",
-    "category": "News",
-    "summary": "The brass quintet, which also plays for the Bethlehem Bach Festival, brings carols and holiday TV favorites to the church's concert series on Sunday, Dec. 6 at 4 p.m. Admission is free, with a suggested $10 freewill offering.",
-    "date": "2026-11-27",
-    "loc": "St. John's Lutheran Church, 355 St. John's Circle, Phoenixville",
-    "link": "https://www.pottsmerc.com/2026/11/27/mainstreet-brass-to-perform-christmas-favorites-in-phoenixville/",
     "img": ""
   },
   {

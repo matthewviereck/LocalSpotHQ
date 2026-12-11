@@ -1,11 +1,56 @@
 [
   {
+    "title": "KeyBank Foundation commits $750,000 to Chester County OIC",
+    "category": "News",
+    "summary": "The multiyear gift will expand job training and adult education for unemployed and underemployed residents of Coatesville and southern Chester County. Chester County OIC has run adult classes, GED testing and workforce reentry programs since 1979.",
+    "date": "2026-12-11",
+    "loc": "Coatesville",
+    "link": "https://vista.today/2026/12/keybank-invests-chester-county-oic/",
+    "img": ""
+  },
+  {
+    "title": "Kennett Square council lets the NVF housing rezoning die",
+    "category": "Development",
+    "summary": "A motion to open a public hearing on rezoning the contaminated 22-acre former National Vulcanized Fiber plant for housing got no second at Monday's council meeting. The Mulberry Street site stays zoned for industrial and office use while cleanup continues.",
+    "date": "2026-12-11",
+    "loc": "Mulberry Street, Kennett Square",
+    "link": "https://vista.today/2026/12/kennett-square-nvf-site-rezoning-stalls/",
+    "img": ""
+  },
+  {
+    "title": "Great Valley gets $400,000 from the state for two school roofs",
+    "category": "News",
+    "summary": "The grant will help replace leaking roofs at Great Valley High School and Sugartown Elementary, where failing sealants and blistering have let water into the insulation.",
+    "date": "2026-12-11",
+    "loc": "Great Valley School District, Malvern",
+    "link": "https://www.mychesco.com/a/education/school-districts/great-valley-sd/great-valley-secures-400000-to-address-failing-school-roofs/",
+    "img": ""
+  },
+  {
+    "title": "Seniors and first graders wrap books for kids in need",
+    "category": "News",
+    "summary": "Residents of Bellingham at West Chester read holiday stories with about 15 East Goshen Elementary first graders on Dec. 8, then paired up to make bookmarks and gift-wrap dozens of children's books for the nonprofit Prepared to Thrive.",
+    "date": "2026-12-10",
+    "loc": "Bellingham at West Chester, East Goshen",
+    "link": "https://www.dailylocal.com/2026/12/10/chester-county-nonprofit-seniors-and-students-team-up-to-give-holiday-books-to-kids-in-need/",
+    "img": ""
+  },
+  {
     "title": "WCU museum opens a year-long exhibit of nativity scenes from around the world",
     "category": "News",
     "summary": "West Chester University's Museum of Anthropology and Archaeology opened \"The Art of the Nativity Scene\" on Dec. 3, showing more than 50 creches from many cultures. Honors College students co-curated the show, which runs for a full year.",
     "date": "2026-12-10",
     "loc": "West Chester University, West Chester",
     "link": "https://vista.today/2026/12/wcu-art-of-the-nativity-scene-exhibition/",
+    "img": ""
+  },
+  {
+    "title": "La Piazza Trattoria takes over the old Thorndale Inn; Wingstop opens nearby",
+    "category": "Now Open",
+    "summary": "The new Italian restaurant opened in early December at 430 Bondsville Road, and the chicken wing chain opened a Downingtown location at 3923 Lincoln Highway the following week.",
+    "date": "2026-12-09",
+    "loc": "430 Bondsville Road, Downingtown",
+    "link": "https://www.inquirer.com/news/pennsylvania/national-vulcanized-fiber-housing-erica-deuso-senate-20261209.html",
     "img": ""
   },
   {
@@ -24,6 +69,15 @@
     "date": "2026-12-09",
     "loc": "226 N. High St., West Chester",
     "link": "https://patch.com/pennsylvania/westchester/patch-am-white-christmas-brings-song-tap-west-chesters-nodx-20261209",
+    "img": ""
+  },
+  {
+    "title": "West Pikeland puts the SALT building back up for bid through mid-February",
+    "category": "Development",
+    "summary": "After the first offering drew no bids, supervisors voted 3-2 to relist 1645 Art School Road with a longer window. The property houses township offices, the police and SALT Performing Arts, which put about $400,000 into renovating its space.",
+    "date": "2026-12-08",
+    "loc": "1645 Art School Road, Chester Springs",
+    "link": "https://www.inquirer.com/news/pennsylvania/west-pikeland-salt-building-sale-20261208.html",
     "img": ""
   },
   {
@@ -51,24 +105,6 @@
     "date": "2026-12-07",
     "loc": "River Station, Route 322 and Boot Road, Downingtown",
     "link": "https://vista.today/2026/12/kimberton-whole-foods-downingtown-river-station/",
-    "img": ""
-  },
-  {
-    "title": "Vanguard names Sara Devereux its next chief investment officer",
-    "category": "News",
-    "summary": "The Malvern firm's head of fixed income takes over investment management from Gregory Davis on Jan. 1, 2027, overseeing about 850 investment professionals. Davis stays on as president.",
-    "date": "2026-12-05",
-    "loc": "Vanguard, Malvern",
-    "link": "https://vista.today/2026/12/vanguard-sara-devereux-chief-investment-officer/",
-    "img": ""
-  },
-  {
-    "title": "West Pikeland gets no bids for the building that houses SALT",
-    "category": "Development",
-    "summary": "Bidding on the Art School Road property, home to SALT Performing Arts and the township police, closed Dec. 2 without an offer, leaving the theater's future and the township's plan to help pay for a new police station unsettled.",
-    "date": "2026-12-05",
-    "loc": "Art School Road, Chester Springs",
-    "link": "https://www.mychesco.com/a/news/government/west-pikeland-gets-no-bids-for-property-housing-salt-theater/",
     "img": ""
   },
   {
@@ -108,24 +144,6 @@
     "img": ""
   },
   {
-    "title": "Salon Thirteen opens at River Station in Downingtown",
-    "category": "Now Open",
-    "summary": "Karin Minnier's family-run salon and spa, rooted in a West Chester salon her parents started more than 50 years ago, is the newest tenant at Hankin Group's riverside development alongside Twin Valley Coffee and The Noble Goat.",
-    "date": "2026-12-04",
-    "loc": "River Station, Downingtown",
-    "link": "https://www.mychesco.com/a/news/business/salon-thirteen-expands-river-stations-retail-mix/",
-    "img": ""
-  },
-  {
-    "title": "WCU men's basketball is 7-0 and ranked 15th in the nation",
-    "category": "News",
-    "summary": "The Golden Rams entered the Division II coaches poll at No. 15, their best ranking since 2020, then beat Slippery Rock 97-72 Friday. They face top-ranked Gannon on Saturday.",
-    "date": "2026-12-04",
-    "loc": "West Chester University, West Chester",
-    "link": "https://wcupagoldenrams.com/news/2026/12/4/no-15-mens-basketball-cruises-to-97-72-victory-over-slippery-rock-to-open-crossover-play-on-friday.aspx",
-    "img": ""
-  },
-  {
     "title": "History Center's Season of Lights fills its galleries with 17 trees",
     "category": "News",
     "summary": "Local groups from WCU to the Brandywine Ballet and the public library decorated trees that tell their stories, on view through Jan. 2. Saturday Crafternoons for kids run each week at noon.",
@@ -141,15 +159,6 @@
     "date": "2026-12-04",
     "loc": "Hollinger Field House, West Chester University",
     "link": "https://www.mychesco.com/a/education/colleges-universities/wcu/west-chester-university-prepares-for-1114-winter-graduates/",
-    "img": ""
-  },
-  {
-    "title": "Two Church Farm School seniors named QuestBridge finalists",
-    "category": "News",
-    "summary": "Alston Phipps and Nolan Gomez are now in the running for full four-year scholarships to leading colleges through the national QuestBridge match.",
-    "date": "2026-12-03",
-    "loc": "Church Farm School, Exton",
-    "link": "https://vista.today/2026/12/cfs-students-finalists-questbridge-national-college-match/",
     "img": ""
   },
   {
@@ -182,7 +191,7 @@
   {
     "title": "BODYBAR Pilates opens a reformer studio in Eagleview",
     "category": "Now Open",
-    "summary": "The 14-reformer studio is running a preview week ahead of a ribbon cutting this Saturday.",
+    "summary": "The new Eagleview studio has 14 reformers.",
     "date": "2026-12-02",
     "loc": "232 Eagleview Blvd., Exton",
     "link": "https://www.inquirer.com/news/pennsylvania/chester-county-tax-hike-proposal-data-centers-20261202.html",
