@@ -26,32 +26,6 @@
     "action_link": "https://yellowsprings.org/events/ceramics-national/"
   },
   {
-    "id": "discovered_a_not_so_silent_night_mama_20261210",
-    "type": "event",
-    "title": "A Not So Silent Night: Mama's Black Sheep Holiday Tour",
-    "venue_info": {
-      "name": "The Kennett Flash, Kennett Square",
-      "location": {
-        "lat": 39.847,
-        "lng": -75.713
-      }
-    },
-    "raw_date_string": "Dec 10, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Live Music",
-        "Holiday"
-      ],
-      "price": "$30-$35",
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettflash.org/event/a-not-so-silent-night-mamas-black-sheep-holiday-tour/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
     "id": "discovered_charlie_brown_holiday_jazz_20261211",
     "type": "event",
     "title": "Charlie Brown Holiday Jazz",
@@ -2307,7 +2281,7 @@
   {
     "id": "discovered_nina_camps_heather_mae_20270117",
     "type": "event",
-    "title": "Nina Camps & Heather Mae",
+    "title": "Nini Camps & Heather Mae",
     "venue_info": {
       "name": "The Kennett Flash, Kennett Square",
       "location": {
@@ -2329,7 +2303,7 @@
     "media": {
       "image": ""
     },
-    "action_link": "https://kennettflash.org/event/nina-camps-heather-mae/kennett-flash/kennett-square-pennsylvania/"
+    "action_link": "https://kennettflash.org/event/nini-camps-heather-mae/kennett-flash/kennett-square-pennsylvania/"
   },
   {
     "id": "discovered_drumroll_please_launch_party_20261211",
@@ -2487,58 +2461,6 @@
       "image": ""
     },
     "action_link": "https://www.winterthur.org/calendar/brunch-with-santa-17/"
-  },
-  {
-    "id": "discovered_kennett_menorah_lighting_20261210",
-    "type": "event",
-    "title": "Kennett Square Menorah Lighting",
-    "venue_info": {
-      "name": "Downtown Kennett Square, Kennett Square",
-      "location": {
-        "lat": 39.8465,
-        "lng": -75.7116
-      }
-    },
-    "raw_date_string": "Dec 10, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Free",
-        "Outdoor",
-        "Holiday"
-      ],
-      "time": "4:30 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/family-fun/kennett-squares-holiday-season-holds-a-few-new-surprises/"
-  },
-  {
-    "id": "discovered_winterthur_eco_friendly_holidays_20261210",
-    "type": "event",
-    "title": "Rooted in Wellness: Eco-Friendly Holidays at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 10, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Holiday",
-        "Workshop"
-      ],
-      "time": "6:00 PM",
-      "price": "$35; $25 members"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/rooted-in-wellness-eco-friendly-holidays/"
   },
   {
     "id": "discovered_winterthur_cider_cheese_tasting_20261211",
@@ -2959,32 +2881,6 @@
     "action_link": "https://www.brandywine.org/museum/events/winter-fun-fest"
   },
   {
-    "id": "discovered_longwood_holiday_mocktails_20261210",
-    "type": "event",
-    "title": "Holiday Mocktails and Cocktails Workshop",
-    "venue_info": {
-      "name": "Longwood Gardens, Kennett Square",
-      "location": {
-        "lat": 39.8712,
-        "lng": -75.675
-      }
-    },
-    "raw_date_string": "Dec 10, 2026",
-    "attributes": {
-      "category": "Food & Drink",
-      "vibes": [
-        "Holiday",
-        "Date Night"
-      ],
-      "price": "Ticketed",
-      "time": "6:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.longwoodgardens.org/events-performances/events/holiday-mocktails-and-cocktails"
-  },
-  {
     "id": "discovered_longwood_spring_blooms_20270326",
     "type": "event",
     "title": "Spring Blooms at Longwood Gardens",
@@ -3058,5 +2954,59 @@
       "image": ""
     },
     "action_link": "https://tickets.peopleslight.org/106840/106847"
+  },
+  {
+    "id": "discovered_dan_ciccone_cause_20270109",
+    "type": "event",
+    "title": "Dan Ciccone and The Cause",
+    "venue_info": {
+      "name": "The Kennett Flash, Kennett Square",
+      "location": {
+        "lat": 39.847,
+        "lng": -75.713
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "All Ages",
+        "BYOB"
+      ],
+      "time": "8:00 PM",
+      "price": "$25-$28"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://kennettflash.org/event/dan-ciccone-and-the-cause/kennett-flash/kennett-square-pennsylvania/"
+  },
+  {
+    "id": "discovered_elvis_jackson_attraction_20270320",
+    "type": "event",
+    "title": "The Elvis Jackson Attraction: Elvis Costello & Joe Jackson Tribute",
+    "venue_info": {
+      "name": "The Kennett Flash, Kennett Square",
+      "location": {
+        "lat": 39.847,
+        "lng": -75.713
+      }
+    },
+    "raw_date_string": "Mar 20, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "All Ages",
+        "BYOB"
+      ],
+      "time": "8:00 PM",
+      "price": "$32-$35"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://kennettflash.org/event/the-elvis-jackson-attraction/kennett-flash/kennett-square-pennsylvania/"
   }
 ]
