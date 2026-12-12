@@ -1,255 +1,8 @@
 [
   {
-    "id": "discovered_celtic_christmas_sunnybrook_20261220",
-    "type": "event",
-    "title": "Celtic Christmas Experience \u2013 Live at SunnyBrook Ballroom",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook \u2013 SunnyBrook Ballroom, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "Dec 20, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "time": "1:00 PM",
-      "vibes": [
-        "Celtic Music",
-        "Irish Dance",
-        "Holiday Show",
-        "Transiberian-style",
-        "Live Orchestra",
-        "Pottstown",
-        "SunnyBrook Ballroom"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/celticchristmasexperience/"
-  },
-  {
-    "id": "discovered_nye_sunnybrook_uptown_band_20261231",
-    "type": "event",
-    "title": "New Year's Eve at SunnyBrook Ballroom w/ The Uptown Band",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook \u2013 SunnyBrook Ballroom, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "Dec 31, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "time": "7:00 PM",
-      "vibes": [
-        "New Year's Eve",
-        "Live Band",
-        "DJ",
-        "Champagne Toast",
-        "Dinner Included",
-        "Pottstown",
-        "Black Tie Optional"
-      ],
-      "price": "$130"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/theuptownbandnye/"
-  },
-  {
-    "id": "discovered_tab_benoit_bonerama_colonial_20261216",
-    "type": "event",
-    "title": "Tab Benoit with Bonerama \u2013 Soul of the Swamp Tour",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "December 16, 2026 7:30 PM",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Blues",
-        "Swamp Blues",
-        "Louisiana",
-        "High Energy",
-        "Bonerama",
-        "Brass Band",
-        "Indoor"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/live-music/tab-benoit-with-bonerama/"
-  },
-  {
-    "id": "discovered_rachael_vilray_colonial_20261211",
-    "type": "event",
-    "title": "Rachael & Vilray \u2013 Live at Colonial Theatre",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "December 11, 2026 8:00 PM",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Jazz",
-        "Swing",
-        "Vocal Duo",
-        "Romantic",
-        "Intimate",
-        "Indoor",
-        "Phoenixville"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/live-music/rachael-vilray/"
-  },
-  {
-    "id": "discovered_forge_twas_night_20261211",
-    "type": "event",
-    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas \u2013 Forge Theatre",
-    "venue_info": {
-      "name": "Forge Theatre, 241 First Avenue, Phoenixville",
-      "location": {
-        "lat": 40.1304,
-        "lng": -75.5155
-      }
-    },
-    "raw_date_string": "December 11, 2026 7:30 PM",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Holiday",
-        "Family Friendly",
-        "Ken Ludwig",
-        "A Charlie Brown Christmas",
-        "Live Theatre",
-        "Community Theater",
-        "Phoenixville",
-        "Indoor",
-        "Friday Night"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.forgetheatre.org/"
-  },
-  {
-    "id": "discovered_forge_twas_night_20261212",
-    "type": "event",
-    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas \u2013 Forge Theatre",
-    "venue_info": {
-      "name": "Forge Theatre, 241 First Avenue, Phoenixville",
-      "location": {
-        "lat": 40.1304,
-        "lng": -75.5155
-      }
-    },
-    "raw_date_string": "December 12, 2026 7:30 PM",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Holiday",
-        "Family Friendly",
-        "Ken Ludwig",
-        "A Charlie Brown Christmas",
-        "Live Theatre",
-        "Community Theater",
-        "Phoenixville",
-        "Indoor",
-        "Saturday Night"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.forgetheatre.org/"
-  },
-  {
-    "id": "discovered_forge_twas_night_20261213",
-    "type": "event",
-    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas \u2013 Forge Theatre (Matinee)",
-    "venue_info": {
-      "name": "Forge Theatre, 241 First Avenue, Phoenixville",
-      "location": {
-        "lat": 40.1304,
-        "lng": -75.5155
-      }
-    },
-    "raw_date_string": "December 13, 2026 2:00 PM",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Holiday",
-        "Family Friendly",
-        "Ken Ludwig",
-        "A Charlie Brown Christmas",
-        "Live Theatre",
-        "Community Theater",
-        "Phoenixville",
-        "Indoor",
-        "Sunday Matinee"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.forgetheatre.org/"
-  },
-  {
-    "id": "discovered_joe_derosa_home_holidays2_colonial_20261219",
-    "type": "event",
-    "title": "Joe DeRosa: Home for the Holidays 2 \u2013 Lost in Phoenixville",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "December 19, 2026 8:00 PM",
-    "attributes": {
-      "category": "Comedy",
-      "vibes": [
-        "Stand-Up Comedy",
-        "Hometown Comedian",
-        "Holiday Comedy",
-        "Return Engagement",
-        "Phoenixville Native",
-        "Saturday Night"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/"
-  },
-  {
     "id": "discovered_philly_show_sports_cards_oaks_20261211",
     "type": "event",
-    "title": "The Philly Show \u2013 Sports Card & Memorabilia Show",
+    "title": "The Philly Show – Sports Card & Memorabilia Show",
     "venue_info": {
       "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
       "location": {
@@ -257,10 +10,10 @@
         "lng": -75.4699
       }
     },
-    "raw_date_string": "Dec 11-13, 2026",
+    "raw_date_string": "Dec 12-13, 2026",
     "attributes": {
       "category": "Community Event",
-      "time": "Fri 1\u20138 PM / Sat\u2013Sun 9:30 AM",
+      "time": "Sat–Sun 9:30 AM",
       "vibes": [
         "Sports Cards",
         "Memorabilia",
@@ -276,6 +29,37 @@
       "image": ""
     },
     "action_link": "https://cantonfair.net/event/46177-the-philly-show-sports-card-memorabilia-show"
+  },
+  {
+    "id": "discovered_steel_river_miracle_34th_w2_20261211",
+    "type": "event",
+    "title": "Miracle on 34th Street – Steel River Playhouse (Second Weekend)",
+    "venue_info": {
+      "name": "Steel River Playhouse, 245 E High St, Pottstown",
+      "location": {
+        "lat": 40.2454,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 12-13, 2026",
+    "attributes": {
+      "category": "Theater",
+      "time": "Sat 7:30 PM / Sun 2:00 PM",
+      "vibes": [
+        "Musical Theater",
+        "Holiday Show",
+        "Family Friendly",
+        "Classic Story",
+        "Pottstown",
+        "Indoor",
+        "Community Theater"
+      ],
+      "price": "$54"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.steelriver.org"
   },
   {
     "id": "discovered_firebird_festival_20261212",
@@ -341,157 +125,73 @@
     "action_link": "https://www.eventbrite.com/e/victorian-christmas-open-house-tickets-1979912214732"
   },
   {
-    "id": "discovered_anthony_green_east_coast_winters_20261217",
+    "id": "discovered_forge_twas_night_20261212",
     "type": "event",
-    "title": "Anthony Green \u2013 East Coast Winters '26 at Colonial Theatre",
+    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas – Forge Theatre",
     "venue_info": {
-      "name": "The Colonial Theatre",
+      "name": "Forge Theatre, 241 First Avenue, Phoenixville",
       "location": {
-        "lat": 40.132,
-        "lng": -75.513
+        "lat": 40.1304,
+        "lng": -75.5155
       }
     },
-    "raw_date_string": "December 17, 2026 8:00 PM",
+    "raw_date_string": "December 12, 2026 7:30 PM",
     "attributes": {
-      "category": "Live Music",
+      "category": "Theater",
       "vibes": [
-        "Indie Rock",
-        "Emo",
-        "Post-Hardcore",
-        "Solo Artist",
-        "Circa Survive"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/live-music"
-  },
-  {
-    "id": "discovered_elf_themed_bingo_souljoels_20261216",
-    "type": "event",
-    "title": "Elf Themed Bingo Night at SoulJoel's",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 16, 2026 7:00 PM",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Elf Movie",
-        "Bingo",
-        "Holiday Fun",
-        "Wednesday Night",
-        "Pottstown",
-        "Interactive",
-        "Holiday Movie Night"
-      ],
-      "price": "$10"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.tickpick.com/buy-elf-themed-bingo-tickets-souljoels-at-sunnybrook-12-16-26-7pm/8094992/"
-  },
-  {
-    "id": "discovered_honest2betsy_frosty_nutcrackeres_souljoels_20261218",
-    "type": "event",
-    "title": "Honest 2 Betsy: The Frosty Tinsled Nutcrackeres",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 18, 2026 8:00 PM",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Holiday Show",
-        "Novelty Songs",
-        "Variety Show",
-        "Comedy",
-        "Holiday Music",
-        "Friday Night",
-        "Pottstown"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/upcoming-events/"
-  },
-  {
-    "id": "discovered_oaks_gun_show_20261218",
-    "type": "event",
-    "title": "Oaks Gun Show \u2013 Eagle Shows at Greater Philadelphia Expo Center",
-    "venue_info": {
-      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
-      "location": {
-        "lat": 40.1325,
-        "lng": -75.4699
-      }
-    },
-    "raw_date_string": "Dec 18-20, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "time": "Fri 1\u20137 PM / Sat 9 AM\u20135 PM / Sun 9 AM\u20134 PM",
-      "vibes": [
-        "Gun Show",
-        "Firearms",
-        "Collectors",
+        "Holiday",
+        "Family Friendly",
+        "Ken Ludwig",
+        "A Charlie Brown Christmas",
+        "Live Theatre",
+        "Community Theater",
+        "Phoenixville",
         "Indoor",
-        "Oaks",
-        "Weekend"
-      ],
-      "price": "$15 (children 12 & under free)"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.cantonfair.net/event/46178-oaks-gun-show"
-  },
-  {
-    "id": "discovered_elf_themed_bingo_souljoels_20261217",
-    "type": "event",
-    "title": "Elf Themed Bingo Night at SoulJoel's \u2013 Thursday Showing",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 17, 2026 7:00 PM",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Elf Movie",
-        "Bingo",
-        "Holiday Fun",
-        "Thursday Night",
-        "Pottstown",
-        "Interactive",
-        "Holiday Movie Night"
+        "Saturday Night"
       ],
       "price": "Check Link"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://www.tickpick.com/buy-elf-themed-bingo-tickets-souljoels-at-sunnybrook-12-17-26-7pm/8094993/"
+    "action_link": "https://www.forgetheatre.org/"
   },
   {
-    "id": "discovered_start_making_sense_colonial_20261226",
+    "id": "discovered_forge_twas_night_20261213",
     "type": "event",
-    "title": "Start Making Sense \u2013 Talking Heads Tribute at Colonial Theatre",
+    "title": "'Twas the Night Before Christmas + A Charlie Brown Christmas – Forge Theatre (Matinee)",
+    "venue_info": {
+      "name": "Forge Theatre, 241 First Avenue, Phoenixville",
+      "location": {
+        "lat": 40.1304,
+        "lng": -75.5155
+      }
+    },
+    "raw_date_string": "December 13, 2026 2:00 PM",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Holiday",
+        "Family Friendly",
+        "Ken Ludwig",
+        "A Charlie Brown Christmas",
+        "Live Theatre",
+        "Community Theater",
+        "Phoenixville",
+        "Indoor",
+        "Sunday Matinee"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.forgetheatre.org/"
+  },
+  {
+    "id": "discovered_grinch_film_colonial_20261212",
+    "type": "event",
+    "title": "How the Grinch Stole Christmas (2000) – Holiday Film at Colonial Theatre",
     "venue_info": {
       "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
       "location": {
@@ -499,76 +199,16 @@
         "lng": -75.513
       }
     },
-    "raw_date_string": "December 26, 2026 8:00 PM",
+    "raw_date_string": "December 12, 2026",
     "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Talking Heads Tribute",
-        "New Wave",
-        "Dance Party",
-        "Live Band",
-        "Indoor",
-        "Saturday Night",
-        "Phoenixville"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/live-music/start-making-sense-talking-heads-tribute"
-  },
-  {
-    "id": "discovered_nye_wonderland_colonial_20261231",
-    "type": "event",
-    "title": "New Year's Eve in Wonderland at The Colonial Theatre",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "December 31, 2026 8:00 PM",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "New Year's Eve",
-        "Themed Party",
-        "Wonderland",
-        "Live Entertainment",
-        "Indoor",
-        "Countdown to Midnight",
-        "Phoenixville"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/colonial-events/new-years-eve-in-wonderland"
-  },
-  {
-    "id": "discovered_die_hard_film_colonial_20261223",
-    "type": "event",
-    "title": "Die Hard \u2013 Holiday Film Series Finale at Colonial Theatre",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "Dec 23, 2026",
-    "attributes": {
-      "category": "Festival",
+      "category": "Kids & Family",
       "vibes": [
         "Holiday Film",
-        "Bruce Willis",
-        "Action",
-        "Christmas Movie Debate",
-        "Cult Classic",
+        "Jim Carrey",
+        "Classic",
+        "Family Friendly",
         "Indoor",
+        "Saturday",
         "Phoenixville"
       ],
       "price": "Check Link"
@@ -576,7 +216,97 @@
     "media": {
       "image": ""
     },
-    "action_link": "https://thecolonialtheatre.com/films/cult-cinema/die-hard/"
+    "action_link": "https://thecolonialtheatre.com/films/"
+  },
+  {
+    "id": "discovered_ben_bailey_early_souljoels_20261212",
+    "type": "event",
+    "title": "Ben Bailey – Live Comedy at SoulJoel's (Early Show)",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 12, 2026 6:00 PM",
+    "attributes": {
+      "category": "Comedy",
+      "time": "6:00 PM",
+      "vibes": [
+        "Stand-Up Comedy",
+        "Cash Cab",
+        "Saturday Night",
+        "Pottstown",
+        "Early Show"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/shop/tickets/benbailey/"
+  },
+  {
+    "id": "discovered_ben_bailey_late_souljoels_20261212",
+    "type": "event",
+    "title": "Ben Bailey – Live Comedy at SoulJoel's (Late Show)",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 12, 2026 8:30 PM",
+    "attributes": {
+      "category": "Comedy",
+      "time": "8:30 PM",
+      "vibes": [
+        "Stand-Up Comedy",
+        "Cash Cab",
+        "Saturday Night",
+        "Pottstown",
+        "Late Show"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/shop/tickets/benbailey/"
+  },
+  {
+    "id": "discovered_bunchafunk_rivet_pottstown_20261212",
+    "type": "event",
+    "title": "Bunchafunk Live at Rivet – 9-Piece Funk & Soul Dance Band",
+    "venue_info": {
+      "name": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
+      "location": {
+        "lat": 40.2454,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 12, 2026 8:00 PM",
+    "attributes": {
+      "category": "Live Music",
+      "time": "8:00 PM (Doors 7:00 PM)",
+      "vibes": [
+        "Funk",
+        "Soul",
+        "Jazz",
+        "Dance Music",
+        "Live Band",
+        "All Ages",
+        "Pottstown",
+        "Saturday Night"
+      ],
+      "price": "$12 advance / $15 door"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventbrite.com/e/bunchafunk-live-at-rivet-tickets-1963676223445"
   },
   {
     "id": "discovered_great_american_pub_xmas_bazaar_20261212",
@@ -611,37 +341,6 @@
     "action_link": "https://thegreatamericanpub.com/phoenixville"
   },
   {
-    "id": "discovered_jenkins_luminary_night1_20261211",
-    "type": "event",
-    "title": "Winter Luminary Nights at Jenkins Arboretum & Gardens",
-    "venue_info": {
-      "name": "Jenkins Arboretum & Gardens, 631 Berwyn Baptist Rd, Devon",
-      "location": {
-        "lat": 40.1051,
-        "lng": -75.436
-      }
-    },
-    "raw_date_string": "December 11, 2026 5:00 PM",
-    "attributes": {
-      "category": "Community Event",
-      "time": "5:00 PM \u2013 8:00 PM (timed entry slots: 5\u20136:30 PM or 6:30\u20138 PM)",
-      "vibes": [
-        "Holiday Lights",
-        "Outdoor",
-        "Walking Tour",
-        "Family Friendly",
-        "Per-Car Tickets",
-        "Devon",
-        "Arboretum"
-      ],
-      "price": "$25 members / $35 non-members per car"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.jenkinsarboretum.org/luminary"
-  },
-  {
     "id": "discovered_jenkins_luminary_night2_20261212",
     "type": "event",
     "title": "Winter Luminary Nights at Jenkins Arboretum & Gardens",
@@ -655,7 +354,7 @@
     "raw_date_string": "December 12, 2026 5:00 PM",
     "attributes": {
       "category": "Community Event",
-      "time": "5:00 PM \u2013 8:00 PM (timed entry slots: 5\u20136:30 PM or 6:30\u20138 PM)",
+      "time": "5:00 PM – 8:00 PM (timed entry slots: 5–6:30 PM or 6:30–8 PM)",
       "vibes": [
         "Holiday Lights",
         "Outdoor",
@@ -673,41 +372,9 @@
     "action_link": "https://www.jenkinsarboretum.org/luminary"
   },
   {
-    "id": "discovered_valley_forge_march_in_20261219",
+    "id": "discovered_tab_benoit_bonerama_colonial_20261216",
     "type": "event",
-    "title": "March In to Valley Forge \u2013 249th Anniversary Commemoration",
-    "venue_info": {
-      "name": "Valley Forge National Historical Park, 1400 N Outer Line Dr, King of Prussia",
-      "location": {
-        "lat": 40.096,
-        "lng": -75.454
-      }
-    },
-    "raw_date_string": "December 19, 2026 11:00 AM",
-    "attributes": {
-      "category": "Community Event",
-      "time": "11:00 AM \u2013 3:00 PM",
-      "vibes": [
-        "History",
-        "Revolutionary War",
-        "Annual Tradition",
-        "Family Friendly",
-        "Outdoor",
-        "Valley Forge",
-        "NPS Ranger Programs",
-        "King of Prussia"
-      ],
-      "price": "Free (park admission may apply)"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.battlefields.org/events/march-valley-forge-2026"
-  },
-  {
-    "id": "discovered_grinch_film_colonial_20261212",
-    "type": "event",
-    "title": "How the Grinch Stole Christmas (2000) \u2013 Holiday Film at Colonial Theatre",
+    "title": "Tab Benoit with Bonerama – Soul of the Swamp Tour",
     "venue_info": {
       "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
       "location": {
@@ -715,29 +382,29 @@
         "lng": -75.513
       }
     },
-    "raw_date_string": "December 12, 2026",
+    "raw_date_string": "December 16, 2026 7:30 PM",
     "attributes": {
-      "category": "Kids & Family",
+      "category": "Live Music",
       "vibes": [
-        "Holiday Film",
-        "Jim Carrey",
-        "Classic",
-        "Family Friendly",
-        "Indoor",
-        "Saturday",
-        "Phoenixville"
+        "Blues",
+        "Swamp Blues",
+        "Louisiana",
+        "High Energy",
+        "Bonerama",
+        "Brass Band",
+        "Indoor"
       ],
       "price": "Check Link"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://thecolonialtheatre.com/films/"
+    "action_link": "https://thecolonialtheatre.com/events/live-music/tab-benoit-with-bonerama/"
   },
   {
-    "id": "discovered_donnelly_stgermain_comedy_souljoels_20261211",
+    "id": "discovered_elf_themed_bingo_souljoels_20261216",
     "type": "event",
-    "title": "Double Headliner Comedy: Sean Donnelly & Dan St. Germain",
+    "title": "Elf Themed Bingo Night at SoulJoel's",
     "venue_info": {
       "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
       "location": {
@@ -745,56 +412,57 @@
         "lng": -75.6496
       }
     },
-    "raw_date_string": "December 11, 2026 8:00 PM",
+    "raw_date_string": "December 16, 2026 7:00 PM",
     "attributes": {
-      "category": "Comedy",
-      "time": "8:00 PM",
+      "category": "Community Event",
       "vibes": [
-        "Stand-Up Comedy",
-        "Double Headliner",
-        "Friday Night",
-        "Pottstown"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/donnellyandstgermain/"
-  },
-  {
-    "id": "discovered_ben_bailey_early_souljoels_20261212",
-    "type": "event",
-    "title": "Ben Bailey \u2013 Live Comedy at SoulJoel's (Early Show)",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 12, 2026 6:00 PM",
-    "attributes": {
-      "category": "Comedy",
-      "time": "6:00 PM",
-      "vibes": [
-        "Stand-Up Comedy",
-        "Cash Cab",
-        "Saturday Night",
+        "Elf Movie",
+        "Bingo",
+        "Holiday Fun",
+        "Wednesday Night",
         "Pottstown",
-        "Early Show"
+        "Interactive",
+        "Holiday Movie Night"
+      ],
+      "price": "$10"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.tickpick.com/buy-elf-themed-bingo-tickets-souljoels-at-sunnybrook-12-16-26-7pm/8094992/"
+  },
+  {
+    "id": "discovered_anthony_green_east_coast_winters_20261217",
+    "type": "event",
+    "title": "Anthony Green – East Coast Winters '26 at Colonial Theatre",
+    "venue_info": {
+      "name": "The Colonial Theatre",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "December 17, 2026 8:00 PM",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Indie Rock",
+        "Emo",
+        "Post-Hardcore",
+        "Solo Artist",
+        "Circa Survive"
       ],
       "price": "Check Link"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://souljoels.com/shop/tickets/benbailey/"
+    "action_link": "https://thecolonialtheatre.com/events/live-music"
   },
   {
-    "id": "discovered_ben_bailey_late_souljoels_20261212",
+    "id": "discovered_elf_themed_bingo_souljoels_20261217",
     "type": "event",
-    "title": "Ben Bailey \u2013 Live Comedy at SoulJoel's (Late Show)",
+    "title": "Elf Themed Bingo Night at SoulJoel's – Thursday Showing",
     "venue_info": {
       "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
       "location": {
@@ -802,23 +470,24 @@
         "lng": -75.6496
       }
     },
-    "raw_date_string": "December 12, 2026 8:30 PM",
+    "raw_date_string": "December 17, 2026 7:00 PM",
     "attributes": {
-      "category": "Comedy",
-      "time": "8:30 PM",
+      "category": "Community Event",
       "vibes": [
-        "Stand-Up Comedy",
-        "Cash Cab",
-        "Saturday Night",
+        "Elf Movie",
+        "Bingo",
+        "Holiday Fun",
+        "Thursday Night",
         "Pottstown",
-        "Late Show"
+        "Interactive",
+        "Holiday Movie Night"
       ],
       "price": "Check Link"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://souljoels.com/shop/tickets/benbailey/"
+    "action_link": "https://www.tickpick.com/buy-elf-themed-bingo-tickets-souljoels-at-sunnybrook-12-17-26-7pm/8094993/"
   },
   {
     "id": "discovered_ed_bassmaster_holiday_souljoels_20261217",
@@ -850,9 +519,69 @@
     "action_link": "https://souljoels.com/shop/tickets/edbassmaster/"
   },
   {
+    "id": "discovered_honest2betsy_frosty_nutcrackeres_souljoels_20261218",
+    "type": "event",
+    "title": "Honest 2 Betsy: The Frosty Tinsled Nutcrackeres",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 18, 2026 8:00 PM",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Holiday Show",
+        "Novelty Songs",
+        "Variety Show",
+        "Comedy",
+        "Holiday Music",
+        "Friday Night",
+        "Pottstown"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/upcoming-events/"
+  },
+  {
+    "id": "discovered_oaks_gun_show_20261218",
+    "type": "event",
+    "title": "Oaks Gun Show – Eagle Shows at Greater Philadelphia Expo Center",
+    "venue_info": {
+      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
+      "location": {
+        "lat": 40.1325,
+        "lng": -75.4699
+      }
+    },
+    "raw_date_string": "Dec 18-20, 2026",
+    "attributes": {
+      "category": "Community Event",
+      "time": "Fri 1–7 PM / Sat 9 AM–5 PM / Sun 9 AM–4 PM",
+      "vibes": [
+        "Gun Show",
+        "Firearms",
+        "Collectors",
+        "Indoor",
+        "Oaks",
+        "Weekend"
+      ],
+      "price": "$15 (children 12 & under free)"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.cantonfair.net/event/46178-oaks-gun-show"
+  },
+  {
     "id": "discovered_philly_watch_show_christmas_oaks_20261218",
     "type": "event",
-    "title": "Philadelphia Watch Show \u2013 Christmas Edition",
+    "title": "Philadelphia Watch Show – Christmas Edition",
     "venue_info": {
       "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
       "location": {
@@ -877,6 +606,342 @@
       "image": ""
     },
     "action_link": "https://www.thecraftmap.com/fair/philadelphia-watch-show-christmas-edition-oaks-pa"
+  },
+  {
+    "id": "discovered_die_laughing_sleighin_rivet_20261218",
+    "type": "event",
+    "title": "Die Laughing Comedy: Sleighin' It",
+    "venue_info": {
+      "name": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
+      "location": {
+        "lat": 40.2454,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 18, 2026 7:30 PM",
+    "attributes": {
+      "category": "Comedy",
+      "time": "7:30 PM – 11:30 PM",
+      "vibes": [
+        "Stand-Up Comedy",
+        "Holiday Show",
+        "Charity Benefit",
+        "Penn Medicine Lung Transplant",
+        "Friday Night",
+        "Pottstown",
+        "21+"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventbrite.com/o/rivet-canteen-assembly-33674634857"
+  },
+  {
+    "id": "discovered_steel_river_miracle_34th_w3_20261218",
+    "type": "event",
+    "title": "Miracle on 34th Street – Steel River Playhouse (Closing Weekend)",
+    "venue_info": {
+      "name": "Steel River Playhouse, 245 E High St, Pottstown",
+      "location": {
+        "lat": 40.2454,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 18-20, 2026",
+    "attributes": {
+      "category": "Theater",
+      "time": "Fri-Sat 7:30 PM / Sun 2:00 PM",
+      "vibes": [
+        "Musical Theater",
+        "Holiday Show",
+        "Family Friendly",
+        "Classic Story",
+        "Pottstown",
+        "Indoor",
+        "Community Theater"
+      ],
+      "price": "$54"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.steelriver.org"
+  },
+  {
+    "id": "discovered_joe_derosa_home_holidays2_colonial_20261219",
+    "type": "event",
+    "title": "Joe DeRosa: Home for the Holidays 2 – Lost in Phoenixville",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "December 19, 2026 8:00 PM",
+    "attributes": {
+      "category": "Comedy",
+      "vibes": [
+        "Stand-Up Comedy",
+        "Hometown Comedian",
+        "Holiday Comedy",
+        "Return Engagement",
+        "Phoenixville Native",
+        "Saturday Night"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/"
+  },
+  {
+    "id": "discovered_valley_forge_march_in_20261219",
+    "type": "event",
+    "title": "March In to Valley Forge – 249th Anniversary Commemoration",
+    "venue_info": {
+      "name": "Valley Forge National Historical Park, 1400 N Outer Line Dr, King of Prussia",
+      "location": {
+        "lat": 40.096,
+        "lng": -75.454
+      }
+    },
+    "raw_date_string": "December 19, 2026 11:00 AM",
+    "attributes": {
+      "category": "Community Event",
+      "time": "11:00 AM – 3:00 PM",
+      "vibes": [
+        "History",
+        "Revolutionary War",
+        "Annual Tradition",
+        "Family Friendly",
+        "Outdoor",
+        "Valley Forge",
+        "NPS Ranger Programs",
+        "King of Prussia"
+      ],
+      "price": "Free (park admission may apply)"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.battlefields.org/events/march-valley-forge-2026"
+  },
+  {
+    "id": "discovered_sunnybrook_holiday_village_20261219",
+    "type": "event",
+    "title": "2nd Annual Holiday Village Inside SunnyBrook Ballroom",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 19, 2026",
+    "attributes": {
+      "category": "Festival",
+      "time": "11:00 AM – 4:00 PM",
+      "vibes": [
+        "Free",
+        "Holiday Market",
+        "Family Friendly",
+        "Indoor",
+        "Pottstown",
+        "Vendors",
+        "Annual"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/upcoming-events/"
+  },
+  {
+    "id": "discovered_bob_kelly_xmas_dance_souljoels_20261219",
+    "type": "event",
+    "title": "Rockin' Around Bob Kelly's Tree – Christmas Dance Party at SoulJoel's",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 19, 2026 7:00 PM",
+    "attributes": {
+      "category": "Community Event",
+      "time": "7:00 PM – 10:00 PM",
+      "vibes": [
+        "Christmas Dance Party",
+        "Bob Kelly",
+        "Philadelphia Radio",
+        "Holiday Music",
+        "Saturday Night",
+        "Pottstown",
+        "Live DJ"
+      ],
+      "price": "$10 advance / $15 door"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/shop/tickets/bobkellychristmasdanceparty/"
+  },
+  {
+    "id": "discovered_fluxmas15_gem_springcity_20261219",
+    "type": "event",
+    "title": "Fluxmas 15 – Flux Capacitor Annual Holiday Show at The Gem",
+    "venue_info": {
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
+      "location": {
+        "lat": 40.1762,
+        "lng": -75.5474
+      }
+    },
+    "raw_date_string": "December 19, 2026 7:30 PM",
+    "attributes": {
+      "category": "Live Music",
+      "time": "7:30 PM – 11:30 PM",
+      "vibes": [
+        "Jam Band",
+        "Original Music",
+        "Light Show",
+        "Annual Tradition",
+        "15th Anniversary",
+        "Spring City",
+        "Saturday Night"
+      ],
+      "price": "$10 advance / $15 door / $20 balcony"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/fluxmas-15"
+  },
+  {
+    "id": "discovered_celtic_christmas_sunnybrook_20261220",
+    "type": "event",
+    "title": "Celtic Christmas Experience – Live at SunnyBrook Ballroom",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook – SunnyBrook Ballroom, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "Dec 20, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "time": "1:00 PM",
+      "vibes": [
+        "Celtic Music",
+        "Irish Dance",
+        "Holiday Show",
+        "Transiberian-style",
+        "Live Orchestra",
+        "Pottstown",
+        "SunnyBrook Ballroom"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/shop/tickets/celticchristmasexperience/"
+  },
+  {
+    "id": "discovered_die_hard_film_colonial_20261223",
+    "type": "event",
+    "title": "Die Hard – Holiday Film Series Finale at Colonial Theatre",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "Dec 23, 2026",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Holiday Film",
+        "Bruce Willis",
+        "Action",
+        "Christmas Movie Debate",
+        "Cult Classic",
+        "Indoor",
+        "Phoenixville"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/films/cult-cinema/die-hard/"
+  },
+  {
+    "id": "discovered_start_making_sense_colonial_20261226",
+    "type": "event",
+    "title": "Start Making Sense – Talking Heads Tribute at Colonial Theatre",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "December 26, 2026 8:00 PM",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Talking Heads Tribute",
+        "New Wave",
+        "Dance Party",
+        "Live Band",
+        "Indoor",
+        "Saturday Night",
+        "Phoenixville"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/events/live-music/start-making-sense-talking-heads-tribute"
+  },
+  {
+    "id": "discovered_kevin_farley_souljoels_20261226",
+    "type": "event",
+    "title": "Kevin Farley – Live Comedy at SoulJoel's",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "December 26, 2026 7:00 PM",
+    "attributes": {
+      "category": "Comedy",
+      "time": "7:00 PM (Doors 6:00 PM)",
+      "vibes": [
+        "Stand-Up Comedy",
+        "Chris Farley's Brother",
+        "Saturday Night",
+        "Pottstown",
+        "Post-Christmas"
+      ],
+      "price": "$20"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/shop/tickets/kevinfarley/"
   },
   {
     "id": "discovered_salsa_bachata_souljoels_20261230",
@@ -909,103 +974,9 @@
     "action_link": "https://souljoels.com/shop/tickets/salsadecember/"
   },
   {
-    "id": "discovered_steel_river_miracle_34th_w2_20261211",
+    "id": "discovered_night_with_spirit_souljoels_20261230",
     "type": "event",
-    "title": "Miracle on 34th Street \u2013 Steel River Playhouse (Second Weekend)",
-    "venue_info": {
-      "name": "Steel River Playhouse, 245 E High St, Pottstown",
-      "location": {
-        "lat": 40.2454,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 11-13, 2026",
-    "attributes": {
-      "category": "Theater",
-      "time": "Fri-Sat 7:30 PM / Sun 2:00 PM",
-      "vibes": [
-        "Musical Theater",
-        "Holiday Show",
-        "Family Friendly",
-        "Classic Story",
-        "Pottstown",
-        "Indoor",
-        "Community Theater"
-      ],
-      "price": "$54"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.steelriver.org"
-  },
-  {
-    "id": "discovered_steel_river_miracle_34th_w3_20261218",
-    "type": "event",
-    "title": "Miracle on 34th Street \u2013 Steel River Playhouse (Closing Weekend)",
-    "venue_info": {
-      "name": "Steel River Playhouse, 245 E High St, Pottstown",
-      "location": {
-        "lat": 40.2454,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 18-20, 2026",
-    "attributes": {
-      "category": "Theater",
-      "time": "Fri-Sat 7:30 PM / Sun 2:00 PM",
-      "vibes": [
-        "Musical Theater",
-        "Holiday Show",
-        "Family Friendly",
-        "Classic Story",
-        "Pottstown",
-        "Indoor",
-        "Community Theater"
-      ],
-      "price": "$54"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.steelriver.org"
-  },
-  {
-    "id": "discovered_bunchafunk_rivet_pottstown_20261212",
-    "type": "event",
-    "title": "Bunchafunk Live at Rivet \u2013 9-Piece Funk & Soul Dance Band",
-    "venue_info": {
-      "name": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
-      "location": {
-        "lat": 40.2454,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 12, 2026 8:00 PM",
-    "attributes": {
-      "category": "Live Music",
-      "time": "8:00 PM (Doors 7:00 PM)",
-      "vibes": [
-        "Funk",
-        "Soul",
-        "Jazz",
-        "Dance Music",
-        "Live Band",
-        "All Ages",
-        "Pottstown",
-        "Saturday Night"
-      ],
-      "price": "$12 advance / $15 door"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.eventbrite.com/e/bunchafunk-live-at-rivet-tickets-1963676223445"
-  },
-  {
-    "id": "discovered_sunnybrook_holiday_village_20261219",
-    "type": "event",
-    "title": "2nd Annual Holiday Village Inside SunnyBrook Ballroom",
+    "title": "A Night with Spirit – Psychic Medium Gallery at SoulJoel's",
     "venue_info": {
       "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
       "location": {
@@ -1013,17 +984,229 @@
         "lng": -75.6496
       }
     },
-    "raw_date_string": "December 19, 2026",
+    "raw_date_string": "December 30, 2026 7:00 PM",
     "attributes": {
-      "category": "Festival",
-      "time": "11:00 AM \u2013 4:00 PM",
+      "category": "Community Event",
+      "time": "7:00 PM",
       "vibes": [
+        "Psychic Medium",
+        "Spiritual",
+        "Gallery Reading",
+        "Wednesday Night",
+        "Pottstown",
+        "Intimate"
+      ],
+      "price": "$30"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/shop/tickets/spiritdecember30th/"
+  },
+  {
+    "id": "discovered_nye_sunnybrook_uptown_band_20261231",
+    "type": "event",
+    "title": "New Year's Eve at SunnyBrook Ballroom w/ The Uptown Band",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook – SunnyBrook Ballroom, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "Dec 31, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "time": "7:00 PM",
+      "vibes": [
+        "New Year's Eve",
+        "Live Band",
+        "DJ",
+        "Champagne Toast",
+        "Dinner Included",
+        "Pottstown",
+        "Black Tie Optional"
+      ],
+      "price": "$130"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/shop/tickets/theuptownbandnye/"
+  },
+  {
+    "id": "discovered_nye_wonderland_colonial_20261231",
+    "type": "event",
+    "title": "New Year's Eve in Wonderland at The Colonial Theatre",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "December 31, 2026 8:00 PM",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "New Year's Eve",
+        "Themed Party",
+        "Wonderland",
+        "Live Entertainment",
+        "Indoor",
+        "Countdown to Midnight",
+        "Phoenixville"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/events/colonial-events/new-years-eve-in-wonderland"
+  },
+  {
+    "id": "discovered_philly_fishing_show_20270108",
+    "type": "event",
+    "title": "Philadelphia Fishing Show 2027",
+    "venue_info": {
+      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
+      "location": {
+        "lat": 40.1325,
+        "lng": -75.4699
+      }
+    },
+    "raw_date_string": "Jan 8-10, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "time": "Fri noon–7 PM / Sat 10 AM–5 PM / Sun 10 AM–4 PM",
+      "vibes": [
+        "Fishing",
+        "Outdoors",
+        "Family Friendly",
+        "Annual",
+        "Oaks",
+        "Indoor"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.cantonfair.net/event/8368-philadelphia-fishing-show"
+  },
+  {
+    "id": "discovered_page4_gaming_expo_20270114",
+    "type": "event",
+    "title": "Philadelphia Area Gaming Expo (PAGE 4)",
+    "venue_info": {
+      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
+      "location": {
+        "lat": 40.1325,
+        "lng": -75.4699
+      }
+    },
+    "raw_date_string": "Jan 14-17, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "time": "Thu–Sun all day",
+      "vibes": [
+        "Tabletop Games",
+        "Board Games",
+        "RPG",
+        "Gaming Convention",
+        "Family Friendly",
+        "Oaks",
+        "Indoor"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://tabletop.events/conventions/philadelphia-area-gaming-expo-page-4"
+  },
+  {
+    "id": "discovered_patrick_warburton_souljoels_20270114",
+    "type": "event",
+    "title": "Patrick Warburton – Live Comedy at SoulJoel's",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "January 14-16, 2027",
+    "attributes": {
+      "category": "Comedy",
+      "time": "Thu Jan 14 at 7 PM / Fri-Sat Jan 15-16 at 6 PM & 8:30 PM",
+      "vibes": [
+        "Stand-Up Comedy",
+        "Puddy from Seinfeld",
+        "Family Guy",
+        "Weekend Run",
+        "Pottstown",
+        "GA $40 / VIP $75"
+      ],
+      "price": "$40 GA / $75 VIP"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/shop/tickets/patrickwarburton/"
+  },
+  {
+    "id": "discovered_tell_me_lies_colonial_20270115",
+    "type": "event",
+    "title": "Tell Me Lies – A Celebration of Fleetwood Mac",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "January 15, 2027 8:00 PM",
+    "attributes": {
+      "category": "Live Music",
+      "time": "8:00 PM",
+      "vibes": [
+        "Fleetwood Mac Tribute",
+        "Classic Rock",
+        "Live Band",
+        "Indoor",
+        "Phoenixville",
+        "Friday Night"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/events/live-music/"
+  },
+  {
+    "id": "discovered_health_wellness_expo_souljoels_20270116",
+    "type": "event",
+    "title": "4th Annual Health and Wellness Expo at SoulJoel's",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "January 16, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "time": "11:00 AM – 4:00 PM",
+      "vibes": [
+        "Health & Wellness",
         "Free",
-        "Holiday Market",
+        "Vendors",
         "Family Friendly",
         "Indoor",
         "Pottstown",
-        "Vendors",
         "Annual"
       ],
       "price": "Free"
@@ -1031,7 +1214,36 @@
     "media": {
       "image": ""
     },
-    "action_link": "https://souljoels.com/upcoming-events/"
+    "action_link": "https://souljoels.com/shop/tickets/healthandwellnessexpo2026/"
+  },
+  {
+    "id": "discovered_tyrus_comedian_souljoels_20270122",
+    "type": "event",
+    "title": "Tyrus – Live Comedy at SoulJoel's",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "January 22, 2027 7:30 PM",
+    "attributes": {
+      "category": "Comedy",
+      "time": "7:30 PM",
+      "vibes": [
+        "Stand-Up Comedy",
+        "Fox News",
+        "WWE",
+        "Friday Night",
+        "Pottstown"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.boxofficeticketsales.com/tyrus-comedian/souljoels-at-sunnybrook"
   },
   {
     "id": "discovered_high_noon_colonial_20270123",
@@ -1065,376 +1277,9 @@
     "action_link": "https://thecolonialtheatre.com/events/live-music/high-noon/"
   },
   {
-    "id": "discovered_tell_me_lies_colonial_20270115",
-    "type": "event",
-    "title": "Tell Me Lies \u2013 A Celebration of Fleetwood Mac",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "January 15, 2027 8:00 PM",
-    "attributes": {
-      "category": "Live Music",
-      "time": "8:00 PM",
-      "vibes": [
-        "Fleetwood Mac Tribute",
-        "Classic Rock",
-        "Live Band",
-        "Indoor",
-        "Phoenixville",
-        "Friday Night"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/live-music/"
-  },
-  {
-    "id": "discovered_page4_gaming_expo_20270114",
-    "type": "event",
-    "title": "Philadelphia Area Gaming Expo (PAGE 4)",
-    "venue_info": {
-      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
-      "location": {
-        "lat": 40.1325,
-        "lng": -75.4699
-      }
-    },
-    "raw_date_string": "Jan 14-17, 2027",
-    "attributes": {
-      "category": "Community Event",
-      "time": "Thu\u2013Sun all day",
-      "vibes": [
-        "Tabletop Games",
-        "Board Games",
-        "RPG",
-        "Gaming Convention",
-        "Family Friendly",
-        "Oaks",
-        "Indoor"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://tabletop.events/conventions/philadelphia-area-gaming-expo-page-4"
-  },
-  {
-    "id": "discovered_chocolate_wine_whiskey_oaks_20270123",
-    "type": "event",
-    "title": "Philly Chocolate, Wine & Whiskey Festival 2027",
-    "venue_info": {
-      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
-      "location": {
-        "lat": 40.1325,
-        "lng": -75.4699
-      }
-    },
-    "raw_date_string": "January 23, 2027 11:30 AM",
-    "attributes": {
-      "category": "Food & Drink",
-      "time": "11:30 AM \u2013 9:00 PM",
-      "vibes": [
-        "21+",
-        "Chocolate Tasting",
-        "Wine Tasting",
-        "Whiskey Tasting",
-        "Craft Beer",
-        "Indoor",
-        "Oaks",
-        "Annual"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.eventeny.com/events/philly-chocolate-wine-whiskey-festival-2027-28125"
-  },
-  {
-    "id": "discovered_philly_fishing_show_20270108",
-    "type": "event",
-    "title": "Philadelphia Fishing Show 2027",
-    "venue_info": {
-      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
-      "location": {
-        "lat": 40.1325,
-        "lng": -75.4699
-      }
-    },
-    "raw_date_string": "Jan 8-10, 2027",
-    "attributes": {
-      "category": "Community Event",
-      "time": "Fri noon\u20137 PM / Sat 10 AM\u20135 PM / Sun 10 AM\u20134 PM",
-      "vibes": [
-        "Fishing",
-        "Outdoors",
-        "Family Friendly",
-        "Annual",
-        "Oaks",
-        "Indoor"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.cantonfair.net/event/8368-philadelphia-fishing-show"
-  },
-  {
-    "id": "discovered_steel_chef_pxv_20270129",
-    "type": "event",
-    "title": "Steel Chef Phoenixville 2027",
-    "venue_info": {
-      "name": "HEART Campus, 146 Church St, Phoenixville",
-      "location": {
-        "lat": 40.1304,
-        "lng": -75.5155
-      }
-    },
-    "raw_date_string": "January 29, 2027 6:00 PM",
-    "attributes": {
-      "category": "Food & Drink",
-      "time": "6:00 PM \u2013 9:00 PM",
-      "vibes": [
-        "Cooking Competition",
-        "Home Chefs",
-        "Charity Benefit",
-        "Ann's Heart",
-        "PACS",
-        "Live Voting",
-        "Phoenixville",
-        "Indoor"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.steelchefpxv.org"
-  },
-  {
-    "id": "discovered_fluxmas15_gem_springcity_20261219",
-    "type": "event",
-    "title": "Fluxmas 15 \u2013 Flux Capacitor Annual Holiday Show at The Gem",
-    "venue_info": {
-      "name": "The Gem Music Hall, 66 N Main St, Spring City",
-      "location": {
-        "lat": 40.1762,
-        "lng": -75.5474
-      }
-    },
-    "raw_date_string": "December 19, 2026 7:30 PM",
-    "attributes": {
-      "category": "Live Music",
-      "time": "7:30 PM \u2013 11:30 PM",
-      "vibes": [
-        "Jam Band",
-        "Original Music",
-        "Light Show",
-        "Annual Tradition",
-        "15th Anniversary",
-        "Spring City",
-        "Saturday Night"
-      ],
-      "price": "$10 advance / $15 door / $20 balcony"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.thegemspringcity.com/event-details/fluxmas-15"
-  },
-  {
-    "id": "discovered_joe_gorga_comedy_souljoels_20261211",
-    "type": "event",
-    "title": "Joe Gorga Comedy Night at SoulJoel's",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 11, 2026 6:00 PM",
-    "attributes": {
-      "category": "Comedy",
-      "time": "6:00 PM",
-      "vibes": [
-        "Stand-Up Comedy",
-        "Reality TV",
-        "RHONJ",
-        "Frank Catania",
-        "Friday Night",
-        "Pottstown"
-      ],
-      "price": "$50"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/joegorga/"
-  },
-  {
-    "id": "discovered_die_laughing_sleighin_rivet_20261218",
-    "type": "event",
-    "title": "Die Laughing Comedy: Sleighin' It",
-    "venue_info": {
-      "name": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
-      "location": {
-        "lat": 40.2454,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 18, 2026 7:30 PM",
-    "attributes": {
-      "category": "Comedy",
-      "time": "7:30 PM \u2013 11:30 PM",
-      "vibes": [
-        "Stand-Up Comedy",
-        "Holiday Show",
-        "Charity Benefit",
-        "Penn Medicine Lung Transplant",
-        "Friday Night",
-        "Pottstown",
-        "21+"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.eventbrite.com/o/rivet-canteen-assembly-33674634857"
-  },
-  {
-    "id": "discovered_bob_kelly_xmas_dance_souljoels_20261219",
-    "type": "event",
-    "title": "Rockin' Around Bob Kelly's Tree \u2013 Christmas Dance Party at SoulJoel's",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 19, 2026 7:00 PM",
-    "attributes": {
-      "category": "Community Event",
-      "time": "7:00 PM \u2013 10:00 PM",
-      "vibes": [
-        "Christmas Dance Party",
-        "Bob Kelly",
-        "Philadelphia Radio",
-        "Holiday Music",
-        "Saturday Night",
-        "Pottstown",
-        "Live DJ"
-      ],
-      "price": "$10 advance / $15 door"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/bobkellychristmasdanceparty/"
-  },
-  {
-    "id": "discovered_night_with_spirit_souljoels_20261230",
-    "type": "event",
-    "title": "A Night with Spirit \u2013 Psychic Medium Gallery at SoulJoel's",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 30, 2026 7:00 PM",
-    "attributes": {
-      "category": "Community Event",
-      "time": "7:00 PM",
-      "vibes": [
-        "Psychic Medium",
-        "Spiritual",
-        "Gallery Reading",
-        "Wednesday Night",
-        "Pottstown",
-        "Intimate"
-      ],
-      "price": "$30"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/spiritdecember30th/"
-  },
-  {
-    "id": "discovered_kevin_farley_souljoels_20261226",
-    "type": "event",
-    "title": "Kevin Farley \u2013 Live Comedy at SoulJoel's",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 26, 2026 7:00 PM",
-    "attributes": {
-      "category": "Comedy",
-      "time": "7:00 PM (Doors 6:00 PM)",
-      "vibes": [
-        "Stand-Up Comedy",
-        "Chris Farley's Brother",
-        "Saturday Night",
-        "Pottstown",
-        "Post-Christmas"
-      ],
-      "price": "$20"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/kevinfarley/"
-  },
-  {
-    "id": "discovered_patrick_warburton_souljoels_20270114",
-    "type": "event",
-    "title": "Patrick Warburton \u2013 Live Comedy at SoulJoel's",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "January 14-16, 2027",
-    "attributes": {
-      "category": "Comedy",
-      "time": "Thu Jan 14 at 7 PM / Fri-Sat Jan 15-16 at 6 PM & 8:30 PM",
-      "vibes": [
-        "Stand-Up Comedy",
-        "Puddy from Seinfeld",
-        "Family Guy",
-        "Weekend Run",
-        "Pottstown",
-        "GA $40 / VIP $75"
-      ],
-      "price": "$40 GA / $75 VIP"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/patrickwarburton/"
-  },
-  {
     "id": "discovered_new_wave_nights_rivet_20270123",
     "type": "event",
-    "title": "New Wave Nights \u2013 80s New Wave & Classic Alternative Tribute at Rivet",
+    "title": "New Wave Nights – 80s New Wave & Classic Alternative Tribute at Rivet",
     "venue_info": {
       "name": "Rivet: Canteen & Assembly",
       "location": {
@@ -1460,9 +1305,194 @@
     "action_link": "https://www.eventbrite.com/o/rivet-canteen-assembly-33674634857"
   },
   {
+    "id": "discovered_chocolate_wine_whiskey_oaks_20270123",
+    "type": "event",
+    "title": "Philly Chocolate, Wine & Whiskey Festival 2027",
+    "venue_info": {
+      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
+      "location": {
+        "lat": 40.1325,
+        "lng": -75.4699
+      }
+    },
+    "raw_date_string": "January 23, 2027 11:30 AM",
+    "attributes": {
+      "category": "Food & Drink",
+      "time": "11:30 AM – 9:00 PM",
+      "vibes": [
+        "21+",
+        "Chocolate Tasting",
+        "Wine Tasting",
+        "Whiskey Tasting",
+        "Craft Beer",
+        "Indoor",
+        "Oaks",
+        "Annual"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventeny.com/events/philly-chocolate-wine-whiskey-festival-2027-28125"
+  },
+  {
+    "id": "discovered_shot_of_southern_souljoels_20270123",
+    "type": "event",
+    "title": "Shot of Southern – Live at SoulJoel's",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "January 23, 2027 7:00 PM",
+    "attributes": {
+      "category": "Live Music",
+      "time": "7:00 PM – 10:00 PM (Doors 6:00 PM)",
+      "vibes": [
+        "Country",
+        "Southern Rock",
+        "Live Band",
+        "Seated Tables",
+        "Saturday Night",
+        "Pottstown"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/shop/tickets/shotofsouthern2027/"
+  },
+  {
+    "id": "discovered_night_with_spirit_souljoels_20270127",
+    "type": "event",
+    "title": "A Night with Spirit – Psychic Medium Gallery at SoulJoel's",
+    "venue_info": {
+      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "location": {
+        "lat": 40.2451,
+        "lng": -75.6496
+      }
+    },
+    "raw_date_string": "January 27, 2027 7:00 PM",
+    "attributes": {
+      "category": "Community Event",
+      "time": "7:00 PM – 8:30 PM",
+      "vibes": [
+        "Psychic Medium",
+        "Spiritual",
+        "Gallery Reading",
+        "Wednesday Night",
+        "Pottstown",
+        "Intimate"
+      ],
+      "price": "$30"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://souljoels.com/shop/tickets/nightwithspiritjan27th/"
+  },
+  {
+    "id": "discovered_reza_edge_of_illusion_colonial_20270128",
+    "type": "event",
+    "title": "REZA | Edge of Illusion at The Colonial Theatre",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "January 28, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Magic Show",
+        "Illusionist",
+        "World Tour",
+        "Live Show",
+        "Award-Winning",
+        "Phoenixville",
+        "Indoor",
+        "Wednesday Night"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/events/"
+  },
+  {
+    "id": "discovered_steel_chef_pxv_20270129",
+    "type": "event",
+    "title": "Steel Chef Phoenixville 2027",
+    "venue_info": {
+      "name": "HEART Campus, 146 Church St, Phoenixville",
+      "location": {
+        "lat": 40.1304,
+        "lng": -75.5155
+      }
+    },
+    "raw_date_string": "January 29, 2027 6:00 PM",
+    "attributes": {
+      "category": "Food & Drink",
+      "time": "6:00 PM – 9:00 PM",
+      "vibes": [
+        "Cooking Competition",
+        "Home Chefs",
+        "Charity Benefit",
+        "Ann's Heart",
+        "PACS",
+        "Live Voting",
+        "Phoenixville",
+        "Indoor"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.steelchefpxv.org"
+  },
+  {
+    "id": "discovered_stage_door_movies_colonial_20270130",
+    "type": "event",
+    "title": "Stage Door Series: Let's Go to the Movies! at Colonial Theatre",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "January 30, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Musical Theater",
+        "Movie Musicals",
+        "Live Vocals",
+        "Stage Door Series",
+        "Friday Night",
+        "Phoenixville",
+        "Indoor"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/events/"
+  },
+  {
     "id": "discovered_lfo_otown_rivet_20270130",
     "type": "event",
-    "title": "LFO & O-Town \u2013 Live at Rivet: Canteen & Assembly",
+    "title": "LFO & O-Town – Live at Rivet: Canteen & Assembly",
     "venue_info": {
       "name": "Rivet: Canteen & Assembly",
       "location": {
