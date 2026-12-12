@@ -1,5 +1,41 @@
 [
   {
+    "title": "A new Little Free Library goes up in Lower Pottsgrove",
+    "category": "News",
+    "summary": "The Pottstown area's newest book-sharing box stands outside the Family Services of Montgomery County offices in the former Lower Pottsgrove municipal building. It joins more than 20 Little Free Libraries across the 19464 and 19465 zip codes.",
+    "date": "2026-12-11",
+    "loc": "2199 Buchert Road, Lower Pottsgrove",
+    "link": "https://travelswiththepost.com/2026/12/11/local-little-free-library/",
+    "img": ""
+  },
+  {
+    "title": "About 40 authors and makers set for Pottstown's Holiday Book Market Dec. 19",
+    "category": "News",
+    "summary": "Uplifting Voices Project is hosting a free indoor market on Saturday, Dec. 19, at the Unitarian Universalist Fellowship of Pottstown, with books for all ages, book-themed vendors and local artisans. It follows the group's Pottstown Writers Market in July.",
+    "date": "2026-12-11",
+    "loc": "Unitarian Universalist Fellowship of Pottstown, Pottstown",
+    "link": "https://www.mychesco.com/a/entertainment/books-entertainment/pottstown-holiday-book-market-brings-readers-and-writers-together/",
+    "img": ""
+  },
+  {
+    "title": "Montco community college's Pottstown campus marks 30 years, plans a trades program",
+    "category": "News",
+    "summary": "Montgomery County Community College is celebrating three decades since its Pottstown campus opened in fall 1996 with 300 students. A pre-apprenticeship program with the building trades nonprofit TradesFutures is planned for spring 2027.",
+    "date": "2026-12-10",
+    "loc": "101 College Drive, Pottstown",
+    "link": "https://www.wfmz.com/news/area/southeastern-pa/upper-montgomery-county/transforming-lives-for-generations-pottstown-montgomery-county-community-college-s-pottstown-campus-celebrates-30th-anniversary/article_13586f4a-fffb-42c0-a037-49ef955a1dff.html",
+    "img": ""
+  },
+  {
+    "title": "Hair on Hanover and Sunset Hill Brewing win Pottstown's holiday decorating contest",
+    "category": "News",
+    "summary": "Visitors to downtown Pottstown's Santa Saturday on Dec. 5 voted Hair on Hanover the best holiday window and Sunset Hill Brewing, inside the High Street Terminal, the best indoor decorations. Both displays are up for the rest of the season.",
+    "date": "2026-12-10",
+    "loc": "Downtown Pottstown",
+    "link": "https://montco.today/2026/12/santa-saturday-pottstown-2026/",
+    "img": ""
+  },
+  {
     "title": "Dunham's Sports opens an 88,000-square-foot store in North Coventry",
     "category": "Now Open",
     "summary": "The sporting goods chain's first store in this part of the state holds its grand opening weekend starting Friday, Dec. 11, at the Shoppes at Coventry after a soft opening earlier in the week. The store employs about 55 people.",
@@ -45,6 +81,15 @@
     "img": ""
   },
   {
+    "title": "Limerick remembers 'Chef Mike' Daneker of Sonny's Italian Deli",
+    "category": "News",
+    "summary": "Mike Daneker, the longtime co-owner and chef at Sonny's Italian Deli in Limerick, has died at 67, the deli announced. A celebration of life is set for Monday, Dec. 14, from 5 to 7 p.m. at Catagnus Funeral Home in Royersford.",
+    "date": "2026-12-09",
+    "loc": "Sonny's Italian Deli, Limerick",
+    "link": "https://patch.com/pennsylvania/limerick/chef-mike-daneker-dies-beloved-co-owner-sonnys-italian-deli-limerick",
+    "img": ""
+  },
+  {
     "title": "Providence Town Center's new owner closes $195 million purchase",
     "category": "Development",
     "summary": "New York-based KPR Centers now fully controls the 82-acre Providence Town Center after a $195 million deal, and says it wants to bring in more shops and restaurants. The center, about 94 percent leased, sits amid roughly 3,300 new homes built or planned nearby.",
@@ -81,33 +126,6 @@
     "img": ""
   },
   {
-    "title": "Keron Booth Jr. scores 54 as Phoenixville opens with a double-overtime win",
-    "category": "News",
-    "summary": "The Phantoms' senior point guard put up 54 points, 40 of them after halftime, in a 95-86 double-overtime win over Central Bucks South at the program's tip-off tournament.",
-    "date": "2026-12-05",
-    "loc": "Phoenixville Area High School, Phoenixville",
-    "link": "https://www.pottsmerc.com/2026/12/05/mercury-roundup-dec-4-unstoppable-booth-opens-season-with-54-point-outburst-in-phoenixville-2ot-win-over-cb-south/",
-    "img": ""
-  },
-  {
-    "title": "Pottstown Hospital's revenue drops 31% as Tower trims its losses",
-    "category": "News",
-    "summary": "Tower Health cut its quarterly operating loss to $4 million, but Pottstown Hospital's revenue fell to $23 million after the ICU and endoscopy center closed and nearly 300 jobs were cut there. Tower is expanding the hospital's emergency department.",
-    "date": "2026-12-05",
-    "loc": "Pottstown Hospital, Pottstown",
-    "link": "https://montco.today/2026/12/montco-health-systems-financial-results-pottstown-holy-redeemer/",
-    "img": ""
-  },
-  {
-    "title": "Spring City and East Vincent pension plans come back strong in state audits",
-    "category": "News",
-    "summary": "State audits found East Vincent's non-uniformed pension plan fully funded at 108%, while Spring City's funding rose to 94.6% from 81.7% two years earlier. Neither municipality drew new findings.",
-    "date": "2026-12-05",
-    "loc": "Spring City and East Vincent Township",
-    "link": "https://www.mychesco.com/a/communities/spring-city/east-vincent-spring-city-strengthen-municipal-pension-funding/",
-    "img": ""
-  },
-  {
     "title": "Pennhurst data center opponents win a seat in court",
     "category": "Development",
     "summary": "A Chester County judge granted intervenor status to East Vincent Advocacy and the owners of the neighboring Eden Valley Farm, letting them help the township defend its May rejection of a 1.9-million-square-foot data center at the former Pennhurst site. No new court dates are set.",
@@ -123,24 +141,6 @@
     "date": "2026-12-04",
     "loc": "Colonial Theatre, 227 Bridge St., Phoenixville",
     "link": "https://wmmr.com/event/preston-steves-christmas-miracle-2026/",
-    "img": ""
-  },
-  {
-    "title": "Firebird Festival expects 10,000; organizers urge skipping nearby parking",
-    "category": "News",
-    "summary": "The Firebird burns at 6 p.m. Dec. 12 at Reservoir Park, with festivities from 3 p.m. Organizers suggest the procession from Studio 323 or the Firebird Express bus instead of parking near the park.",
-    "date": "2026-12-04",
-    "loc": "Reservoir Park, 601 Franklin Ave., Phoenixville",
-    "link": "https://patch.com/pennsylvania/phoenixville/patch-am-heading-firebird-festival-plan-crowds-par-nodx-20261204",
-    "img": ""
-  },
-  {
-    "title": "Ursinus holds tuition flat for a second straight year",
-    "category": "News",
-    "summary": "Ursinus College will keep its published tuition at $61,500 for 2027-28, unchanged since 2025-26. Eligible Montgomery County students entering in fall 2027 can still attend tuition-free through the college's Montgomery County Tuition Promise.",
-    "date": "2026-12-02",
-    "loc": "Ursinus College, Collegeville",
-    "link": "https://vista.today/2026/12/ursinus-college-tuition-freeze-second-consecutive-year/",
     "img": ""
   },
   {

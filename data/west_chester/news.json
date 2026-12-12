@@ -1,11 +1,65 @@
 [
   {
-    "title": "KeyBank Foundation commits $750,000 to Chester County OIC",
+    "title": "Sensory FIT's founder is starting over after floods closed her Malvern play space",
+    "category": "Closed",
+    "summary": "The sensory-friendly play and fitness space for children, teens and adults with disabilities, which began in Exton Square Mall in 2023, shut for good after repeated water leaks from above its Malvern location, the last in June. A crowdfunding effort is under way to help founder Megan Simmons, an occupational therapist.",
+    "date": "2026-12-12",
+    "loc": "Malvern",
+    "link": "https://www.inquirer.com/news/pennsylvania/sensory-fit-malvern-play-space-20261212.html",
+    "img": ""
+  },
+  {
+    "title": "Chester County's first Paris Baguette is open in Malvern",
+    "category": "Now Open",
+    "summary": "The bakery-cafe chain opened Dec. 7 at 50 National Ave. in East Whiteland, run by husband-and-wife franchisees who spent two decades in IT consulting. It is open daily from 6 a.m. to 9 p.m.",
+    "date": "2026-12-12",
+    "loc": "50 National Ave., Malvern",
+    "link": "https://vista.today/2026/12/paris-baguette-malvern-chester-county/",
+    "img": ""
+  },
+  {
+    "title": "West Chester weighs its first garage parking rate increase in about eight years",
     "category": "News",
-    "summary": "The multiyear gift will expand job training and adult education for unemployed and underemployed residents of Coatesville and southern Chester County. Chester County OIC has run adult classes, GED testing and workforce reentry programs since 1979.",
+    "summary": "The borough's parking director and its garage operator told the Parking Committee this week that it is time to raise rates at borough-managed garages starting next year, for both monthly and hourly parkers. The Bicentennial Garage is largely at capacity, they said.",
     "date": "2026-12-11",
-    "loc": "Coatesville",
-    "link": "https://vista.today/2026/12/keybank-invests-chester-county-oic/",
+    "loc": "Downtown West Chester",
+    "link": "https://hellowestchester-newsletter.beehiiv.com/p/west-chester-weekly-news-roundup-dec-11-2026",
+    "img": ""
+  },
+  {
+    "title": "West Chester Fire Department has already passed last year's call total",
+    "category": "News",
+    "summary": "The department had answered 1,885 calls by the end of November, 110 more than in all of 2025, Chief Mark Scanlon told a Borough Council committee.",
+    "date": "2026-12-11",
+    "loc": "West Chester",
+    "link": "https://hellowestchester-newsletter.beehiiv.com/p/west-chester-weekly-news-roundup-dec-11-2026",
+    "img": ""
+  },
+  {
+    "title": "Rustin students will wrap your gifts Dec. 21 to support cancer patients",
+    "category": "News",
+    "summary": "The Rustin High School chapter of Everyday Hope, a West Chester nonprofit that sends care packages to oncology units, is holding its third annual gift-wrapping fundraiser in the school cafeteria. Drop off a bag of presents for $25 and pick them up wrapped and tagged the same day; sign-up is required.",
+    "date": "2026-12-11",
+    "loc": "Rustin High School, West Chester",
+    "link": "https://hellowestchester-newsletter.beehiiv.com/p/west-chester-weekly-news-roundup-dec-11-2026",
+    "img": ""
+  },
+  {
+    "title": "WCU freshman Leah Richie breaks a 15-year-old school record in the 600 meters",
+    "category": "News",
+    "summary": "Richie ran 1:37.09 at the Seahawk Shootout on Staten Island on Dec. 11, topping a West Chester University indoor mark set in 2011. The Golden Rams' women's 4x400 relay also won its race.",
+    "date": "2026-12-11",
+    "loc": "West Chester University, West Chester",
+    "link": "https://wcupagoldenrams.com/news/2026/12/11/womens-track-field-one-school-record-and-one-first-place-effort-highlight-womens-track-field-at-seahawk-shootout.aspx",
+    "img": ""
+  },
+  {
+    "title": "Brandywine Valley SPCA's Mega Adoption weekend runs through Sunday",
+    "category": "News",
+    "summary": "Every dog and cat is $35 to adopt on Dec. 12-13, from 11 a.m. to 5 p.m., at the West Chester shelter and the SPCA's other sites. All pets are spayed or neutered, microchipped and vaccinated.",
+    "date": "2026-12-11",
+    "loc": "Brandywine Valley SPCA, West Chester",
+    "link": "https://6abc.com/post/hundreds-animals-ready-find-homes-during-mega-adoption-event-brandywine-valley-spca-weekend/20146785/",
     "img": ""
   },
   {
@@ -24,6 +78,15 @@
     "date": "2026-12-11",
     "loc": "Great Valley School District, Malvern",
     "link": "https://www.mychesco.com/a/education/school-districts/great-valley-sd/great-valley-secures-400000-to-address-failing-school-roofs/",
+    "img": ""
+  },
+  {
+    "title": "State sends $300,000 to West Chester Area schools for high school boilers",
+    "category": "News",
+    "summary": "The grant supports boiler projects at Rustin, East and Henderson high schools. The Brandywine Conservancy and Museum of Art received another $150,000 for a viewing terrace and history pavilion and for trail work.",
+    "date": "2026-12-10",
+    "loc": "West Chester Area School District, West Chester",
+    "link": "https://www.mychesco.com/a/news/state-directs-450000-to-west-chester-schools-brandywine/",
     "img": ""
   },
   {
@@ -81,18 +144,9 @@
     "img": ""
   },
   {
-    "title": "Christkindlmarkt brings 100-plus vendors downtown on Dec. 12",
-    "category": "News",
-    "summary": "The chamber's holiday market runs 11 a.m. to 6 p.m. Saturday, with carolers on Dec. 11-12 and a concert near the borough's 28-foot tree. Chester County Hospital's holiday-weekend programming continues through New Year's.",
-    "date": "2026-12-08",
-    "loc": "Downtown West Chester",
-    "link": "https://www.mychesco.com/a/communities/west-chester/west-chester-rings-in-another-weekend-of-christmas-cheer/",
-    "img": ""
-  },
-  {
     "title": "Easton's band and Master's Baker take top prizes at the West Chester Christmas Parade",
     "category": "News",
-    "summary": "Easton Area's 300-member marching band won the parade's band competition ahead of the combined West Chester Area band and Downingtown, while Master's Baker took best commercial float and Glen Acres best nonprofit entry. Holiday weekends downtown continue with strolling carolers Dec. 11-12 and free photos with Santa.",
+    "summary": "Easton Area's 300-member marching band won the parade's band competition ahead of the combined West Chester Area band, while Master's Baker took best commercial float and Glen Acres Elementary's chorus best nonprofit entry.",
     "date": "2026-12-08",
     "loc": "Gay & High Streets, West Chester",
     "link": "https://vista.today/2026/12/winners-west-chester-christmas-parade-announced/",
@@ -114,15 +168,6 @@
     "date": "2026-12-05",
     "loc": "Brandywine Museum of Art, Chadds Ford",
     "link": "https://www.mychesco.com/a/entertainment/family-fun/brandywine-museum-opens-ice-rink-with-a-day-of-winter-festivities/",
-    "img": ""
-  },
-  {
-    "title": "Trulieve moves its medical dispensary to Route 100 in Exton",
-    "category": "Now Open",
-    "summary": "The relocated medical marijuana dispensary is already serving patients at 801 N. Pottstown Pike, with a ribbon-cutting grand opening set for Friday, Dec. 11.",
-    "date": "2026-12-05",
-    "loc": "801 N. Pottstown Pike, Exton",
-    "link": "https://www.mychesco.com/a/news/business/trulieve-expands-medical-marijuana-access-with-exton-move/",
     "img": ""
   },
   {
@@ -153,15 +198,6 @@
     "img": ""
   },
   {
-    "title": "WCU sends off 1,114 winter graduates in four ceremonies Dec. 11-12",
-    "category": "News",
-    "summary": "West Chester University holds winter commencement at Hollinger Field House on Friday evening and Saturday, Dec. 11-12, for 838 undergraduates and 276 graduate students. Tickets are required, ceremonies are livestreamed, and the Sharpless and New Street garages park free.",
-    "date": "2026-12-04",
-    "loc": "Hollinger Field House, West Chester University",
-    "link": "https://www.mychesco.com/a/education/colleges-universities/wcu/west-chester-university-prepares-for-1114-winter-graduates/",
-    "img": ""
-  },
-  {
     "title": "Downtown West Chester's holiday pop-up bars are open",
     "category": "News",
     "summary": "Station 142 is back as Miracle on Market Street through Jan. 17, The Social Lounge has become The Snow Globe, and Hotel Indigo's basement bar is running North Pole Social. U Pretty Things hosts a Saturday Holiday Collective on North Main Street until Christmas.",
@@ -182,37 +218,10 @@
   {
     "title": "More than 30 gingerbread entries are on display at the Historic Courthouse",
     "category": "News",
-    "summary": "The Chester County Welcome Center's second gingerbread competition is up at 21 W. Market St., with free public voting through Dec. 22 and winners named Dec. 23. The center also collects Toys for Tots donations through Dec. 10.",
+    "summary": "The Chester County Welcome Center's second gingerbread competition is up at 21 W. Market St., with free public voting through Dec. 22 and winners named Dec. 23.",
     "date": "2026-12-03",
     "loc": "Historic Courthouse, 21 W. Market St., West Chester",
     "link": "https://www.mychesco.com/a/entertainment/gingerbread-creations-bring-sweet-holiday-fun-to-west-chester/",
-    "img": ""
-  },
-  {
-    "title": "BODYBAR Pilates opens a reformer studio in Eagleview",
-    "category": "Now Open",
-    "summary": "The new Eagleview studio has 14 reformers.",
-    "date": "2026-12-02",
-    "loc": "232 Eagleview Blvd., Exton",
-    "link": "https://www.inquirer.com/news/pennsylvania/chester-county-tax-hike-proposal-data-centers-20261202.html",
-    "img": ""
-  },
-  {
-    "title": "Dublin Brewing Company aims for a Dec. 11 grand opening in Downingtown",
-    "category": "Opening Soon",
-    "summary": "After more than four years of permitting and construction delays, owner and Dublin native Brendan FitzGerald is targeting Dec. 11 to open his Irish-style brewpub. The 6,500-square-foot space has a brewhouse, kitchen, taproom and event room.",
-    "date": "2026-12-02",
-    "loc": "137 Wallace Ave, Downingtown",
-    "link": "https://vista.today/2026/12/dublin-brewing-company-grand-opening/",
-    "img": ""
-  },
-  {
-    "title": "Residents post $25,000 to keep Forsythe Farm standing during appeal",
-    "category": "Development",
-    "summary": "Save Forsythe Farm raised more than $26,000 in about two weeks and delivered the court-required check Monday, pausing demolition of the West Goshen farmhouse while it appeals. The group is now raising $35,000 for legal costs.",
-    "date": "2026-12-01",
-    "loc": "905 Westtown Road, West Goshen",
-    "link": "https://www.inquirer.com/news/pennsylvania/forsythe-farm-west-goshen-20261201.html",
     "img": ""
   }
 ]
