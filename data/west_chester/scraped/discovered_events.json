@@ -26,32 +26,6 @@
     "action_link": "https://yellowsprings.org/events/ceramics-national/"
   },
   {
-    "id": "discovered_charlie_brown_holiday_jazz_20261211",
-    "type": "event",
-    "title": "Charlie Brown Holiday Jazz",
-    "venue_info": {
-      "name": "The Kennett Flash, Kennett Square",
-      "location": {
-        "lat": 39.847,
-        "lng": -75.713
-      }
-    },
-    "raw_date_string": "Dec 11, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "All Ages"
-      ],
-      "price": "$13-$28",
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettflash.org/event/sold-out-charlie-brown-holiday-jazz-vince-guaraldi-interpreted-and-performed-by-dave-mattock/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
     "id": "discovered_bruce_klauber_swings_frank_sinatra_20261212",
     "type": "event",
     "title": "Bruce Klauber Swings Frank Sinatra",
@@ -717,32 +691,6 @@
     "action_link": "https://brandywine.org/trains"
   },
   {
-    "id": "discovered_holiday_pops_immaculata_20261211",
-    "type": "event",
-    "title": "Chesco Pops: Holiday Pops",
-    "venue_info": {
-      "name": "Immaculata University Alumnae Hall, Malvern",
-      "location": {
-        "lat": 40.0343,
-        "lng": -75.557
-      }
-    },
-    "raw_date_string": "Dec 11, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Holiday",
-        "Indoor",
-        "Family Friendly"
-      ],
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://chescopops.org/tickets-performances/"
-  },
-  {
     "id": "discovered_yuletide_at_winterthur_20261121",
     "type": "event",
     "title": "Yuletide at Winterthur",
@@ -1233,31 +1181,6 @@
       "image": ""
     },
     "action_link": "https://www.peopleslight.org/whats-on/events/2026/from-seed-to-blossom/"
-  },
-  {
-    "id": "discovered_polar_express_pajama_night_20261211",
-    "type": "event",
-    "title": "\"The Polar Express\" Read-Aloud Pajama Night",
-    "venue_info": {
-      "name": "Brandywine Museum of Art, Chadds Ford",
-      "location": {
-        "lat": 39.8696,
-        "lng": -75.5928
-      }
-    },
-    "raw_date_string": "Dec 11, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family",
-        "Holiday"
-      ],
-      "price": ""
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.brandywine.org/museum/events/polar-express-read-aloud-pajama-night-4"
   },
   {
     "id": "discovered_kid_charlemagne_steely_dan_20270123",
@@ -2306,32 +2229,6 @@
     "action_link": "https://kennettflash.org/event/nini-camps-heather-mae/kennett-flash/kennett-square-pennsylvania/"
   },
   {
-    "id": "discovered_drumroll_please_launch_party_20261211",
-    "type": "event",
-    "title": "Drumroll Please Project Launch Party: Benefit Concert for Coatesville VA Veterans",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9619,
-        "lng": -75.6047
-      }
-    },
-    "raw_date_string": "Dec 11, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "Benefit"
-      ],
-      "price": "$20 advance / $30 door",
-      "time": "7:30 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.drumrollpleaseproject.org/launch"
-  },
-  {
     "id": "discovered_cchc_holiday_history_stroll_20261213",
     "type": "event",
     "title": "Holiday History Stroll",
@@ -2463,32 +2360,6 @@
     "action_link": "https://www.winterthur.org/calendar/brunch-with-santa-17/"
   },
   {
-    "id": "discovered_winterthur_cider_cheese_tasting_20261211",
-    "type": "event",
-    "title": "The Perfect Pair: A Cider and Cheese Tasting at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 11, 2026",
-    "attributes": {
-      "category": "Food & Drink",
-      "vibes": [
-        "Holiday",
-        "21+"
-      ],
-      "time": "6:00 PM",
-      "price": "$52"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/the-perfect-pair-a-cider-and-cheese-tasting/"
-  },
-  {
     "id": "discovered_apricity_holiday_market_20261213",
     "type": "event",
     "title": "Apricity Gardens Holiday Market",
@@ -2568,32 +2439,6 @@
       "image": ""
     },
     "action_link": "https://www.winterthur.org/calendar/secret-inspiration-book/"
-  },
-  {
-    "id": "discovered_natures_aglow_luminary_stroll_20261211",
-    "type": "event",
-    "title": "Nature's Aglow Luminary Holiday Stroll",
-    "venue_info": {
-      "name": "Springton Manor Farm, Glenmoore",
-      "location": {
-        "lat": 40.0703,
-        "lng": -75.7778
-      }
-    },
-    "raw_date_string": "Dec 11, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Free",
-        "Outdoor",
-        "Holiday"
-      ],
-      "price": "Free"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/family-fun/hundreds-of-lights-will-transform-springton-manor-farm/"
   },
   {
     "id": "discovered_brandywine_ice_rink_20261218",
@@ -3008,5 +2853,81 @@
       "image": ""
     },
     "action_link": "https://kennettflash.org/event/the-elvis-jackson-attraction/kennett-flash/kennett-square-pennsylvania/"
+  },
+  {
+    "id": "discovered_yellow_springs_art_show_20270424",
+    "type": "event",
+    "title": "54th Annual Yellow Springs Art Show",
+    "venue_info": {
+      "name": "Historic Yellow Springs, Chester Springs",
+      "location": {
+        "lat": 40.0871,
+        "lng": -75.6392
+      }
+    },
+    "raw_date_string": "Apr 24 - May 9, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Art Show"
+      ],
+      "time": "10:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://yellowsprings.org/events/yellow-springs-art-show/"
+  },
+  {
+    "id": "discovered_little_night_of_music_chabrelle_20270115",
+    "type": "event",
+    "title": "A Little Night of Music: Chabrelle Through the Ages",
+    "venue_info": {
+      "name": "People's Light, Malvern",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.5432
+      }
+    },
+    "raw_date_string": "Jan 15, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "6:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.peopleslight.org/whats-on/a-little-night-of-music/"
+  },
+  {
+    "id": "discovered_holiday_choral_concert_avon_grove_20261218",
+    "type": "event",
+    "title": "Holiday Choral Concert: Avon Grove High School",
+    "venue_info": {
+      "name": "Brandywine Museum of Art, Chadds Ford",
+      "location": {
+        "lat": 39.8694,
+        "lng": -75.5929
+      }
+    },
+    "raw_date_string": "Dec 18, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Indoor",
+        "Holiday",
+        "Family Friendly"
+      ],
+      "price": "Free with museum admission",
+      "time": "10:30 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brandywine.org/museum/events/holiday-choral-concert-avon-grove-high-school"
   }
 ]
