@@ -26,32 +26,6 @@
     "action_link": "https://yellowsprings.org/events/ceramics-national/"
   },
   {
-    "id": "discovered_bruce_klauber_swings_frank_sinatra_20261212",
-    "type": "event",
-    "title": "Bruce Klauber Swings Frank Sinatra",
-    "venue_info": {
-      "name": "The Kennett Flash, Kennett Square",
-      "location": {
-        "lat": 39.847,
-        "lng": -75.713
-      }
-    },
-    "raw_date_string": "Dec 12, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "All Ages"
-      ],
-      "price": "$30-$33",
-      "time": "8:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettflash.org/event/bruce-klauber-swings-frank-sinatra/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
     "id": "discovered_yellow_springs_holiday_stroll_20261213",
     "type": "event",
     "title": "Yellow Springs Holiday Stroll",
@@ -333,33 +307,6 @@
     "action_link": "https://www.brandywine.org/museum/events/sensory-friendly-evening-brandywine-railroad-2"
   },
   {
-    "id": "discovered_ccchoral_winter_holiday_concert_20261212",
-    "type": "event",
-    "title": "Chester County Choral Society Winter Holiday Concert",
-    "venue_info": {
-      "name": "Church of the Good Samaritan, Paoli",
-      "location": {
-        "lat": 40.0416,
-        "lng": -75.4823
-      }
-    },
-    "raw_date_string": "Dec 12, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Classical"
-      ],
-      "price": "Ticketed",
-      "time": "7:30 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://chescochoral.org/events"
-  },
-  {
     "id": "discovered_brandywine_ballet_nutcracker_20261218",
     "type": "event",
     "title": "Brandywine Ballet: The Nutcracker",
@@ -436,31 +383,6 @@
     "action_link": "https://www.wcupa.edu/OCA/wcu-Live/"
   },
   {
-    "id": "discovered_ccl_holiday_craft_show_20261212",
-    "type": "event",
-    "title": "Chester County Library Holiday Craft Show",
-    "venue_info": {
-      "name": "Chester County Library, Exton",
-      "location": {
-        "lat": 40.0315,
-        "lng": -75.6285
-      }
-    },
-    "raw_date_string": "Dec 12, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Shopping",
-        "Holiday"
-      ],
-      "time": "9:30 AM - 3:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://chescolibraries.org/?p=467400"
-  },
-  {
     "id": "discovered_longwood_garden_railway_20261016",
     "type": "event",
     "title": "Garden Railway at Longwood Gardens",
@@ -483,32 +405,6 @@
       "image": ""
     },
     "action_link": "https://longwoodgardens.org/events-performances/events/garden-railway"
-  },
-  {
-    "id": "discovered_ahm_santafest_20261212",
-    "type": "event",
-    "title": "SantaFest! Santa Arrives by Helicopter",
-    "venue_info": {
-      "name": "American Helicopter Museum, West Chester",
-      "location": {
-        "lat": 39.9787,
-        "lng": -75.5843
-      }
-    },
-    "raw_date_string": "Dec 12, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family Friendly",
-        "Holiday"
-      ],
-      "price": "$15 adults, $14 children",
-      "time": "10:00 AM - 1:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.helicoptermuseum.org/event-details/santafest-1"
   },
   {
     "id": "discovered_barley_best_christmas_pageant_20261204",
@@ -610,34 +506,6 @@
       "image": ""
     },
     "action_link": "https://midnightinthesquare.com/"
-  },
-  {
-    "id": "discovered_downingtown_christmas_parade_20261212",
-    "type": "event",
-    "title": "Downingtown Good Neighbor Christmas Parade",
-    "venue_info": {
-      "name": "Kerr Park, Downingtown",
-      "location": {
-        "lat": 40.0063,
-        "lng": -75.7017
-      }
-    },
-    "raw_date_string": "Dec 12, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Free",
-        "Outdoor",
-        "Holiday",
-        "Family Friendly"
-      ],
-      "price": "Free",
-      "time": "3:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.downingtown.org/Calendar.aspx?EID=1477"
   },
   {
     "id": "discovered_malvern_history_center_holidays_20261219",
@@ -1340,33 +1208,6 @@
     "action_link": "https://www.farmhousepeopleslight.com/santabrunch"
   },
   {
-    "id": "discovered_breakfast_with_the_trains_20261212",
-    "type": "event",
-    "title": "Breakfast with the Trains",
-    "venue_info": {
-      "name": "Brandywine Museum of Art, Chadds Ford",
-      "location": {
-        "lat": 39.8693,
-        "lng": -75.5933
-      }
-    },
-    "raw_date_string": "Dec 12, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Family-Friendly"
-      ],
-      "price": "$35 ($25 members)",
-      "time": "8:30 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.brandywine.org/museum/events/breakfast-trains-6"
-  },
-  {
     "id": "discovered_breakfast_with_the_trains_20261213",
     "type": "event",
     "title": "Breakfast with the Trains",
@@ -1707,32 +1548,6 @@
     "action_link": "https://kennettflash.org/event/the-hoppin-john-orchestra-mardi-gras-show-3/kennett-flash/kennett-square-pennsylvania/"
   },
   {
-    "id": "discovered_wc_photos_santa_concert_20261212",
-    "type": "event",
-    "title": "Photos with Santa & Free Holiday Concert",
-    "venue_info": {
-      "name": "Downtown West Chester, West Chester",
-      "location": {
-        "lat": 39.9601,
-        "lng": -75.6055
-      }
-    },
-    "raw_date_string": "Dec 12, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Free"
-      ],
-      "price": "Free",
-      "time": "2:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.greaterwestchester.com/lightsupchristmasparade.html"
-  },
-  {
     "id": "discovered_bb_eve_of_battle_20270515",
     "type": "event",
     "title": "The Eve of the Battle Dinner at Washington's Headquarters",
@@ -1757,59 +1572,6 @@
       "image": ""
     },
     "action_link": "https://www.brandywinebattlefield.org/events/"
-  },
-  {
-    "id": "discovered_cccb_holiday_concert_20261212",
-    "type": "event",
-    "title": "Chester County Concert Band Free Holiday Concert",
-    "venue_info": {
-      "name": "Fugett Middle School, West Chester",
-      "location": {
-        "lat": 39.9741,
-        "lng": -75.5783
-      }
-    },
-    "raw_date_string": "Dec 12, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Free"
-      ],
-      "price": "Free",
-      "time": "2:30 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.cccband.org/schedules.html"
-  },
-  {
-    "id": "discovered_winterthur_holiday_nights_20261211",
-    "type": "event",
-    "title": "Holiday Nights at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 11 - 12, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Evening"
-      ],
-      "price": "Ticketed",
-      "time": "5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/holiday-nights-5/"
   },
   {
     "id": "discovered_winterthur_holiday_nights_20261218",
@@ -2282,32 +2044,6 @@
     "action_link": "https://kennettflash.org/event/frank-viele-with-special-guest-rees-shad/kennett-flash/kennett-square-pennsylvania/"
   },
   {
-    "id": "discovered_winterthur_candlelight_concert_20261212",
-    "type": "event",
-    "title": "Candlelight Concert with OperaDelaware at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 12, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Holiday",
-        "Indoor"
-      ],
-      "price": "$38-$40; members $34-$36; students $18-$20; children $14-$16",
-      "time": "6:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/candlelight-concert-2/"
-  },
-  {
     "id": "discovered_winterthur_brunch_with_santa_20261212",
     "type": "event",
     "title": "Brunch with Santa at Winterthur",
@@ -2466,33 +2202,6 @@
     "action_link": "https://www.brandywine.org/museum/events/brandywine-ice-rink"
   },
   {
-    "id": "discovered_santa_at_the_mill_anselma_20261212",
-    "type": "event",
-    "title": "Santa at the Mill",
-    "venue_info": {
-      "name": "The Mill at Anselma, Chester Springs",
-      "location": {
-        "lat": 40.0822,
-        "lng": -75.6536
-      }
-    },
-    "raw_date_string": "Dec 12, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Family-Friendly",
-        "Historic"
-      ],
-      "price": "$10 adults, $5 seniors and youth",
-      "time": "10:00 AM - 4:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/family-fun/santa-brings-holiday-cheer-to-historic-mill-in-chester-springs/"
-  },
-  {
     "id": "discovered_bookbinding_level_ii_sugartown_20270327",
     "type": "event",
     "title": "Bookbinding Workshop Level II",
@@ -2519,33 +2228,6 @@
     "action_link": "https://historicsugartown.org/events/bookbinding-workshop-level-ii/2027-03-27/"
   },
   {
-    "id": "discovered_cchc_crafternoon_cookies_lanterns_20261212",
-    "type": "event",
-    "title": "Crafternoons: Cookie Decorating & Paper Lanterns",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9619,
-        "lng": -75.6047
-      }
-    },
-    "raw_date_string": "Dec 12, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Family Friendly",
-        "Crafts"
-      ],
-      "price": "$10 adults; $8 seniors and children 6-18",
-      "time": "12:00 PM - 2:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://mycchc.org/calendar-events/saturday-crafternoons-holiday-activities-for-the-family/2026-12-12/"
-  },
-  {
     "id": "discovered_enchanted_christmas_ball_20261220",
     "type": "event",
     "title": "Enchanted Christmas Ball at Beale Manor",
@@ -2569,32 +2251,6 @@
       "image": ""
     },
     "action_link": "https://www.mychesco.com/a/news/health-medical/family-medicine/storybook-characters-bring-christmas-ball-to-parkesburg/"
-  },
-  {
-    "id": "discovered_jenkins_winter_luminary_nights_20261211",
-    "type": "event",
-    "title": "Winter Luminary Nights at Jenkins Arboretum",
-    "venue_info": {
-      "name": "Jenkins Arboretum & Gardens, Devon",
-      "location": {
-        "lat": 40.0573,
-        "lng": -75.4396
-      }
-    },
-    "raw_date_string": "Dec 11 - 12, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Outdoor",
-        "Holiday"
-      ],
-      "price": "$25 member car / $35 non-member car",
-      "time": "5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.jenkinsarboretum.org/luminary/"
   },
   {
     "id": "discovered_gingerbread_display_20261205",
@@ -2929,5 +2585,57 @@
       "image": ""
     },
     "action_link": "https://www.brandywine.org/museum/events/holiday-choral-concert-avon-grove-high-school"
+  },
+  {
+    "id": "discovered_hezekiah_jones_candlelight_20261220",
+    "type": "event",
+    "title": "Hezekiah Jones & Friends: Third Annual Candlelight Concert",
+    "venue_info": {
+      "name": "St. Matthew's Lutheran Church, Chester Springs",
+      "location": {
+        "lat": 40.0978,
+        "lng": -75.6672
+      }
+    },
+    "raw_date_string": "Dec 20, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Free",
+        "Holiday"
+      ],
+      "price": "Free (donations welcome)",
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.mychesco.com/a/entertainment/music/hezekiah-jones-marks-album-milestone-with-free-concert/"
+  },
+  {
+    "id": "discovered_winterthur_guaraldi_20261219",
+    "type": "event",
+    "title": "Christmastime Is Here: The Music of Vince Guaraldi",
+    "venue_info": {
+      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
+      "location": {
+        "lat": 39.8061,
+        "lng": -75.5983
+      }
+    },
+    "raw_date_string": "Dec 19, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Holiday",
+        "Family"
+      ],
+      "price": "$28-$30; members $24-$26; children $10-$12",
+      "time": "2:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.winterthur.org/calendar/christmastime-is-here-the-music-of-vince-guaraldi/"
   }
 ]
