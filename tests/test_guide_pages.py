@@ -95,7 +95,7 @@ class PageTests(unittest.TestCase):
                 json.dump(GUIDES, f)
             generate_guide_pages(path, tmp, AREA, today=TODAY)
             index = open(os.path.join(tmp, 'guides', 'index.html'), encoding='utf-8').read()
-            self.assertLess(index.index('Right now'), index.index('Any time of year'))
+            self.assertLess(index.index('Right now'), index.index('About Phoenixville'))
             self.assertLess(index.index('Other seasons'), index.index('Already happened'))
             self.assertIn('was Dec 12', index)
             page = open(os.path.join(tmp, 'guides', 'firebird', 'index.html'), encoding='utf-8').read()
