@@ -1,56 +1,5 @@
 [
   {
-    "id": "discovered_ceramics_national_20261106",
-    "type": "event",
-    "title": "Ceramics National",
-    "venue_info": {
-      "name": "Historic Yellow Springs, Chester Springs",
-      "location": {
-        "lat": 40.0871,
-        "lng": -75.6392
-      }
-    },
-    "raw_date_string": "Nov 6 - Dec 13, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Free",
-        "Indoor"
-      ],
-      "price": "Free",
-      "time": "10:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://yellowsprings.org/events/ceramics-national/"
-  },
-  {
-    "id": "discovered_yellow_springs_holiday_stroll_20261213",
-    "type": "event",
-    "title": "Yellow Springs Holiday Stroll",
-    "venue_info": {
-      "name": "Historic Yellow Springs, Chester Springs",
-      "location": {
-        "lat": 40.0871,
-        "lng": -75.6392
-      }
-    },
-    "raw_date_string": "Dec 13, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Outdoor",
-        "Holiday"
-      ],
-      "time": "2:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://yellowsprings.org/events/holiday-stroll/"
-  },
-  {
     "id": "discovered_tinsel_on_the_town_20261217",
     "type": "event",
     "title": "Tinsel on the Town",
@@ -175,32 +124,6 @@
       "image": ""
     },
     "action_link": "https://longwoodgardens.org/events-performances/events/longwood-christmas_1"
-  },
-  {
-    "id": "discovered_ksq_holiday_village_market_20261212",
-    "type": "event",
-    "title": "Kennett Square Holiday Village Market",
-    "venue_info": {
-      "name": "The Creamery of Kennett Square, Kennett Square",
-      "location": {
-        "lat": 39.8437,
-        "lng": -75.7138
-      }
-    },
-    "raw_date_string": "Dec 12 - 13, 2026",
-    "attributes": {
-      "category": "Festival",
-      "vibes": [
-        "Outdoor",
-        "Shopping",
-        "Family Friendly"
-      ],
-      "time": "11:00 AM - 5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettcollaborative.org/holidayvillagemarket/"
   },
   {
     "id": "discovered_kf_tarkus_elp_20270116",
@@ -405,31 +328,6 @@
       "image": ""
     },
     "action_link": "https://longwoodgardens.org/events-performances/events/garden-railway"
-  },
-  {
-    "id": "discovered_barley_best_christmas_pageant_20261204",
-    "type": "event",
-    "title": "The Best Christmas Pageant Ever (Barley Sheaf Players)",
-    "venue_info": {
-      "name": "The Barley Sheaf Players, Lionville (Exton)",
-      "location": {
-        "lat": 40.0486,
-        "lng": -75.6481
-      }
-    },
-    "raw_date_string": "Dec 4 - 13, 2026",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Holiday",
-        "Kids & Family"
-      ],
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.barleysheaf.org/the-best-christmas-pageant-ever"
   },
   {
     "id": "discovered_barley_scorpions_nest_20270115",
@@ -1181,60 +1079,6 @@
     "action_link": "https://peopleslight.org/whats-on/20262027-season/hearth-songs/"
   },
   {
-    "id": "discovered_santa_brunch_at_the_farmhouse_20261213",
-    "type": "event",
-    "title": "Santa Brunch at The Farmhouse at People's Light",
-    "venue_info": {
-      "name": "The Farmhouse at People's Light, Malvern",
-      "location": {
-        "lat": 40.0445,
-        "lng": -75.5432
-      }
-    },
-    "raw_date_string": "Dec 13, 2026",
-    "attributes": {
-      "category": "Food & Drink",
-      "vibes": [
-        "Holiday",
-        "Family-Friendly",
-        "Indoor"
-      ],
-      "price": "$45 adults, $20 kids",
-      "time": "10:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.farmhousepeopleslight.com/santabrunch"
-  },
-  {
-    "id": "discovered_breakfast_with_the_trains_20261213",
-    "type": "event",
-    "title": "Breakfast with the Trains",
-    "venue_info": {
-      "name": "Brandywine Museum of Art, Chadds Ford",
-      "location": {
-        "lat": 39.8693,
-        "lng": -75.5933
-      }
-    },
-    "raw_date_string": "Dec 13, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Family-Friendly"
-      ],
-      "price": "$35 ($25 members)",
-      "time": "8:30 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.brandywine.org/museum/events/breakfast-trains-7"
-  },
-  {
     "id": "discovered_bookbinding_workshop_level_i_20270313",
     "type": "event",
     "title": "Bookbinding Workshop Level I",
@@ -1496,32 +1340,6 @@
     "action_link": "https://longwoodgardens.org/events-performances/events/curtis-student-recitals"
   },
   {
-    "id": "discovered_kf_open_mic_butch_zito_20261213",
-    "type": "event",
-    "title": "The Legendary Kennett Flash Open Mic Night",
-    "venue_info": {
-      "name": "The Kennett Flash, Kennett Square",
-      "location": {
-        "lat": 39.847,
-        "lng": -75.713
-      }
-    },
-    "raw_date_string": "Dec 13, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "Community"
-      ],
-      "price": "Free",
-      "time": "6:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettflash.org/event/the-legendary-kennett-flash-open-mic-night-hosted-by-butch-zito/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
     "id": "discovered_kf_hoppin_john_mardi_gras_20270130",
     "type": "event",
     "title": "The Hoppin' John Orchestra Mardi Gras Show",
@@ -1625,31 +1443,6 @@
       "image": ""
     },
     "action_link": "https://mycchc.org/calendar-events/season-of-lights-copy/"
-  },
-  {
-    "id": "discovered_salt_newsies_20261120",
-    "type": "event",
-    "title": "SALT Performing Arts: Disney's Newsies",
-    "venue_info": {
-      "name": "SALT Performing Arts, Chester Springs",
-      "location": {
-        "lat": 40.0871,
-        "lng": -75.6392
-      }
-    },
-    "raw_date_string": "Nov 20 - Dec 13, 2026",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Indoor",
-        "Family Friendly",
-        "Musical"
-      ]
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/arts-culture/salt-brings-disneys-newsies-to-chester-springs-for-the-holidays/"
   },
   {
     "id": "discovered_santa_on_the_firetruck_20261219",
@@ -1991,33 +1784,6 @@
     "action_link": "https://kennettflash.org/event/nini-camps-heather-mae/kennett-flash/kennett-square-pennsylvania/"
   },
   {
-    "id": "discovered_cchc_holiday_history_stroll_20261213",
-    "type": "event",
-    "title": "Holiday History Stroll",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9619,
-        "lng": -75.6047
-      }
-    },
-    "raw_date_string": "Dec 13, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Outdoor",
-        "History",
-        "Holiday"
-      ],
-      "price": "$20",
-      "time": "1:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-13/"
-  },
-  {
     "id": "discovered_frank_viele_rees_shad_20270221",
     "type": "event",
     "title": "Frank Viele with Special Guest Rees Shad",
@@ -2044,32 +1810,6 @@
     "action_link": "https://kennettflash.org/event/frank-viele-with-special-guest-rees-shad/kennett-flash/kennett-square-pennsylvania/"
   },
   {
-    "id": "discovered_winterthur_brunch_with_santa_20261212",
-    "type": "event",
-    "title": "Brunch with Santa at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 12 - 13, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Family"
-      ],
-      "price": "$70; members $55; children 3-12 $25",
-      "time": "9:30 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/brunch-with-santa-15/"
-  },
-  {
     "id": "discovered_winterthur_brunch_with_santa_20261219",
     "type": "event",
     "title": "Brunch with Santa at Winterthur",
@@ -2094,34 +1834,6 @@
       "image": ""
     },
     "action_link": "https://www.winterthur.org/calendar/brunch-with-santa-17/"
-  },
-  {
-    "id": "discovered_apricity_holiday_market_20261213",
-    "type": "event",
-    "title": "Apricity Gardens Holiday Market",
-    "venue_info": {
-      "name": "Apricity Gardens, Glenmoore",
-      "location": {
-        "lat": 40.1065,
-        "lng": -75.703
-      }
-    },
-    "raw_date_string": "Dec 13, 2026",
-    "attributes": {
-      "category": "Festival",
-      "vibes": [
-        "Free",
-        "Shopping",
-        "Holiday",
-        "Family Friendly"
-      ],
-      "price": "Free",
-      "time": "11:00 AM - 3:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/family-fun/apricity-gardens-to-host-free-holiday-market-featuring-local-artisans-santa-and-family-fun/"
   },
   {
     "id": "discovered_winterthur_toy_train_display_20261219",
@@ -2533,7 +2245,7 @@
     "media": {
       "image": ""
     },
-    "action_link": "https://yellowsprings.org/events/yellow-springs-art-show/"
+    "action_link": "https://yellowsprings.org/events/"
   },
   {
     "id": "discovered_little_night_of_music_chabrelle_20270115",
@@ -2637,5 +2349,158 @@
       "image": ""
     },
     "action_link": "https://www.winterthur.org/calendar/christmastime-is-here-the-music-of-vince-guaraldi/"
+  },
+  {
+    "id": "discovered_ahm_things_they_left_behind_20270110",
+    "type": "event",
+    "title": "\"The Things They Left Behind\" Book Discussion with Dr. Robert Kodosky",
+    "venue_info": {
+      "name": "American Helicopter Museum, West Chester",
+      "location": {
+        "lat": 39.9907,
+        "lng": -75.5796
+      }
+    },
+    "raw_date_string": "Jan 10, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Talk",
+        "History",
+        "Indoor"
+      ],
+      "price": "$15 adults, $14 kids",
+      "time": "1:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.helicoptermuseum.org/event-details/the-thing-they-left-behind-book-discussion"
+  },
+  {
+    "id": "discovered_barley_baby_20270305",
+    "type": "event",
+    "title": "Baby (Barley Sheaf Players)",
+    "venue_info": {
+      "name": "The Barley Sheaf Players, Lionville (Exton)",
+      "location": {
+        "lat": 40.0486,
+        "lng": -75.6481
+      }
+    },
+    "raw_date_string": "Mar 5 - 20, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Community Theater",
+        "Musical",
+        "Indoor"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.barleysheaf.org/baby"
+  },
+  {
+    "id": "discovered_barley_storyspinners_20270416",
+    "type": "event",
+    "title": "Storyspinners (Barley Sheaf Players)",
+    "venue_info": {
+      "name": "The Barley Sheaf Players, Lionville (Exton)",
+      "location": {
+        "lat": 40.0486,
+        "lng": -75.6481
+      }
+    },
+    "raw_date_string": "Apr 16 - May 1, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Community Theater",
+        "Indoor"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.barleysheaf.org/storyspinners"
+  },
+  {
+    "id": "discovered_barley_snapshots_20270604",
+    "type": "event",
+    "title": "Snapshots: A Musical Scrapbook (Barley Sheaf Players)",
+    "venue_info": {
+      "name": "The Barley Sheaf Players, Lionville (Exton)",
+      "location": {
+        "lat": 40.0486,
+        "lng": -75.6481
+      }
+    },
+    "raw_date_string": "Jun 4 - 19, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Community Theater",
+        "Musical",
+        "Indoor"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.barleysheaf.org/snapshots-a-musical-scrapbook"
+  },
+  {
+    "id": "discovered_sugartown_marbling_20270403",
+    "type": "event",
+    "title": "Intro to Marbling Workshop",
+    "venue_info": {
+      "name": "Historic Sugartown, Malvern",
+      "location": {
+        "lat": 40.0284,
+        "lng": -75.5344
+      }
+    },
+    "raw_date_string": "Apr 3, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Workshop",
+        "Indoor"
+      ],
+      "time": "9:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://historicsugartown.org/events/intro-to-marbling-4/2027-04-03/"
+  },
+  {
+    "id": "discovered_brews_at_the_battlefield_20270626",
+    "type": "event",
+    "title": "Brews at the Battlefield",
+    "venue_info": {
+      "name": "Brandywine Battlefield Park, Chadds Ford",
+      "location": {
+        "lat": 39.8737,
+        "lng": -75.5836
+      }
+    },
+    "raw_date_string": "Jun 26, 2027",
+    "attributes": {
+      "category": "Food & Drink",
+      "vibes": [
+        "Beer",
+        "Outdoor",
+        "21+"
+      ],
+      "price": "$45 ($16 designated driver)",
+      "time": "5:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brandywinebattlefield.org/events/"
   }
 ]
