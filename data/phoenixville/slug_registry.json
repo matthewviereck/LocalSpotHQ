@@ -963,7 +963,7 @@
    "title": "Cheersport Oaks Classic",
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-30",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-13"
   },
   "chester-county-choral-society-winter-holiday-concert": {
    "first_seen": "2026-10-12",
@@ -2361,7 +2361,7 @@
    "title": "Gilligan's Island Themed Bingo at SunnyBrook (January 20th)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-20",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   "girls-exploring-tomorrow-s-technology-gett": {
    "first_seen": "2026-09-30",
@@ -4048,6 +4048,14 @@
    "end": "2027-01-10",
    "last_seen": "2026-12-13"
   },
+  "philadelphia-gift-show": {
+   "first_seen": "2026-12-13",
+   "title": "Philadelphia Gift Show",
+   "venue": "Greater Philadelphia Expo Center",
+   "date": "2027-01-31",
+   "end": "2027-02-02",
+   "last_seen": "2026-12-13"
+  },
   "philadelphia-oddities-curiosities-expo": {
    "first_seen": "2026-07-19",
    "last_seen": "2026-08-16",
@@ -5579,7 +5587,7 @@
    "title": "The Legendary Bob Pantano Dance Party",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-29",
-   "last_seen": "2026-12-12"
+   "last_seen": "2026-12-13"
   },
   "the-lightning-thief-the-percy-jackson-musical-methacton-community-theater": {
    "first_seen": "2026-09-07",
@@ -5657,10 +5665,9 @@
   "the-philly-show-sports-card-memorabilia-show": {
    "first_seen": "2026-08-26",
    "last_seen": "2026-12-13",
-   "title": "Philly Show Sports Card and Memorabilia Show",
-   "venue": "Greater Philadelphia Expo Center",
-   "date": "2026-12-11",
-   "end": "2026-12-13"
+   "title": "The Philly Show – Sports Card & Memorabilia Show",
+   "venue": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
+   "date": "2026-12-13"
   },
   "the-philly-vintage-flea-enormous-vintage-clothing-market": {
    "first_seen": "2026-06-27",
