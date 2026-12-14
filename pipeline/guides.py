@@ -44,7 +44,7 @@ RELATED_COUNT = 3
 
 GROUPS = [
     ('now', 'Right now'),
-    ('year', 'Any time of year'),
+    ('year', 'About {area}'),   # year-round pieces about the town itself
     ('later', 'Other seasons'),
     ('past', 'Already happened this year'),
 ]
@@ -101,7 +101,7 @@ def _newest_first(guide):
     return str(guide.get('published') or guide.get('updated') or '')
 
 
-def grouped_guides(guides, today=None):
+def grouped_guides(guides, today=None, area_name=''):
     """[(key, label, [guides])] for the non-empty groups, in display order."""
     today = today or date.today()
     buckets = {key: [] for key, _ in GROUPS}
@@ -113,7 +113,8 @@ def grouped_guides(guides, today=None):
     for key in ('year', 'later'):
         buckets[key].sort(key=_newest_first, reverse=True)
     buckets['past'].sort(key=lambda g: str(g.get('event_date', '')), reverse=True)
-    return [(key, label, buckets[key]) for key, label in GROUPS if buckets[key]]
+    return [(key, label.format(area=area_name).strip(), buckets[key])
+            for key, label in GROUPS if buckets[key]]
 
 
 def related_guides(guide, guides, today=None, count=RELATED_COUNT):
@@ -313,7 +314,7 @@ def _guides_index(guides, area_config, today=None):
         f"""<h2>{html.escape(label)}</h2>
 <ul>
 {chr(10).join(card(g) for g in items)}
-</ul>""" for _key, label, items in grouped_guides(guides, today))
+</ul>""" for _key, label, items in grouped_guides(guides, today, area_name))
 
     return f"""<!DOCTYPE html>
 <html lang="en">
