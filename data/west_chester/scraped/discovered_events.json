@@ -2502,5 +2502,86 @@
       "image": ""
     },
     "action_link": "https://www.brandywinebattlefield.org/events/"
+  },
+  {
+    "id": "discovered_cchc_holiday_history_stroll_20261219",
+    "type": "event",
+    "title": "Holiday History Stroll: Costumed Walking Tour of West Chester",
+    "venue_info": {
+      "name": "Chester County History Center, West Chester",
+      "location": {
+        "lat": 39.9626,
+        "lng": -75.6046
+      }
+    },
+    "raw_date_string": "Dec 19, 2026",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Outdoor",
+        "Holiday",
+        "History"
+      ],
+      "price": "$20",
+      "time": "11:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-19/1/"
+  },
+  {
+    "id": "discovered_cchc_holiday_history_stroll_20261220",
+    "type": "event",
+    "title": "Holiday History Stroll: Costumed Walking Tour of West Chester",
+    "venue_info": {
+      "name": "Chester County History Center, West Chester",
+      "location": {
+        "lat": 39.9626,
+        "lng": -75.6046
+      }
+    },
+    "raw_date_string": "Dec 20, 2026",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Outdoor",
+        "Holiday",
+        "History"
+      ],
+      "price": "$20",
+      "time": "1:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-20/"
+  },
+  {
+    "id": "discovered_cchc_holiday_history_stroll_20261226",
+    "type": "event",
+    "title": "Holiday History Stroll: Costumed Walking Tour of West Chester",
+    "venue_info": {
+      "name": "Chester County History Center, West Chester",
+      "location": {
+        "lat": 39.9626,
+        "lng": -75.6046
+      }
+    },
+    "raw_date_string": "Dec 26, 2026",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Outdoor",
+        "Holiday",
+        "History"
+      ],
+      "price": "$20",
+      "time": "11:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-26/"
   }
 ]
