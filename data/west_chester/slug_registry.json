@@ -48,7 +48,7 @@
    "title": "250th Revolutionary Speaker Series: Dr. Holly Mayer",
    "venue": "Brandywine Battlefield Park, Chadds Ford",
    "date": "2027-02-20",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "27th-annual-little-lincolns-gettysburg-address-competition": {
    "first_seen": "2026-11-15",
@@ -120,7 +120,7 @@
    "venue": "Historic Yellow Springs, Chester Springs",
    "date": "2027-04-24",
    "end": "2027-05-09",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "5th-annual-chester-county-art-walk": {
    "first_seen": "2026-09-12",
@@ -184,7 +184,7 @@
    "title": "A Crooner’s Christmas",
    "venue": "Uptown Knauer Performing Arts Center",
    "date": "2026-12-17",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "a-dickens-christmas-at-mimi-s-tea-cottage": {
    "first_seen": "2026-12-06",
@@ -205,11 +205,11 @@
    "title": "A Little Night of Music: Chabrelle Through the Ages",
    "venue": "People's Light, Malvern",
    "date": "2027-01-15",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "a-longwood-christmas": {
    "first_seen": "2026-08-28",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "title": "A Longwood Christmas",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2026-11-20",
@@ -291,7 +291,7 @@
    "title": "Advanced Book Restoration Workshop",
    "venue": "Historic Sugartown, Malvern",
    "date": "2027-02-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "alianzas-cultural-diversity-festival": {
    "first_seen": "2026-09-11",
@@ -497,13 +497,21 @@
    "date": "2026-10-09",
    "last_seen": "2026-10-09"
   },
+  "baby-barley-sheaf-players": {
+   "first_seen": "2026-12-15",
+   "title": "Baby (Barley Sheaf Players)",
+   "venue": "The Barley Sheaf Players, Lionville (Exton)",
+   "date": "2027-03-05",
+   "end": "2027-03-20",
+   "last_seen": "2026-12-15"
+  },
   "bacchae-wcu-theatre": {
    "first_seen": "2026-10-25",
    "title": "Bacchae (WCU Theatre)",
    "venue": "E.O. Bull Center for the Arts, West Chester",
    "date": "2027-02-25",
    "end": "2027-02-28",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "bachelor-boys-band-wedding-band-showcase": {
    "first_seen": "2026-09-19",
@@ -538,7 +546,7 @@
    "title": "Barley Sheaf One-Act Festival",
    "venue": "The Barley Sheaf Players, Lionville (Exton)",
    "date": "2027-01-30",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "barnaby-s-music-bingo": {
    "first_seen": "2026-08-13",
@@ -727,14 +735,14 @@
    "title": "Book Restoration Workshop",
    "venue": "Historic Sugartown, Malvern",
    "date": "2027-01-30",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "book-sewing-workshop": {
    "first_seen": "2026-10-25",
    "title": "Book Sewing Workshop",
    "venue": "Historic Sugartown, Malvern",
    "date": "2027-02-06",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "bookbinding-weekend-intensive": {
    "first_seen": "2026-09-12",
@@ -749,14 +757,14 @@
    "title": "Bookbinding Workshop Level I",
    "venue": "Historic Sugartown, Malvern",
    "date": "2027-01-23",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "bookbinding-workshop-level-ii": {
    "first_seen": "2026-11-26",
    "title": "Bookbinding Workshop Level II",
    "venue": "Historic Sugartown, Malvern",
    "date": "2027-03-27",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "books-brews-and-silent-reading": {
    "first_seen": "2026-08-13",
@@ -771,7 +779,7 @@
    "venue": "Emilie K. Asplundh Concert Hall, West Chester",
    "date": "2027-05-15",
    "end": "2027-05-16",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "brandywine-ballet-the-nutcracker": {
    "first_seen": "2026-10-12",
@@ -779,7 +787,7 @@
    "venue": "Emilie K. Asplundh Concert Hall, West Chester",
    "date": "2026-12-18",
    "end": "2026-12-20",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "brandywine-ice-rink": {
    "first_seen": "2026-11-24",
@@ -787,14 +795,14 @@
    "venue": "Brandywine Museum of Art, Chadds Ford",
    "date": "2026-12-18",
    "end": "2027-01-18",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "brandywine-valley-symphony-family-concert-with-bvs-woodwind-quintet": {
    "first_seen": "2026-10-25",
    "title": "Brandywine Valley Symphony: Family Concert with BVS Woodwind Quintet",
    "venue": "Kennett Library, Kennett Square",
    "date": "2027-02-20",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "brandywine-valley-symphony-historic-holiday-concert-with-bvs-brass-quintet": {
    "first_seen": "2026-10-12",
@@ -815,21 +823,21 @@
    "title": "Brandywine Valley Symphony: Masterworks II",
    "venue": "Madeleine Wing Adler Theatre, West Chester",
    "date": "2027-03-14",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "brandywine-valley-symphony-masterworks-iii-at-longwood": {
    "first_seen": "2026-11-06",
    "title": "Brandywine Valley Symphony: Masterworks III at Longwood",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-06-12",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "brandywine-valley-symphony-mother-s-day-family-concert": {
    "first_seen": "2026-11-06",
    "title": "Brandywine Valley Symphony: Mother's Day Family Concert",
    "venue": "Winterthur Museum, Garden & Library, Winterthur DE",
    "date": "2027-05-08",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "breakfast-with-the-trains": {
    "first_seen": "2026-11-04",
@@ -837,6 +845,13 @@
    "venue": "Brandywine Museum of Art, Chadds Ford",
    "date": "2026-12-13",
    "last_seen": "2026-12-13"
+  },
+  "brews-at-the-battlefield": {
+   "first_seen": "2026-12-15",
+   "title": "Brews at the Battlefield",
+   "venue": "Brandywine Battlefield Park, Chadds Ford",
+   "date": "2027-06-26",
+   "last_seen": "2026-12-15"
   },
   "brews-in-bloom": {
    "first_seen": "2026-08-28",
@@ -862,7 +877,7 @@
   },
   "bring-your-own-vinyl-night": {
    "first_seen": "2026-07-18",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "title": "Bring Your Own Vinyl Night",
    "venue": "Hop Fidelity, West Chester",
    "date": "2026-12-18"
@@ -885,9 +900,9 @@
    "first_seen": "2026-11-12",
    "title": "Brunch with Santa at Winterthur",
    "venue": "Winterthur Museum, Garden & Library, Winterthur DE",
-   "date": "2026-12-12",
+   "date": "2026-12-19",
    "end": "2026-12-20",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "bryn-mawr-rehab-art-ability-exhibition-and-sale": {
    "first_seen": "2026-11-08",
@@ -895,7 +910,7 @@
    "venue": "Bryn Mawr Rehab Hospital, Malvern",
    "date": "2026-11-08",
    "end": "2027-01-31",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "by-design-the-worlds-of-betsy-james-wyeth": {
    "first_seen": "2026-07-18",
@@ -916,7 +931,7 @@
    "title": "Caligula Blushed: A Live Smiths and Morrissey Experience",
    "venue": "The Kennett Flash, Kennett Square",
    "date": "2026-12-18",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "call-me-a-cab-a-world-tour-of-cabernet-sauvignon": {
    "first_seen": "2026-09-02",
@@ -938,7 +953,7 @@
    "venue": "Brandywine Battlefield Park, Chadds Ford",
    "date": "2027-05-15",
    "end": "2027-05-16",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "candlelight-concert-with-operadelaware-at-winterthur": {
    "first_seen": "2026-11-12",
@@ -987,7 +1002,7 @@
    "title": "Cartoon Christmas Trio",
    "venue": "Uptown Knauer Performing Arts Center",
    "date": "2026-12-15",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "celebrating-life-with-art": {
    "first_seen": "2026-10-25",
@@ -1230,7 +1245,7 @@
    "title": "Christmastime Is Here: The Music of Vince Guaraldi",
    "venue": "Winterthur Museum, Garden & Library, Winterthur DE",
    "date": "2026-12-19",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "chrysanthemum-festival": {
    "first_seen": "2026-09-01",
@@ -1266,7 +1281,7 @@
    "title": "Cinderella: A Musical Panto",
    "venue": "People's Light, Malvern",
    "date": "2026-11-18",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "end": "2027-01-03"
   },
   "classic-stones-live": {
@@ -1391,7 +1406,7 @@
   },
   "craft-night-at-tiger-snake-vintage": {
    "first_seen": "2026-08-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "title": "Craft Night at Tiger Snake Vintage",
    "venue": "Tiger Snake Vintage, West Chester",
    "date": "2026-12-17"
@@ -1415,7 +1430,7 @@
    "title": "Curtis Student Recital at Longwood",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-03-21",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "cvim-dr-mary-s-legacy-run": {
    "first_seen": "2026-08-28",
@@ -1450,7 +1465,7 @@
    "title": "Dan Ciccone and The Cause",
    "venue": "The Kennett Flash, Kennett Square",
    "date": "2027-01-09",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "dan-tyminski-solo": {
    "first_seen": "2026-07-16",
@@ -1556,7 +1571,7 @@
    "title": "Doppelflöte: Flute & Organ Duo",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-01-31",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "downingtown-christmas-tree-lighting-ceremony": {
    "first_seen": "2026-10-24",
@@ -1617,7 +1632,7 @@
   },
   "dueling-pianos": {
    "first_seen": "2026-07-18",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "title": "Dueling Pianos",
    "venue": "Kildare's Irish Pub, West Chester",
    "date": "2027-01-01"
@@ -1704,7 +1719,7 @@
    "title": "Enchanted Christmas Ball at Beale Manor",
    "venue": "Beale Manor, Parkesburg",
    "date": "2026-12-20",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "engineering-summer-program": {
    "first_seen": "2026-07-18",
@@ -1719,7 +1734,7 @@
    "venue": "J.P. Adler Studio Theatre, West Chester",
    "date": "2027-04-08",
    "end": "2027-04-11",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "exhibition-conversation-jennifer-johnson-emily-zilber": {
    "first_seen": "2026-10-10",
@@ -1733,7 +1748,7 @@
    "title": "Exhibition Tour: Whose Revolution?",
    "venue": "Chester County History Center, West Chester",
    "date": "2026-12-19",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "fall-arts-fest-at-kerr-park": {
    "first_seen": "2026-09-03",
@@ -1944,7 +1959,7 @@
    "title": "Flight Nights: Canceled Flights",
    "venue": "People's Light, Malvern",
    "date": "2027-02-17",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "flight-nights-fright-night": {
    "first_seen": "2026-09-19",
@@ -1986,7 +2001,7 @@
    "title": "Frank Viele with Special Guest Rees Shad",
    "venue": "The Kennett Flash, Kennett Square",
    "date": "2027-02-21",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "free-first-sunday-at-the-brandywine": {
    "first_seen": "2026-09-03",
@@ -2008,7 +2023,7 @@
    "title": "From Seed to Blossom: Supporting Queer and Trans Youth",
    "venue": "People's Light, Malvern",
    "date": "2027-03-08",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "full-hunter-s-moon-ramble": {
    "first_seen": "2026-09-12",
@@ -2052,7 +2067,7 @@
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2026-10-16",
    "end": "2027-01-10",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "garrett-boys": {
    "first_seen": "2026-09-28",
@@ -2088,7 +2103,7 @@
    "venue": "Chester County Welcome Center, Historic Courthouse, West Chester",
    "date": "2026-12-05",
    "end": "2027-01-04",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "girl-dinner-at-stove-tap": {
    "first_seen": "2026-11-15",
@@ -2116,7 +2131,7 @@
    "title": "Gold Tooling Workshop",
    "venue": "Historic Sugartown, Malvern",
    "date": "2027-03-20",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "golf-in-the-bar-at-barnaby-s": {
    "first_seen": "2026-11-15",
@@ -2222,7 +2237,7 @@
    "venue": "People's Light, Malvern",
    "date": "2026-12-09",
    "end": "2026-12-20",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "helicopter-open-house": {
    "first_seen": "2026-07-18",
@@ -2250,7 +2265,7 @@
    "title": "Hezekiah Jones & Friends: Third Annual Candlelight Concert",
    "venue": "St. Matthew's Lutheran Church, Chester Springs",
    "date": "2026-12-20",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "hibernia-mansion-candlelight-tours-sights-sounds-of-the-holidays": {
    "first_seen": "2026-10-12",
@@ -2293,7 +2308,7 @@
    "title": "History Center: Holidays Open House",
    "venue": "Malvern History Center, Malvern",
    "date": "2026-12-19",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "holiday-centerpiece-workshop-at-stove-tap": {
    "first_seen": "2026-09-02",
@@ -2314,7 +2329,7 @@
    "title": "Holiday Choral Concert: Avon Grove High School",
    "venue": "Brandywine Museum of Art, Chadds Ford",
    "date": "2026-12-18",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "holiday-critter-sale": {
    "first_seen": "2026-09-14",
@@ -2359,7 +2374,7 @@
    "venue": "Winterthur Museum, Garden & Library, Winterthur DE",
    "date": "2026-12-18",
    "end": "2026-12-19",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "holiday-window-decorating-contest": {
    "first_seen": "2026-11-15",
@@ -2382,7 +2397,7 @@
    "venue": "Brandywine Museum of Art, Chadds Ford",
    "date": "2026-11-14",
    "end": "2027-01-10",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "hot-ones-wing-eating-contest": {
    "first_seen": "2026-09-18",
@@ -2396,7 +2411,7 @@
    "title": "How The Grinch Stole Christmas (2000)",
    "venue": "Uptown Knauer Performing Arts Center",
    "date": "2026-12-28",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "i-bet-your-life-barley-sheaf-players": {
    "first_seen": "2026-10-24",
@@ -2418,7 +2433,7 @@
    "title": "Immaculata Symphony Concerto Concert",
    "venue": "Immaculata University Alumnae Hall, Malvern",
    "date": "2027-05-01",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "immaculata-symphony-fall-concert-american-symphonies": {
    "first_seen": "2026-11-04",
@@ -2432,14 +2447,14 @@
    "title": "Immaculata Symphony Spring Concert: Epic Inspirations",
    "venue": "Immaculata University Alumnae Hall, Malvern",
    "date": "2027-04-10",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "immaculata-symphony-youth-concert-film-music-favorites": {
    "first_seen": "2026-11-04",
    "title": "Immaculata Symphony Youth Concert: Film Music Favorites",
    "venue": "Immaculata University Alumnae Hall, Malvern",
    "date": "2027-02-21",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "in-pursuit-west-chester-dance-works-spring-concert-and-fundraiser": {
    "first_seen": "2026-07-16",
@@ -2474,14 +2489,14 @@
    "title": "International Organ Day at Longwood Gardens",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-04-24",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "intro-to-marbling-workshop": {
    "first_seen": "2026-09-12",
    "title": "Intro to Marbling Workshop",
    "venue": "Historic Sugartown, Malvern",
    "date": "2027-01-09",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "irving-berlin-s-white-christmas": {
    "first_seen": "2026-08-28",
@@ -2495,7 +2510,7 @@
    "title": "It’s A Wonderful Life",
    "venue": "Uptown Knauer Performing Arts Center",
    "date": "2026-12-21",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "jazz-cocktail-hour-hailey-brinnel-quartet": {
    "first_seen": "2026-08-13",
@@ -2685,7 +2700,7 @@
    "title": "Kennett Winterfest XV",
    "venue": "600 S. Broad Street, Kennett Square",
    "date": "2027-02-27",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "keystone-breakers-and-cordelia-blue": {
    "first_seen": "2026-09-05",
@@ -2699,7 +2714,7 @@
    "title": "Kid Charlemagne: Tribute to Steely Dan",
    "venue": "The Kennett Flash, Kennett Square",
    "date": "2027-01-23",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "kildare-s-music-trivia": {
    "first_seen": "2026-08-13",
@@ -2717,7 +2732,7 @@
   },
   "kildare-s-whiskey-and-cigar-nights": {
    "first_seen": "2026-09-02",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "title": "Kildare's Whiskey and Cigar Nights",
    "venue": "Kildare's Irish Pub, West Chester",
    "date": "2026-12-29"
@@ -2777,7 +2792,7 @@
    "title": "Lenape Brass Ensemble Presents: Holiday Favorites",
    "venue": "The Kennett Flash, Kennett Square",
    "date": "2026-12-17",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "library-movie-night-letting-the-klamath-river-run-free": {
    "first_seen": "2026-09-10",
@@ -2863,7 +2878,7 @@
    "venue": "People's Light, Malvern",
    "date": "2027-02-10",
    "end": "2027-03-21",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "love-is-in-the-air-fountain-fest-weekend": {
    "first_seen": "2026-09-03",
@@ -2948,7 +2963,7 @@
    "title": "March In to Valley Forge – 249th Anniversary Commemoration",
    "venue": "Valley Forge National Historical Park, 1400 N Outer Line Dr, King of Prussia",
    "date": "2026-12-19",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "marsh-creek-sprint-triathlon": {
    "first_seen": "2026-07-18",
@@ -3011,7 +3026,7 @@
    "title": "Midnight in the Square: New Year's Eve Mushroom Drop",
    "venue": "State Street, Kennett Square",
    "date": "2026-12-31",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "migratory-bird-walk-at-malvern-retreat-house": {
    "first_seen": "2026-09-10",
@@ -3072,10 +3087,10 @@
   },
   "movie-monday-series": {
    "first_seen": "2026-07-18",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "title": "Movie Monday Series 2026",
    "venue": "Uptown! Knauer Performing Arts Center, West Chester",
-   "date": "2026-12-14"
+   "date": "2026-12-21"
   },
   "movie-monday-series-2026": {
    "first_seen": "2026-09-02",
@@ -3201,7 +3216,7 @@
    "title": "New Year's Eve at Longwood Gardens",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2026-12-31",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "nextgen-s-ugly-sweater-holiday-party": {
    "first_seen": "2026-12-06",
@@ -3215,7 +3230,7 @@
    "title": "Nini Camps & Heather Mae",
    "venue": "The Kennett Flash, Kennett Square",
    "date": "2027-01-17",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "no-country-for-mothers-film-and-discussion": {
    "first_seen": "2026-09-01",
@@ -3310,7 +3325,7 @@
   },
   "open-studio-at-ginkgo-arts": {
    "first_seen": "2026-08-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "title": "Open Studio at Ginkgo Arts",
    "venue": "Ginkgo Arts, West Chester",
    "date": "2027-01-01"
@@ -3320,28 +3335,28 @@
    "title": "Organist Aaron Patterson in Concert",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-04-11",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "organist-isabella-isza-wu-in-concert": {
    "first_seen": "2026-11-05",
    "title": "Organist Isabella Isza Wu in Concert",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-03-14",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "organist-rudy-lucente-in-concert": {
    "first_seen": "2026-11-05",
    "title": "Organist Rudy Lucente in Concert",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-02-07",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "organist-thomas-ospital-in-concert": {
    "first_seen": "2026-11-05",
    "title": "Organist Thomas Ospital in Concert",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-01-20",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "orienteering-score-o-at-starr-farm-park": {
    "first_seen": "2026-10-12",
@@ -3363,7 +3378,7 @@
    "venue": "The Barley Sheaf Players, Lionville (Exton)",
    "date": "2027-01-15",
    "end": "2027-01-23",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "paint-and-sip-at-pine-quill": {
    "first_seen": "2026-09-18",
@@ -3419,7 +3434,7 @@
    "title": "Peter Richard Conte & Andrew Ennis: Organ and Trumpet at Longwood",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-04-07",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "pflag-west-chester-chester-county-the-lgbt-equality-alliance-present-the-dads": {
    "first_seen": "2026-08-29",
@@ -3486,7 +3501,7 @@
   },
   "pints-and-paints": {
    "first_seen": "2026-08-28",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "title": "Pints and Paints 2026",
    "venue": "Artillery Brewing Company, West Chester",
    "date": "2026-12-31"
@@ -3581,7 +3596,7 @@
    "title": "Plein Air Inside Out",
    "venue": "Brandywine Museum of Art, Chadds Ford",
    "date": "2027-01-06",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "plein-air-painting-workshop-at-andrew-wyeth-studio": {
    "first_seen": "2026-10-10",
@@ -3764,7 +3779,7 @@
    "title": "Sahara Moon",
    "venue": "The Kennett Flash, Kennett Square",
    "date": "2027-04-02",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "saloon-151-music-bingo": {
    "first_seen": "2026-08-13",
@@ -3835,7 +3850,7 @@
    "title": "Santa on the Firetruck",
    "venue": "Downtown West Chester, West Chester",
    "date": "2026-12-19",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "santa-s-express": {
    "first_seen": "2026-09-19",
@@ -3891,7 +3906,7 @@
    "title": "Season of Lights at the Chester County History Center",
    "venue": "Chester County History Center, West Chester",
    "date": "2026-12-02",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "end": "2027-01-02"
   },
   "secret-gardens-of-west-chester-tour": {
@@ -3906,7 +3921,7 @@
    "title": "Secret Inspiration Book Workshop at Winterthur",
    "venue": "Winterthur Museum, Garden & Library, Winterthur",
    "date": "2027-01-02",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "secretariat": {
    "first_seen": "2026-07-16",
@@ -3920,7 +3935,7 @@
    "title": "Sensory-Friendly Evening: Brandywine Railroad",
    "venue": "Brandywine Museum of Art, Chadds Ford",
    "date": "2027-01-08",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "september-first-friday": {
    "first_seen": "2026-08-13",
@@ -4062,6 +4077,14 @@
    "venue": "Downtown West Chester, West Chester",
    "date": "2026-11-29"
   },
+  "snapshots-a-musical-scrapbook-barley-sheaf-players": {
+   "first_seen": "2026-12-15",
+   "title": "Snapshots: A Musical Scrapbook (Barley Sheaf Players)",
+   "venue": "The Barley Sheaf Players, Lionville (Exton)",
+   "date": "2027-06-04",
+   "end": "2027-06-19",
+   "last_seen": "2026-12-15"
+  },
   "snow-ready-uwchlan-winter-kickoff-on-ice": {
    "first_seen": "2026-10-23",
    "title": "Snow-Ready Uwchlan: Winter Kickoff on Ice",
@@ -4167,7 +4190,7 @@
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-03-26",
    "end": "2027-05-02",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "spy-day-children-s-event": {
    "first_seen": "2026-07-18",
@@ -4197,13 +4220,21 @@
    "date": "2026-12-09",
    "last_seen": "2026-12-06"
   },
+  "storyspinners-barley-sheaf-players": {
+   "first_seen": "2026-12-15",
+   "title": "Storyspinners (Barley Sheaf Players)",
+   "venue": "The Barley Sheaf Players, Lionville (Exton)",
+   "date": "2027-04-16",
+   "end": "2027-05-01",
+   "last_seen": "2026-12-15"
+  },
   "student-written-one-acts-wcu-theatre": {
    "first_seen": "2026-10-25",
    "title": "Student Written One Acts (WCU Theatre)",
    "venue": "J.P. Adler Studio Theatre, West Chester",
    "date": "2027-03-19",
    "end": "2027-03-21",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "stuffed-animal-sleepover": {
    "first_seen": "2026-08-13",
@@ -4315,7 +4346,7 @@
    "title": "Tarkus: A Tribute to Emerson, Lake and Palmer",
    "venue": "The Kennett Flash, Kennett Square",
    "date": "2027-01-16",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "tavern-night-in-the-grove": {
    "first_seen": "2026-09-03",
@@ -4456,14 +4487,14 @@
    "title": "The Elvis Jackson Attraction: Elvis Costello & Joe Jackson Tribute",
    "venue": "The Kennett Flash, Kennett Square",
    "date": "2027-03-20",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "the-eve-of-the-battle-dinner-at-washington-s-headquarters": {
    "first_seen": "2026-11-05",
    "title": "The Eve of the Battle Dinner at Washington's Headquarters",
    "venue": "Brandywine Battlefield Park, Chadds Ford",
    "date": "2027-05-15",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "the-exton-record-riot": {
    "first_seen": "2026-10-10",
@@ -4506,7 +4537,7 @@
    "title": "The Hoppin' John Orchestra Mardi Gras Show",
    "venue": "The Kennett Flash, Kennett Square",
    "date": "2027-01-30",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "the-kennett-flash-encore-fundraiser": {
    "first_seen": "2026-11-21",
@@ -4520,7 +4551,7 @@
    "title": "The 2027 Kennett Flash Jazz Jam",
    "venue": "The Kennett Flash, Kennett Square",
    "date": "2027-01-14",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "the-last-five-years": {
    "first_seen": "2026-07-16",
@@ -4562,7 +4593,7 @@
    "title": "The Laugh Lounge New Year’s Eve Edition",
    "venue": "Uptown Knauer Performing Arts Center",
    "date": "2026-12-31",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "the-laugh-lounge-november-2026": {
    "first_seen": "2026-08-29",
@@ -4711,6 +4742,13 @@
    "date": "2026-10-18",
    "last_seen": "2026-09-22"
   },
+  "the-things-they-left-behind-book-discussion-with-dr-robert-kodosky": {
+   "first_seen": "2026-12-15",
+   "title": "\"The Things They Left Behind\" Book Discussion with Dr. Robert Kodosky",
+   "venue": "American Helicopter Museum, West Chester",
+   "date": "2027-01-10",
+   "last_seen": "2026-12-15"
+  },
   "the-tragic-story-of-the-duffy-s-cut-railroad-workers-massacre": {
    "first_seen": "2026-10-12",
    "title": "The Tragic Story of the Duffy's Cut Railroad Workers Massacre",
@@ -4772,14 +4810,14 @@
    "title": "Tinsel on the Town",
    "venue": "State Street, Kennett Square",
    "date": "2026-12-17",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "tommy-mesa-gregory-zelek-cello-and-organ": {
    "first_seen": "2026-11-05",
    "title": "Tommy Mesa & Gregory Zelek: Cello and Organ",
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-02-18",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "too-many-detectives-at-the-murder-mansion-immaculata-cue-curtain": {
    "first_seen": "2026-11-07",
@@ -4866,7 +4904,7 @@
    "venue": "Winterthur Museum, Garden & Library, Winterthur",
    "date": "2026-12-19",
    "end": "2026-12-20",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "trae-sheehan-with-clear-the-benches": {
    "first_seen": "2026-09-03",
@@ -4997,7 +5035,7 @@
   },
   "veteran-s-roll-call": {
    "first_seen": "2026-08-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "title": "Veteran's Roll Call",
    "venue": "Artillery Brewing Company, West Chester",
    "date": "2026-12-17"
@@ -5149,14 +5187,14 @@
    "title": "WCU Live!: So Good - The Neil Diamond Experience",
    "venue": "Emilie K. Asplundh Concert Hall, West Chester",
    "date": "2027-02-13",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "wcu-live-tamagawa-university-taiko-drumming-dance-troupe": {
    "first_seen": "2026-10-13",
    "title": "WCU Live!: Tamagawa University Taiko Drumming & Dance Troupe",
    "venue": "Emilie K. Asplundh Concert Hall, West Chester",
    "date": "2027-04-07",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "wcu-live-the-sharpe-family-singers": {
    "first_seen": "2026-10-12",
@@ -5193,7 +5231,7 @@
    "venue": "Madeleine Wing Adler Theatre, West Chester",
    "date": "2027-04-22",
    "end": "2027-04-24",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "wcu-statesmen-steel-band-a-tribute-to-sonny-rollins": {
    "first_seen": "2026-11-06",
@@ -5358,7 +5396,7 @@
   },
   "west-chester-growers-market": {
    "first_seen": "2026-07-18",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "title": "West Chester Growers Market 2026",
    "venue": "Chestnut & Church Streets, West Chester",
    "date": "2026-12-19"
@@ -5488,7 +5526,7 @@
    "venue": "West Goshen Community Park, West Chester",
    "date": "2026-12-06",
    "end": "2026-12-31",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "west-vincent-fall-fest": {
    "first_seen": "2026-10-09",
@@ -5552,7 +5590,7 @@
    "title": "Winter Solstice at the Studio: Gathering Stories of Esherick",
    "venue": "Wharton Esherick Museum, Malvern",
    "date": "2026-12-21",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "winter-wonder-at-longwood-gardens": {
    "first_seen": "2026-10-25",
@@ -5560,7 +5598,7 @@
    "venue": "Longwood Gardens, Kennett Square",
    "date": "2027-01-22",
    "end": "2027-03-21",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   },
   "winterthur-holiday-market": {
    "first_seen": "2026-11-04",
@@ -5652,7 +5690,7 @@
    "venue": "Winterthur Museum, Garden & Library, Winterthur",
    "date": "2026-11-21",
    "end": "2027-01-03",
-   "last_seen": "2026-12-13"
+   "last_seen": "2026-12-15"
   }
  }
 }
