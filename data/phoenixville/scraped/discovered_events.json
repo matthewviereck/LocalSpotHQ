@@ -482,6 +482,36 @@
     "action_link": "https://www.thegemspringcity.com/event-details/fluxmas-15"
   },
   {
+    "id": "discovered_home_alone_film_colonial_20261219",
+    "type": "event",
+    "title": "Home Alone (1990) – Holiday Film Screening at Colonial Theatre",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "December 19, 2026",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Classic Holiday Film",
+        "Family Friendly",
+        "90s Nostalgia",
+        "Macaulay Culkin",
+        "Indoor",
+        "Matinee",
+        "Phoenixville"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/films/crowd-pleasers/home-alone"
+  },
+  {
     "id": "discovered_celtic_christmas_sunnybrook_20261220",
     "type": "event",
     "title": "Celtic Christmas Experience – Live at SunnyBrook Ballroom",
@@ -511,6 +541,37 @@
       "image": ""
     },
     "action_link": "https://souljoels.com/shop/tickets/celticchristmasexperience/"
+  },
+  {
+    "id": "discovered_its_a_wonderful_life_colonial_20261220",
+    "type": "event",
+    "title": "It's a Wonderful Life (1946) – Holiday Film Screening at Colonial Theatre",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "December 20, 2026 1:30 PM",
+    "attributes": {
+      "category": "Festival",
+      "time": "1:30 PM",
+      "vibes": [
+        "Classic Holiday Film",
+        "Frank Capra",
+        "Jimmy Stewart",
+        "Family Friendly",
+        "Annual Tradition",
+        "Indoor",
+        "Phoenixville"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/films/annual-film-screenings/its-a-wonderful-life"
   },
   {
     "id": "discovered_die_hard_film_colonial_20261223",
