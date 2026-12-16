@@ -2583,5 +2583,31 @@
       "image": ""
     },
     "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-26/"
+  },
+  {
+    "id": "discovered_wcrr_santas_express_20261219",
+    "type": "event",
+    "title": "Santa's Express at the West Chester Railroad",
+    "venue_info": {
+      "name": "West Chester Railroad Market Street Station, West Chester",
+      "location": {
+        "lat": 39.9585,
+        "lng": -75.601
+      }
+    },
+    "raw_date_string": "Dec 19 - 20, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Holiday",
+        "Family"
+      ],
+      "price": "Ticketed",
+      "time": "11:00 AM, 1:00 PM, 3:00 PM, 5:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.mychesco.com/a/entertainment/family-fun/santas-express-brings-holiday-magic-to-west-chester-railroad/"
   }
 ]
