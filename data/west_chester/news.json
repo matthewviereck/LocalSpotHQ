@@ -1,5 +1,23 @@
 [
   {
+    "title": "Goodness Bowls healthy cafe coming to Eagleview Town Center",
+    "category": "Opening Soon",
+    "summary": "The acai bowl, smoothie and salad chain plans its 10th location at 559 Wellington Square early next year. Longtime Downingtown residents Lisa and Jim Freeman will run the franchise.",
+    "date": "2026-12-16",
+    "loc": "559 Wellington Square, Eagleview, Exton",
+    "link": "https://vista.today/2026/12/goodness-bowls-hankin-group-eagleview-town-center/",
+    "img": ""
+  },
+  {
+    "title": "47-year Downingtown McDonald's employee leads the Christmas parade",
+    "category": "News",
+    "summary": "Thousands lined the route for Downingtown's Good Neighbor Christmas Parade, where grand marshal Mary Del Rossi, who has worked at the town's McDonald's for 47 years, drew some of the loudest cheers.",
+    "date": "2026-12-14",
+    "loc": "Downingtown",
+    "link": "https://www.dailylocal.com/2026/12/14/downingtown-christmas-parade-attracts-thousands-of-spectators/",
+    "img": ""
+  },
+  {
     "title": "West Pharmaceutical employees wrap gifts and collect coats for local families",
     "category": "News",
     "summary": "The Exton company's Adopt a Family program, now more than 20 years old, is sending hundreds of gifts, filled stockings and winter coats to families through Community Volunteers in Medicine, the Friends Association and Home of the Sparrow.",
@@ -51,6 +69,15 @@
     "date": "2026-12-12",
     "loc": "50 National Ave., Malvern",
     "link": "https://vista.today/2026/12/paris-baguette-malvern-chester-county/",
+    "img": ""
+  },
+  {
+    "title": "New family medical practice opens in Kennett Square",
+    "category": "Now Open",
+    "summary": "Dr. Eva Geracimos cut the ribbon on her MDVIP-affiliated practice at 415 McFarlan Road, Suite 215, and is accepting patients.",
+    "date": "2026-12-11",
+    "loc": "415 McFarlan Road, Kennett Square",
+    "link": "https://www.dailylocal.com/2026/12/11/theres-a-new-family-medical-practice-in-kennett-square/",
     "img": ""
   },
   {
@@ -195,51 +222,6 @@
     "date": "2026-12-07",
     "loc": "River Station, Route 322 and Boot Road, Downingtown",
     "link": "https://vista.today/2026/12/kimberton-whole-foods-downingtown-river-station/",
-    "img": ""
-  },
-  {
-    "title": "Brandywine Museum opens its first outdoor ice rink with a Dec. 18 festival",
-    "category": "News",
-    "summary": "Tickets are on sale for the museum's new real-ice rink, which holds 65 skaters per 45-minute session with $5 rentals. Opening day brings a Winter Fun Fest with figure skaters, student musicians, Santa and s'mores.",
-    "date": "2026-12-05",
-    "loc": "Brandywine Museum of Art, Chadds Ford",
-    "link": "https://www.mychesco.com/a/entertainment/family-fun/brandywine-museum-opens-ice-rink-with-a-day-of-winter-festivities/",
-    "img": ""
-  },
-  {
-    "title": "History Center's Season of Lights fills its galleries with 17 trees",
-    "category": "News",
-    "summary": "Local groups from WCU to the Brandywine Ballet and the public library decorated trees that tell their stories, on view through Jan. 2. Saturday Crafternoons for kids run each week at noon.",
-    "date": "2026-12-04",
-    "loc": "Chester County History Center, West Chester",
-    "link": "https://www.dailylocal.com/2026/12/04/season-of-lights-features-holiday-trees-at-history-center/",
-    "img": ""
-  },
-  {
-    "title": "Downtown West Chester's holiday pop-up bars are open",
-    "category": "News",
-    "summary": "Station 142 is back as Miracle on Market Street through Jan. 17, The Social Lounge has become The Snow Globe, and Hotel Indigo's basement bar is running North Pole Social. U Pretty Things hosts a Saturday Holiday Collective on North Main Street until Christmas.",
-    "date": "2026-12-03",
-    "loc": "Downtown West Chester",
-    "link": "https://vista.today/2026/12/chester-county-holiday-pop-up-bars/",
-    "img": ""
-  },
-  {
-    "title": "Beef & Bird Public House is open in the old firehouse",
-    "category": "Now Open",
-    "summary": "The new restaurant has opened at 30 N. Church St. in the former Slow Hand space, and its upstairs now hosts the Jolly Jawn holiday bar in place of the old Sleigh Bar.",
-    "date": "2026-12-03",
-    "loc": "Downtown West Chester",
-    "link": "https://vista.today/2026/12/chester-county-holiday-pop-up-bars/",
-    "img": ""
-  },
-  {
-    "title": "More than 30 gingerbread entries are on display at the Historic Courthouse",
-    "category": "News",
-    "summary": "The Chester County Welcome Center's second gingerbread competition is up at 21 W. Market St., with free public voting through Dec. 22 and winners named Dec. 23.",
-    "date": "2026-12-03",
-    "loc": "Historic Courthouse, 21 W. Market St., West Chester",
-    "link": "https://www.mychesco.com/a/entertainment/gingerbread-creations-bring-sweet-holiday-fun-to-west-chester/",
     "img": ""
   }
 ]
