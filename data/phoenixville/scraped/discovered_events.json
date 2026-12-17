@@ -1,65 +1,5 @@
 [
   {
-    "id": "discovered_tab_benoit_bonerama_colonial_20261216",
-    "type": "event",
-    "title": "Tab Benoit with Bonerama – Soul of the Swamp Tour",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "December 16, 2026 7:30 PM",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Blues",
-        "Swamp Blues",
-        "Louisiana",
-        "High Energy",
-        "Bonerama",
-        "Brass Band",
-        "Indoor"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/live-music/tab-benoit-with-bonerama/"
-  },
-  {
-    "id": "discovered_elf_themed_bingo_souljoels_20261216",
-    "type": "event",
-    "title": "Elf Themed Bingo Night at SoulJoel's",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 16, 2026 7:00 PM",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Elf Movie",
-        "Bingo",
-        "Holiday Fun",
-        "Wednesday Night",
-        "Pottstown",
-        "Interactive",
-        "Holiday Movie Night"
-      ],
-      "price": "$10"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.tickpick.com/buy-elf-themed-bingo-tickets-souljoels-at-sunnybrook-12-16-26-7pm/8094992/"
-  },
-  {
     "id": "discovered_anthony_green_east_coast_winters_20261217",
     "type": "event",
     "title": "Anthony Green – East Coast Winters ’26 at Colonial Theatre",
@@ -782,6 +722,36 @@
       "image": ""
     },
     "action_link": "https://thecolonialtheatre.com/events/colonial-events/new-years-eve-in-wonderland"
+  },
+  {
+    "id": "discovered_history_rocks_sundance_kid_colonial_20270110",
+    "type": "event",
+    "title": "History on the Rocks: The Sundance Kid",
+    "venue_info": {
+      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "location": {
+        "lat": 40.132,
+        "lng": -75.513
+      }
+    },
+    "raw_date_string": "January 10, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Local History",
+        "Sundance Kid",
+        "Phoenixville",
+        "Mont Clare",
+        "Wild West",
+        "Talk",
+        "Indoor"
+      ],
+      "price": "Check Link"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thecolonialtheatre.com/events/colonial-events/history-on-the-rocks-the-sundance-kid/"
   },
   {
     "id": "discovered_philly_fishing_show_20270108",
