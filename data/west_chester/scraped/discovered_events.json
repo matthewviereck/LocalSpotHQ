@@ -2609,5 +2609,55 @@
       "image": ""
     },
     "action_link": "https://www.mychesco.com/a/entertainment/family-fun/santas-express-brings-holiday-magic-to-west-chester-railroad/"
+  },
+  {
+    "id": "discovered_dukes_of_destiny_20270122",
+    "type": "event",
+    "title": "The Dukes of Destiny: Member's Spotlight Show",
+    "venue_info": {
+      "name": "The Kennett Flash, Kennett Square",
+      "location": {
+        "lat": 39.847,
+        "lng": -75.713
+      }
+    },
+    "raw_date_string": "Jan 22, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Indoor",
+        "All Ages"
+      ],
+      "price": "$20 - $25",
+      "time": "8:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://kennettflash.org/event/the-dukes-of-destiny-6/kennett-flash/kennett-square-pennsylvania/"
+  },
+  {
+    "id": "discovered_kuerner_drawing_painting_20270317",
+    "type": "event",
+    "title": "Drawing & Painting with Karl J. Kuerner",
+    "venue_info": {
+      "name": "Brandywine Museum of Art, Chadds Ford",
+      "location": {
+        "lat": 39.8694,
+        "lng": -75.5929
+      }
+    },
+    "raw_date_string": "Mar 17, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Workshop",
+        "Indoor"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brandywine.org/museum/events/drawing-painting-karl-j-kuerner-32"
   }
 ]
