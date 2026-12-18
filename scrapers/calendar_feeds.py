@@ -16,6 +16,11 @@ reading, and a fifth (Wix) came on 2026-11-16, all handled here:
   wix          A Wix Events page: the event list rides in the page's
                "wix-warmup-data" JSON (The Barn Yard, Collegeville). Many
                small local sites are Wix, so one reader covers them all.
+  tribe        The Events Calendar for WordPress, read through its REST API
+               (url = the site root; /wp-json/tribe/events/v1/events is
+               added). Added 2026-12-18 for the Perkiomen Valley Chamber:
+               the plugin's own ?ical=1 export returned 17 to 38 of its 149
+               events, the API returns them all, venue address included.
 
 Each feed is one entry in an area config's `scrapers` list, with its settings
 under `options.feed`, so every feed gets its own output file, its own
@@ -66,7 +71,7 @@ import html
 import json
 import os
 import re
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 
 import requests
 
@@ -233,6 +238,48 @@ def parse_squarespace(data, base_url=''):
             'image': it.get('assetUrl') or '',
             'status': '',
         })
+    return items
+
+
+def _tribe_local(value):
+    """'2027-01-09 10:00:00' (the site's local time, US Eastern here)."""
+    return datetime.strptime(value, '%Y-%m-%d %H:%M:%S')
+
+
+def parse_tribe(pages):
+    """Items from The Events Calendar REST API (a list of page payloads)."""
+    items = []
+    for data in pages:
+        for it in data.get('events') or []:
+            if not it.get('start_date'):
+                continue
+            venue = it.get('venue') or {}
+            if isinstance(venue, list):
+                venue = venue[0] if venue else {}
+            city = _clean(venue.get('city'))
+            state = _clean(venue.get('stateprovince') or venue.get('state'))
+            place = ', '.join(p for p in (_clean(venue.get('venue')),
+                                          _clean(venue.get('address')),
+                                          city + (', ' + state if city and state else '')) if p)
+            coords = None
+            try:
+                if venue.get('geo_lat') and venue.get('geo_lng'):
+                    coords = (float(venue['geo_lat']), float(venue['geo_lng']))
+            except (TypeError, ValueError):
+                coords = None
+            image = it.get('image') or {}
+            items.append({
+                'title': _clean(html.unescape(it.get('title') or '')),
+                'start': _tribe_local(it['start_date']),
+                'end': _tribe_local(it['end_date']) if it.get('end_date') else None,
+                'all_day': bool(it.get('all_day')),
+                'location': place,
+                'location_coords': coords,
+                'categories': [_clean(c.get('name')) for c in it.get('categories') or []],
+                'link': it.get('url') or '',
+                'image': image.get('url', '') if isinstance(image, dict) else '',
+                'status': '',
+            })
     return items
 
 
@@ -458,7 +505,7 @@ def _venue(item, feed, towns):
         room = re.sub(feed.get('strip_location') or r'^$', '', location).strip(' ,')
         if room:
             name = feed['venue_template'].format(room=room)
-    elif (feed['format'] in ('squarespace', 'elfsight', 'wix') and location
+    elif (feed['format'] in ('squarespace', 'elfsight', 'wix', 'tribe') and location
           and not _VAGUE_PLACE.search(location)):
         # These feeds name a place per event; a street address that names a
         # roster town gives its coordinates, and one naming another town
@@ -592,6 +639,8 @@ def fetch_items(feed):
         url = 'https://core.service.elfsight.com/p/boot/'
     elif fmt == 'squarespace' and 'format=json' not in url:
         url += ('&' if '?' in url else '?') + 'format=json'
+    elif fmt == 'tribe':
+        return _fetch_tribe(feed, headers)
 
     response = requests.get(url, params=params, headers=headers, timeout=TIMEOUT)
     if response.status_code != 200:
@@ -612,6 +661,26 @@ def fetch_items(feed):
         base = re.match(r'https?://[^/]+', feed['url']).group(0)
         return parse_wix(response.text, base)
     raise ValueError(f"unknown feed format {fmt!r}")
+
+
+def _fetch_tribe(feed, headers, max_pages=5):
+    """Page through The Events Calendar REST API from today on."""
+    api = feed['url'].rstrip('/') + '/wp-json/tribe/events/v1/events'
+    params = {'start_date': date.today().isoformat(), 'per_page': 50, 'page': 1}
+    headers = dict(headers, Accept='application/json')
+    pages = []
+    while params['page'] <= max_pages:
+        response = requests.get(api, params=params, headers=headers, timeout=TIMEOUT)
+        if response.status_code != 200:
+            if pages:
+                break
+            raise ValueError(f"HTTP {response.status_code}")
+        data = response.json()
+        pages.append(data)
+        if params['page'] >= int(data.get('total_pages') or 1):
+            break
+        params['page'] += 1
+    return parse_tribe(pages)
 
 
 def scrape_feed(output_file, feed):
