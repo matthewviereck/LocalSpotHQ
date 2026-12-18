@@ -9,6 +9,12 @@ reading, and a fifth (Wix) came on 2026-11-16, all handled here:
   ics          iCalendar subscribe feeds. LibCal (the county library system)
                and LiveWhale (Ursinus) expand every occurrence themselves.
   squarespace  A Squarespace events page with ?format=json appended.
+  jsonld       Events a page writes into itself as schema.org JSON-LD
+               (<script type="application/ld+json">, "@type": "Event"), as
+               ticketing platforms do for venue sites (Ardmore Music Hall,
+               via Tixr; added 2026-12-18 for the Main Line area). Offsets
+               in startDate are honored; sales items with no real date
+               (season passes) are dropped with exclude_title.
   elfsight     The Elfsight "Event Calendar" widget's settings, which carry
                the full event list (Phoenixville First's calendar).
   fooevents    The FooEvents calendar a WooCommerce site prints into its page
@@ -71,7 +77,7 @@ import html
 import json
 import os
 import re
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 import requests
 
@@ -467,6 +473,83 @@ def parse_wix(page, base_url=''):
 # Filtering and shaping
 # --------------------------------------------------------------------------
 
+def _iso_eastern(value):
+    """schema.org startDate ('2026-12-27T01:00:00+00:00', or no offset) as
+    a naive US Eastern datetime; a date alone counts as all day."""
+    value = (value or '').strip()
+    if not value:
+        return None, False
+    if len(value) == 10:
+        return datetime.strptime(value, '%Y-%m-%d'), True
+    dt = datetime.fromisoformat(value.replace('Z', '+00:00'))
+    if dt.tzinfo is None:
+        return dt, False
+    utc = dt.astimezone(timezone.utc).replace(tzinfo=None)
+    return eastern_from_utc(utc), False
+
+
+def _jsonld_events(node):
+    """Every object typed Event (or a subtype ending in Event) in a JSON-LD
+    payload, looking inside lists and @graph."""
+    if isinstance(node, list):
+        for n in node:
+            yield from _jsonld_events(n)
+    elif isinstance(node, dict):
+        types = node.get('@type')
+        types = types if isinstance(types, list) else [types]
+        if any(isinstance(t, str) and t.endswith('Event') for t in types):
+            yield node
+        for key in ('@graph', 'itemListElement', 'item'):
+            if key in node:
+                yield from _jsonld_events(node[key])
+
+
+def parse_jsonld(page):
+    """Items from the schema.org Event blocks in a page."""
+    items = []
+    for block in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>',
+                            page, re.S | re.I):
+        try:
+            data = json.loads(block)
+        except ValueError:
+            continue
+        for ev in _jsonld_events(data):
+            start, all_day = _iso_eastern(ev.get('startDate'))
+            if not start:
+                continue
+            end, _ = _iso_eastern(ev.get('endDate'))
+            loc = ev.get('location') or {}
+            if isinstance(loc, list):
+                loc = loc[0] if loc else {}
+            addr = loc.get('address') or {} if isinstance(loc, dict) else {}
+            if isinstance(addr, str):
+                addr = {'streetAddress': addr}
+            place = ', '.join(p for p in (
+                _clean(loc.get('name') if isinstance(loc, dict) else ''),
+                _clean(addr.get('streetAddress')),
+                _clean(addr.get('addressLocality'))) if p)
+            image = ev.get('image') or ''
+            if isinstance(image, list):
+                image = image[0] if image else ''
+            if isinstance(image, dict):
+                image = image.get('url', '')
+            title = html.unescape(str(ev.get('name') or '')).replace("\\'", "'")
+            items.append({
+                'title': _clean(title),
+                'start': start,
+                'end': end,
+                'all_day': all_day,
+                'location': place,
+                'location_coords': None,
+                'categories': [],
+                'link': ev.get('url') or '',
+                'image': image if isinstance(image, str) else '',
+                'status': ('CANCELLED' if 'cancel' in str(ev.get('eventStatus') or '').lower()
+                           else ''),
+            })
+    return items
+
+
 def _town_coords():
     """Roster towns of every area config: name (lowercase) -> (lat, lng)."""
     towns = {}
@@ -660,6 +743,8 @@ def fetch_items(feed):
     if fmt == 'wix':
         base = re.match(r'https?://[^/]+', feed['url']).group(0)
         return parse_wix(response.text, base)
+    if fmt == 'jsonld':
+        return parse_jsonld(response.text)
     raise ValueError(f"unknown feed format {fmt!r}")
 
 

@@ -1,0 +1,330 @@
+{
+  "id": "main_line",
+  "name": "Main Line",
+  "slug": "main-line",
+  "tagline": "Wayne • Bryn Mawr • Ardmore • Villanova • Haverford",
+  "region": "The Main Line",
+  "cluster": {
+    "label": "Main Line",
+    "towns": [
+      "Wayne",
+      "Bryn Mawr",
+      "Ardmore"
+    ]
+  },
+  "geo": {
+    "radius_miles": 3,
+    "tagline_towns": 5
+  },
+  "towns": [
+    {
+      "name": "Wayne",
+      "lat": 40.044,
+      "lng": -75.3877
+    },
+    {
+      "name": "Bryn Mawr",
+      "lat": 40.0218,
+      "lng": -75.3163
+    },
+    {
+      "name": "Ardmore",
+      "lat": 40.0068,
+      "lng": -75.2857
+    },
+    {
+      "name": "Villanova",
+      "lat": 40.0376,
+      "lng": -75.3427,
+      "dining_group": "Bryn Mawr"
+    },
+    {
+      "name": "Rosemont",
+      "lat": 40.029,
+      "lng": -75.3274,
+      "dining_group": "Bryn Mawr"
+    },
+    {
+      "name": "Radnor",
+      "lat": 40.046,
+      "lng": -75.3599,
+      "dining_group": "Wayne"
+    },
+    {
+      "name": "Haverford",
+      "lat": 40.011,
+      "lng": -75.2985,
+      "dining_group": "Ardmore"
+    },
+    {
+      "name": "Strafford",
+      "lat": 40.0496,
+      "lng": -75.4041,
+      "dining_group": "Wayne"
+    },
+    {
+      "name": "Devon",
+      "lat": 40.049,
+      "lng": -75.4293
+    },
+    {
+      "name": "Berwyn",
+      "lat": 40.0448,
+      "lng": -75.4388
+    },
+    {
+      "name": "Narberth",
+      "lat": 40.0084,
+      "lng": -75.2607
+    },
+    {
+      "name": "Gladwyne",
+      "lat": 40.0398,
+      "lng": -75.2802
+    },
+    {
+      "name": "Bala Cynwyd",
+      "lat": 40.0076,
+      "lng": -75.2341
+    }
+  ],
+  "meta": {
+    "title": "Main Line Events This Week & Things to Do | LocalSpot",
+    "description": "Your guide to events and things to do in Wayne, Bryn Mawr, Ardmore, Villanova, Haverford and Narberth PA.",
+    "keywords": "Main Line events, things to do Main Line PA, Wayne PA events, Bryn Mawr events, Ardmore events, Villanova events, Haverford events, Narberth events",
+    "og_image": "https://www.localspothq.com/images/og-image.png",
+    "canonical_url": "https://www.localspothq.com/main-line/"
+  },
+  "scrapers": [
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_lmls_ardmore.json",
+      "options": {
+        "feed": {
+          "id": "lmls_ardmore",
+          "format": "ics",
+          "url": "https://lmls.libcal.com/ical_subscribe.php?src=p&cid=15056",
+          "link": "https://lmls.libcal.com/calendar?cid=15056",
+          "exclude_categories": [
+            "Library Closed",
+            "Virtual"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|appointment|tutor|one[- ]on[- ]one|office hours|board meeting|\\bvirtual\\b|story ?time|baby|toddler|chair yoga|knit|fun friday|mahjong|book club|tech help|blood pressure|take[- ]and[- ]make|scavenger hunt",
+          "max_repeats": 2,
+          "category_map": {
+            "family|children|kids|teen|preschool": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Ardmore Library, 108 Ardmore Ave, Ardmore",
+            "lat": 40.0079,
+            "lng": -75.2896
+          },
+          "require_location": "ardmore library"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_lmls_ludington.json",
+      "options": {
+        "feed": {
+          "id": "lmls_ludington",
+          "format": "ics",
+          "url": "https://lmls.libcal.com/ical_subscribe.php?src=p&cid=15056",
+          "link": "https://lmls.libcal.com/calendar?cid=15056",
+          "exclude_categories": [
+            "Library Closed",
+            "Virtual"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|appointment|tutor|one[- ]on[- ]one|office hours|board meeting|\\bvirtual\\b|story ?time|baby|toddler|chair yoga|knit|fun friday|mahjong|book club|tech help|blood pressure|take[- ]and[- ]make|scavenger hunt",
+          "max_repeats": 2,
+          "category_map": {
+            "family|children|kids|teen|preschool": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Ludington Library, 5 S Bryn Mawr Ave, Bryn Mawr",
+            "lat": 40.0217,
+            "lng": -75.3157
+          },
+          "require_location": "ludington library"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_lmls_bala_cynwyd.json",
+      "options": {
+        "feed": {
+          "id": "lmls_bala_cynwyd",
+          "format": "ics",
+          "url": "https://lmls.libcal.com/ical_subscribe.php?src=p&cid=15056",
+          "link": "https://lmls.libcal.com/calendar?cid=15056",
+          "exclude_categories": [
+            "Library Closed",
+            "Virtual"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|appointment|tutor|one[- ]on[- ]one|office hours|board meeting|\\bvirtual\\b|story ?time|baby|toddler|chair yoga|knit|fun friday|mahjong|book club|tech help|blood pressure|take[- ]and[- ]make|scavenger hunt",
+          "max_repeats": 2,
+          "category_map": {
+            "family|children|kids|teen|preschool": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Bala Cynwyd Library, 131 Old Lancaster Rd, Bala Cynwyd",
+            "lat": 40.0072,
+            "lng": -75.2345
+          },
+          "require_location": "bala cynwyd library"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_lmls_gladwyne.json",
+      "options": {
+        "feed": {
+          "id": "lmls_gladwyne",
+          "format": "ics",
+          "url": "https://lmls.libcal.com/ical_subscribe.php?src=p&cid=15056",
+          "link": "https://lmls.libcal.com/calendar?cid=15056",
+          "exclude_categories": [
+            "Library Closed",
+            "Virtual"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|appointment|tutor|one[- ]on[- ]one|office hours|board meeting|\\bvirtual\\b|story ?time|baby|toddler|chair yoga|knit|fun friday|mahjong|book club|tech help|blood pressure|take[- ]and[- ]make|scavenger hunt",
+          "max_repeats": 2,
+          "category_map": {
+            "family|children|kids|teen|preschool": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Gladwyne Library, 362 Righters Mill Rd, Gladwyne",
+            "lat": 40.0383,
+            "lng": -75.2797
+          },
+          "require_location": "gladwyne library"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_villanova.json",
+      "options": {
+        "feed": {
+          "id": "villanova",
+          "format": "ics",
+          "url": "https://calendar.villanova.edu/live/ical/events",
+          "link": "https://calendar.villanova.edu/",
+          "venue": {
+            "name": "Villanova University, Villanova",
+            "lat": 40.037,
+            "lng": -75.343
+          },
+          "venue_template": "{room}, Villanova University",
+          "include_categories": [
+            "Performance",
+            "Athletics",
+            "Special Event"
+          ],
+          "exclude_categories": [
+            "Meeting",
+            "Training and Development",
+            "Information Session",
+            "Student Programming",
+            "Academic Event",
+            "Conference"
+          ],
+          "exclude_title": "zoom|office hours|orientation|seminar|webinar|meeting|info session|faculty|staff|\\bifc\\b|bid day|\\bvsb\\b|odc|alumni|reunion|career|recruit|mass\\b|takeover|lunch",
+          "vibes": [
+            "College"
+          ]
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_stoneleigh.json",
+      "options": {
+        "feed": {
+          "id": "stoneleigh",
+          "format": "ics",
+          "url": "https://www.natlands.org/venue/stoneleigh-natural-garden/?ical=1",
+          "link": "https://www.natlands.org/stoneleigh/",
+          "venue": {
+            "name": "Stoneleigh: a natural garden, Villanova",
+            "lat": 40.0386,
+            "lng": -75.353
+          },
+          "exclude_title": "volunteer|private|undecorate",
+          "max_repeats": 2,
+          "vibes": [
+            "Outdoor",
+            "Garden"
+          ],
+          "may_be_empty": true
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_ardmore_music_hall.json",
+      "options": {
+        "feed": {
+          "id": "ardmore_music_hall",
+          "format": "jsonld",
+          "url": "https://ardmoremusichall.com/",
+          "link": "https://ardmoremusichall.com/",
+          "venue": {
+            "name": "Ardmore Music Hall, 23 E Lancaster Ave, Ardmore",
+            "lat": 40.008,
+            "lng": -75.2878
+          },
+          "exclude_title": "hall pass|gift card|showcase",
+          "category": "Live Music",
+          "vibes": [
+            "Live Music"
+          ]
+        }
+      }
+    }
+  ],
+  "static_data": {
+    "dining": "dining.json",
+    "outings": "outings.json",
+    "plans": "plans.json"
+  },
+  "merge_sources": [
+    "scraped/feed_lmls_ardmore.json",
+    "scraped/feed_lmls_ludington.json",
+    "scraped/feed_lmls_bala_cynwyd.json",
+    "scraped/feed_lmls_gladwyne.json",
+    "scraped/feed_villanova.json",
+    "scraped/feed_stoneleigh.json",
+    "scraped/feed_ardmore_music_hall.json",
+    "scraped/discovered_events.json"
+  ],
+  "deploy": {
+    "remote_path": "main-line/index.html"
+  }
+}

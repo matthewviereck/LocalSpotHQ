@@ -11,6 +11,13 @@
       "name": "West Chester",
       "slug": "west-chester",
       "enabled": true
+    },
+    {
+      "id": "main_line",
+      "name": "Main Line",
+      "slug": "main-line",
+      "enabled": false,
+      "hidden_test": "Built only by the main-line-discovery routine on this PC, never by the deploy workflow, until three weekends in a row pass the gate in scripts/area_weekend_report.py. Going public is its own pull request."
     }
   ]
 }
