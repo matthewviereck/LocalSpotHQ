@@ -325,7 +325,7 @@ class FeedConfig(unittest.TestCase):
             feed = s['options']['feed']
             for key in ('id', 'format', 'url', 'venue'):
                 self.assertIn(key, feed, feed.get('id'))
-            self.assertIn(feed['format'], ('ics', 'squarespace', 'elfsight', 'fooevents', 'wix'))
+            self.assertIn(feed['format'], ('ics', 'squarespace', 'elfsight', 'fooevents', 'wix', 'tribe'))
             self.assertIn(s['output_file'], cfg['merge_sources'], feed['id'])
             for pattern in (feed.get('exclude_title'), feed.get('require_location')):
                 if pattern:
@@ -334,3 +334,26 @@ class FeedConfig(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class TribeFormat(unittest.TestCase):
+    """The Events Calendar REST API (Perkiomen Valley Chamber)."""
+
+    def test_reads_pages_with_venue_and_local_time(self):
+        from scrapers.calendar_feeds import parse_tribe
+        pages = [{'events': [{
+            'title': 'Fasnacht Cooking Demonstration',
+            'start_date': '2027-02-13 11:00:00', 'end_date': '2027-02-13 14:00:00',
+            'all_day': False, 'url': 'https://pvc.example/e/1',
+            'venue': {'venue': "The Speaker's House", 'address': '151 W. Main Street',
+                      'city': 'Trappe', 'stateprovince': 'PA',
+                      'geo_lat': '40.1956', 'geo_lng': '-75.4681'},
+            'categories': [{'name': 'History'}],
+        }]}, {'events': [{'title': 'No date'}]}]
+        items = parse_tribe(pages)
+        self.assertEqual(len(items), 1)
+        it = items[0]
+        self.assertEqual((it['start'].hour, it['end'].hour), (11, 14))
+        self.assertEqual(it['location'], "The Speaker's House, 151 W. Main Street, Trappe, PA")
+        self.assertEqual(it['location_coords'], (40.1956, -75.4681))
+        self.assertEqual(it['categories'], ['History'])

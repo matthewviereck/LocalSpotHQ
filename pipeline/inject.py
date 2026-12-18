@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 
 from pipeline.brand import SITE_NAME, SITE_URL
 from pipeline.geo import derive_tagline
+from pipeline.clusters import cluster_label, cluster_line_html
 
 
 def _build_area_links(area_config):
@@ -183,6 +184,8 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
         structured_data = _build_structured_data(area_config, events)
         replacements = {
             '{{AREA_NAME}}': area_config.get('name', ''),
+            '{{AREA_LABEL}}': cluster_label(area_config),
+            '{{CLUSTER_LINE}}': cluster_line_html(area_config),
             '{{AREA_TAGLINE}}': derive_tagline(events, area_config),
             '{{META_TITLE}}': meta.get('title', ''),
             '{{META_DESCRIPTION}}': meta.get('description', ''),

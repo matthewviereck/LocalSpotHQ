@@ -201,7 +201,7 @@
     <header class="topbar">
         <div class="topbar-in">
             <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>LocalSpot</a>
-            <span class="brand-town">{{AREA_NAME}}</span>
+            <span class="brand-town">{{AREA_LABEL}}</span>
             <nav class="navdesk" aria-label="Sections">
                 <a href="#today"     data-nav="today">Today</a>
                 <a href="#events"    data-nav="events">Events</a>
@@ -222,6 +222,7 @@
             <div class="masthead">
                 <p class="dateline" id="today-dateline">&nbsp;</p>
                 <h1>What&rsquo;s on in {{AREA_NAME}}</h1>
+                {{CLUSTER_LINE}}
                 <p class="meta"><a href="this-weekend/">Things to do in {{AREA_NAME}} this weekend &rarr;</a></p>
                 <div class="wx" id="wx"></div>
             </div>
