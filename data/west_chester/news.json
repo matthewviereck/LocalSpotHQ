@@ -1,11 +1,29 @@
 [
   {
+    "title": "Chester County adopts a $781.2 million budget with a 4.92% tax increase",
+    "category": "News",
+    "summary": "Commissioners voted 2-1 along party lines for the 2027 budget, which adds about $25 a year per $100,000 of assessed value. It makes Chester the only Philadelphia suburban county raising its county tax rate for next year.",
+    "date": "2026-12-18",
+    "loc": "Chester County Government Services Center, West Chester",
+    "link": "https://vista.today/2026/12/chester-county-property-tax-increased-2027/",
+    "img": ""
+  },
+  {
     "title": "Malvern gene therapy supplier Puresyn is shutting down after 27 years",
     "category": "Closed",
     "summary": "The plasmid DNA maker owned by Toll Brothers co-founder Bruce Toll is closing, citing falling demand and losses across the gene therapy field. Staff were told of cuts at a Dec. 2 meeting.",
     "date": "2026-12-17",
     "loc": "Malvern",
     "link": "https://vista.today/2026/12/puresyn-malvern-gene-therapy-closing/",
+    "img": ""
+  },
+  {
+    "title": "Opus brings seasonal New American dining to Birch Street in Kennett Square",
+    "category": "Now Open",
+    "summary": "The 125-seat restaurant at 201 Birch Street opened after an 18-month renovation, with a locally sourced menu, an upstairs cocktail lounge and daytime coffee and pastries. Its owners, Square Roots Collective, direct all net profits to community causes.",
+    "date": "2026-12-17",
+    "loc": "201 Birch St., Kennett Square",
+    "link": "https://vista.today/2026/12/opus-kennett-square-restaurant/",
     "img": ""
   },
   {
@@ -240,15 +258,6 @@
     "date": "2026-12-08",
     "loc": "1645 Art School Road, Chester Springs",
     "link": "https://www.inquirer.com/news/pennsylvania/west-pikeland-salt-building-sale-20261208.html",
-    "img": ""
-  },
-  {
-    "title": "Kimberton Whole Foods will move its Downingtown store to River Station",
-    "category": "Development",
-    "summary": "The family-owned grocer plans a 17,500-square-foot store at Route 322 and Boot Road, about half a mile from its current Downingtown market, targeting a fall 2028 opening. The existing store stays open until then.",
-    "date": "2026-12-07",
-    "loc": "River Station, Route 322 and Boot Road, Downingtown",
-    "link": "https://vista.today/2026/12/kimberton-whole-foods-downingtown-river-station/",
     "img": ""
   }
 ]
