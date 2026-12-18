@@ -68,6 +68,8 @@ def _case_note(cases_file, base_url):
 
 
 def generate_this_weekend_page(events_file, output_dir, area_config, cases_file=None):
+    # imported here: event_pages imports this module
+    from pipeline.event_pages import signup_card
     with open(events_file, 'r', encoding='utf-8') as f:
         events = json.load(f)
 
@@ -181,6 +183,7 @@ color:var(--ink-faint);font-size:13px}}
 <p class="sub">{range_label} &middot; {len(picked)} events &middot; updated daily</p>
 {os.linesep.join(sections)}
 <a class="cta" href="{base_url}/">See all {html.escape(area_name)} events &rarr;</a>
+{signup_card(area_config, 'this-weekend')}
 {_case_note(cases_file, base_url)}<p><a href="{base_url}/events.ics">&#128197; Subscribe to the {html.escape(area_name)} events calendar</a></p>
 <footer>LocalSpot &middot; generated {datetime.now().strftime('%Y-%m-%d')}</footer>
 </body>

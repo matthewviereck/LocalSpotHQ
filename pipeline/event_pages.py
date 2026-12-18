@@ -164,6 +164,25 @@ SIGNUP_HTML = """<div class="card card-pad signup-card">
 </script>"""
 
 
+def signup_card(area_config, source_kind):
+    """The same signup card for the other pages readers land on (the weekend
+    page, guides). `source_kind` is stored with the address as
+    "<kind>:<area-slug>"; the Thursday sender routes on the area slug inside
+    it, so a new kind needs no change there. An area with `facebook_page` in
+    its config also gets a follow link under the form."""
+    area_name = area_config.get('name', '')
+    area_slug = area_config.get('slug') or area_config.get('id', '')
+    card = (SIGNUP_HTML.replace('__AREA__', html.escape(area_name))
+                       .replace('__SOURCE__', f"{source_kind}:{area_slug}"))
+    fb = area_config.get('facebook_page')
+    if fb:
+        follow = (f'<p class="meta signup-follow">Or follow <a href="{html.escape(fb)}" '
+                  f'rel="noopener">LocalSpot {html.escape(area_name)} on Facebook</a> '
+                  f'for the weekend picks every Thursday.</p>\n</div>\n<script>')
+        card = card.replace('</div>\n<script>', follow, 1)
+    return card
+
+
 def _signup_block(area_config):
     """The email signup card that closes every event page. These are the pages
     organic search lands on, so this is where the list actually grows; the

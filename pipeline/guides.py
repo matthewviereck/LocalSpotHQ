@@ -8,6 +8,7 @@ import os
 import shutil
 from datetime import date
 from pipeline.analytics import GA_SNIPPET
+from pipeline.event_pages import signup_card
 
 
 def load_guides(guides_file):
@@ -285,6 +286,7 @@ color:var(--ink-faint);font-size:13px}}
 {credit_html}
 {sections_html}
 {_related_html(related, area_name)}
+{signup_card(area_config, 'guide')}
 <footer>LocalSpot &middot; <a href="{base_url}/">Everything happening in {html.escape(area_name)} &rarr;</a></footer>
 </body>
 </html>
@@ -361,6 +363,7 @@ padding-top:12px;border-top:1px solid var(--rule)}}
 <p class="crumb"><a href="{base_url}/">LocalSpot {html.escape(area_name)}</a> &rsaquo; Guides</p>
 <h1>Local Guides</h1>
 {cards}
+{signup_card(area_config, 'guides')}
 <footer>LocalSpot &middot; <a href="{base_url}/">Everything happening in {html.escape(area_name)} &rarr;</a></footer>
 </body>
 </html>
