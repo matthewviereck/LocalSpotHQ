@@ -1,30 +1,5 @@
 [
   {
-    "id": "discovered_tinsel_on_the_town_20261217",
-    "type": "event",
-    "title": "Tinsel on the Town",
-    "venue_info": {
-      "name": "State Street, Kennett Square",
-      "location": {
-        "lat": 39.8465,
-        "lng": -75.7116
-      }
-    },
-    "raw_date_string": "Dec 17, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Outdoor",
-        "Holiday"
-      ],
-      "time": "5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettcollaborative.org/event/tinsel-on-the-town/2026-12-17/"
-  },
-  {
     "id": "discovered_caligula_blushed_a_live_smiths_20261218",
     "type": "event",
     "title": "Caligula Blushed: A Live Smiths and Morrissey Experience",
@@ -1624,7 +1599,7 @@
     "media": {
       "image": ""
     },
-    "action_link": "https://longwoodgardens.org/events-performances/music-performances-theater"
+    "action_link": "https://longwoodgardens.org/events-performances/events/peter-richard-conte-and-andrew-ennis"
   },
   {
     "id": "discovered_longwood_aaron_patterson_20270411",
@@ -1650,7 +1625,7 @@
     "media": {
       "image": ""
     },
-    "action_link": "https://longwoodgardens.org/events-performances/music-performances-theater"
+    "action_link": "https://longwoodgardens.org/events-performances/events/aaron-patterson"
   },
   {
     "id": "discovered_longwood_curtis_recital_20270418",
@@ -1702,7 +1677,7 @@
     "media": {
       "image": ""
     },
-    "action_link": "https://longwoodgardens.org/events-performances/music-performances-theater"
+    "action_link": "https://longwoodgardens.org/events-performances/events/international-organ-day"
   },
   {
     "id": "discovered_cchc_exhibition_tour_whose_revolution_20261219",
@@ -2016,31 +1991,6 @@
       "image": ""
     },
     "action_link": "https://www.westgoshen.org/m/newsflash/home/detail/967"
-  },
-  {
-    "id": "discovered_lenape_brass_holiday_20261217",
-    "type": "event",
-    "title": "Lenape Brass Ensemble Presents: Holiday Favorites",
-    "venue_info": {
-      "name": "The Kennett Flash, Kennett Square",
-      "location": {
-        "lat": 39.847,
-        "lng": -75.713
-      }
-    },
-    "raw_date_string": "Dec 17, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Holiday",
-        "All Ages"
-      ],
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettflash.org/event/lenape-brass-ensemble-presents-holiday-favorites-2/kennett-flash/kennett-square-pennsylvania/"
   },
   {
     "id": "discovered_sahara_moon_20270402",
@@ -2659,5 +2609,31 @@
       "image": ""
     },
     "action_link": "https://www.brandywine.org/museum/events/drawing-painting-karl-j-kuerner-32"
+  },
+  {
+    "id": "discovered_holiday_nights_winterthur_20270102",
+    "type": "event",
+    "title": "Holiday Nights at Winterthur",
+    "venue_info": {
+      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
+      "location": {
+        "lat": 39.8061,
+        "lng": -75.5983
+      }
+    },
+    "raw_date_string": "Jan 2, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Holiday",
+        "Evening"
+      ],
+      "price": "Ticketed",
+      "time": "5:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.winterthur.org/calendar/holiday-nights-10/"
   }
 ]
