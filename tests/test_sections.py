@@ -1,0 +1,171 @@
+import json
+import os
+import tempfile
+import unittest
+from datetime import date, datetime, timezone
+
+from pipeline import sections as sec
+
+NOW = datetime(2027, 1, 12, 15, 0, tzinfo=timezone.utc)
+TODAY = date(2027, 1, 12)
+AREA = {'name': 'Phoenixville',
+        'towns': [{'name': 'Phoenixville', 'lat': 40.1304, 'lng': -75.5149}],
+        'meta': {'canonical_url': 'https://www.localspothq.com/phoenixville/'}}
+ALL_ON = dict(AREA, weather_page={'enabled': True}, kids_page={'enabled': True},
+              snow_day={'enabled': True, 'districts': [{'name': 'A'}]})
+PERIODS = [
+    {'name': 'Today', 'isDaytime': True, 'temperature': 34, 'temperatureUnit': 'F',
+     'shortForecast': 'Snow Likely', 'detailedForecast': 'Snow likely, mainly after 1pm.'},
+    {'name': 'Tonight', 'isDaytime': False, 'temperature': 22, 'temperatureUnit': 'F',
+     'shortForecast': 'Snow', 'detailedForecast': 'Snow. Low around 22.'},
+]
+
+
+def ev(title, day, typ='Event', slug=None, end=None):
+    stamp = datetime(day.year, day.month, day.day, 12).timestamp()
+    row = {'title': title, 'type': typ, 'loc': 'Somewhere', '_sort_date': stamp,
+           'link': 'https://example.com/x'}
+    if slug:
+        row['slug'] = slug
+    if end:
+        row['end_iso'] = end.isoformat()
+    return row
+
+
+class SwitchTests(unittest.TestCase):
+    def test_off_writes_nothing(self):
+        with tempfile.TemporaryDirectory() as out:
+            self.assertFalse(sec.generate_weather_page(out, AREA, fetch=lambda *a: PERIODS))
+            self.assertFalse(sec.generate_kids_page('none.json', 'none.json', out, AREA))
+            self.assertEqual(os.listdir(out), [])
+
+    def test_shipped_configs_are_off(self):
+        here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        for name in ('phoenixville.json', 'west_chester.json'):
+            with open(os.path.join(here, 'config', name), encoding='utf-8') as f:
+                cfg = json.load(f)
+            self.assertFalse(sec.weather_on(cfg), name)
+            self.assertFalse(sec.kids_on(cfg), name)
+            self.assertIsNotNone(sec.area_point(cfg), name)
+
+    def test_no_home_page_links_while_off(self):
+        self.assertEqual(sec.nav_links(AREA), '')
+        self.assertEqual(sec.footer_links(AREA), '')
+        self.assertEqual(sec.today_links(AREA), '')
+
+    def test_home_page_links_when_on(self):
+        self.assertIn('href="weather/"', sec.nav_links(ALL_ON))
+        self.assertIn('href="kids/"', sec.nav_links(ALL_ON))
+        for href in ('weather/', 'kids/', 'snow-day/'):
+            self.assertIn(f'href="{href}"', sec.footer_links(ALL_ON))
+            self.assertIn(f'href="{href}"', sec.today_links(ALL_ON))
+
+    def test_template_has_the_slots(self):
+        here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        with open(os.path.join(here, 'templates', 'app_template.html'), encoding='utf-8') as f:
+            page = f.read()
+        for slot in ('{{NAV_SECTIONS}}', '{{SECTION_LINKS}}', '{{TODAY_SECTION_LINKS}}'):
+            self.assertEqual(page.count(slot), 1, slot)
+
+    def test_sitemap_lists_each_page_only_when_on(self):
+        from pipeline import event_pages
+        with tempfile.TemporaryDirectory() as out:
+            for live in (False, True):
+                path = event_pages.generate_area_sitemap(out, AREA, [], weather_live=live, kids_live=live)
+                with open(path, encoding='utf-8') as f:
+                    text = f.read()
+                self.assertEqual('/phoenixville/weather/' in text, live)
+                self.assertEqual('/phoenixville/kids/' in text, live)
+
+
+class WeatherTests(unittest.TestCase):
+    def test_page_shows_the_forecast(self):
+        cfg = dict(AREA, weather_page={'enabled': True})
+        with tempfile.TemporaryDirectory() as out:
+            self.assertTrue(sec.generate_weather_page(out, cfg, now_utc=NOW, fetch=lambda *a: PERIODS))
+            with open(os.path.join(out, 'weather', 'index.html'), encoding='utf-8') as f:
+                page = f.read()
+        self.assertIn('Snow Likely', page)
+        self.assertIn('34&deg;', page)
+        self.assertIn('rel="canonical" href="https://www.localspothq.com/phoenixville/weather/"', page)
+        self.assertIn('alerts/active?point=40.1304,-75.5149', page)
+        self.assertNotIn('/snow-day/', page)       # snow day is off in this config
+
+    def test_failed_forecast_still_writes_a_page(self):
+        cfg = dict(AREA, weather_page={'enabled': True})
+
+        def broken(*a):
+            raise OSError('offline')
+        with tempfile.TemporaryDirectory() as out:
+            self.assertTrue(sec.generate_weather_page(out, cfg, now_utc=NOW, fetch=broken))
+            with open(os.path.join(out, 'weather', 'index.html'), encoding='utf-8') as f:
+                self.assertIn('could not be read', f.read())
+
+    def test_links_to_the_other_sections_when_on(self):
+        page = sec.render_weather_page(PERIODS, ALL_ON, now_utc=NOW)
+        self.assertIn('/phoenixville/snow-day/', page)
+        self.assertIn('/phoenixville/kids/', page)
+
+    def test_forecast_text_is_escaped(self):
+        bad = [dict(PERIODS[0], shortForecast='<script>x</script>')]
+        self.assertNotIn('<script>x', sec.render_weather_page(bad, AREA, now_utc=NOW))
+
+
+class KidsTests(unittest.TestCase):
+    EVENTS = [
+        ev('Kids Story Time', date(2027, 1, 16), slug='kids-story-time'),
+        ev('Kids Story Time', date(2027, 1, 23), slug='kids-story-time'),     # same slug, later
+        ev('Jazz Night', date(2027, 1, 15)),
+        ev('Family Skate', date(2027, 1, 14)),
+        ev('Toddler Gym', date(2027, 1, 5)),                                   # past
+        ev('Children\'s Theatre Camp Show', date(2027, 3, 30)),                # too far out
+        ev('Winter Fair', date(2027, 1, 10), typ='Family', end=date(2027, 1, 20)),  # running now
+    ]
+
+    def test_picks_upcoming_kid_events_once_each(self):
+        picked = sec.kid_events(self.EVENTS, today=TODAY)
+        self.assertEqual([e['title'] for _, e in picked],
+                         ['Winter Fair', 'Family Skate', 'Kids Story Time'])
+        self.assertEqual(picked[0][0], TODAY)          # a running event lists under today
+
+    def test_word_match_is_whole_words(self):
+        rows = [ev('Totally Tubular 80s Night', TODAY), ev('Skidmore Trio', TODAY),
+                ev('History on the Rocks: The Sundance Kid', TODAY)]
+        self.assertEqual(sec.kid_events(rows, today=TODAY), [])
+
+    def test_family_guides(self):
+        guides = [{'slug': 'byob-phoenixville', 'title': 'Every BYOB, Ranked'},
+                  {'slug': 'ice-skating-sledding-phoenixville', 'title': 'Ice Skating and Sledding'},
+                  {'slug': 'winter-break-kids-phoenixville', 'title': 'Winter Break With Kids'}]
+        self.assertEqual(len(sec.kid_guides(guides)), 2)
+
+    def test_page(self):
+        guides = [{'slug': 'winter-break-kids-phoenixville', 'title': 'Winter Break With Kids'}]
+        page = sec.render_kids_page(self.EVENTS, guides, ALL_ON, camps_live=True, today=TODAY, now_utc=NOW)
+        self.assertIn('/phoenixville/events/kids-story-time/', page)
+        self.assertIn('Family Skate', page)
+        self.assertNotIn('Jazz Night', page)
+        self.assertIn('/phoenixville/snow-day/', page)
+        self.assertIn('/phoenixville/camps/', page)
+        self.assertIn('/phoenixville/guides/winter-break-kids-phoenixville/', page)
+        self.assertIn('rel="canonical" href="https://www.localspothq.com/phoenixville/kids/"', page)
+
+    def test_page_with_nothing_listed(self):
+        page = sec.render_kids_page([], [], dict(AREA, kids_page={'enabled': True}), today=TODAY, now_utc=NOW)
+        self.assertIn('Nothing marked for kids', page)
+        self.assertNotIn('School and camps', page)
+        self.assertNotIn('/camps/', page)
+
+    def test_generate_reads_the_files(self):
+        cfg = dict(AREA, kids_page={'enabled': True})
+        with tempfile.TemporaryDirectory() as out:
+            path = os.path.join(out, 'events.json')
+            with open(path, 'w', encoding='utf-8') as f:
+                json.dump(self.EVENTS, f)
+            self.assertTrue(sec.generate_kids_page(path, 'missing.json', out, cfg, today=TODAY, now_utc=NOW))
+            with open(os.path.join(out, 'kids', 'index.html'), encoding='utf-8') as f:
+                self.assertIn('Family Skate', f.read())
+
+
+if __name__ == '__main__':
+    unittest.main()

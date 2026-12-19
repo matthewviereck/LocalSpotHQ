@@ -44,26 +44,6 @@ def _build_case_link(cases_file):
     return '<a href="weekend-case/">The weekend case</a>'
 
 
-def _snow_day_on(area_config):
-    snow = (area_config or {}).get('snow_day') or {}
-    return bool(snow.get('enabled') and snow.get('districts'))
-
-
-def _build_snow_day_link(area_config):
-    """Footer link to the snow day page, only while the area has it on."""
-    if not _snow_day_on(area_config):
-        return ''
-    return '<a href="snow-day/">Snow day chance</a>'
-
-
-def _build_snow_day_wx_link(area_config):
-    """Line under the weather strip on the Today view, only while it is on."""
-    if not _snow_day_on(area_config):
-        return ''
-    return ('<p class="meta" style="margin-top:6px;"><a href="snow-day/">'
-            'Snow day chance for local schools &rarr;</a></p>')
-
-
 def _build_guides_link(guides):
     """Footer entry point for guides — they were only reachable via Discover."""
     if not guides:
@@ -199,6 +179,7 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
     if area_config:
         print("\n3. Substituting area placeholders...")
         meta = area_config.get('meta', {})
+        from pipeline import sections
         build_timestamp = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
         structured_data = _build_structured_data(area_config, events)
         replacements = {
@@ -214,8 +195,9 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
             '{{AREA_LINKS}}': _build_area_links(area_config),
             '{{GUIDES_LINK}}': _build_guides_link(guides),
             '{{CASE_LINK}}': _build_case_link(cases_file),
-            '{{SNOW_DAY_LINK}}': _build_snow_day_link(area_config),
-            '{{SNOW_DAY_WX_LINK}}': _build_snow_day_wx_link(area_config),
+            '{{SECTION_LINKS}}': sections.footer_links(area_config),
+            '{{TODAY_SECTION_LINKS}}': sections.today_links(area_config),
+            '{{NAV_SECTIONS}}': sections.nav_links(area_config),
         }
         for placeholder, value in replacements.items():
             if placeholder in html:

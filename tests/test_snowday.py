@@ -271,26 +271,3 @@ class SearchTests(unittest.TestCase):
         self.assertIn('content="index, follow"', page)
         self.assertIn('rel="canonical" href="https://www.localspothq.com/phoenixville/snow-day/"', page)
         self.assertIn('application/ld+json', page)
-
-
-class HomePageLinkTests(unittest.TestCase):
-    def test_no_link_while_off(self):
-        from pipeline.inject import _build_snow_day_link, _build_snow_day_wx_link
-        cfg = {'snow_day': {'enabled': False, 'districts': [{'name': 'A'}]}}
-        self.assertEqual(_build_snow_day_link(cfg), '')
-        self.assertEqual(_build_snow_day_wx_link(cfg), '')
-        self.assertEqual(_build_snow_day_link({}), '')
-
-    def test_links_when_on(self):
-        from pipeline.inject import _build_snow_day_link, _build_snow_day_wx_link
-        cfg = {'snow_day': {'enabled': True, 'districts': [{'name': 'A'}]}}
-        self.assertIn('href="snow-day/"', _build_snow_day_link(cfg))
-        self.assertIn('href="snow-day/"', _build_snow_day_wx_link(cfg))
-
-    def test_template_has_both_slots(self):
-        import os
-        here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-        with open(os.path.join(here, 'templates', 'app_template.html'), encoding='utf-8') as f:
-            html = f.read()
-        self.assertIn('{{SNOW_DAY_LINK}}', html)
-        self.assertIn('{{SNOW_DAY_WX_LINK}}', html)

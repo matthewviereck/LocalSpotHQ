@@ -2,6 +2,8 @@
   "id": "phoenixville",
   "name": "Phoenixville",
   "slug": "phoenixville",
+  "weather_page": {"enabled": false},
+  "kids_page": {"enabled": false},
   "snow_day": {
     "enabled": false,
     "alerts": false,
