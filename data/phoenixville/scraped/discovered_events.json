@@ -1,65 +1,5 @@
 [
   {
-    "id": "discovered_keezus_steelcity_20261218",
-    "type": "event",
-    "title": "KEEZUS featuring Special Guest Critters at Steel City Coffeehouse",
-    "venue_info": {
-      "name": "Steel City Coffeehouse & Brewery, 203 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.1305,
-        "lng": -75.5148
-      }
-    },
-    "raw_date_string": "December 18, 2026 7:00 PM",
-    "attributes": {
-      "category": "Live Music",
-      "time": "7:00 PM",
-      "vibes": [
-        "Live Music",
-        "Indie",
-        "Coffeehouse",
-        "Brewery",
-        "Friday Night",
-        "Phoenixville"
-      ],
-      "price": "$10 GA / $16 Reserved"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.steelcityphx.com/concerts-and-events"
-  },
-  {
-    "id": "discovered_honest2betsy_frosty_nutcrackeres_souljoels_20261218",
-    "type": "event",
-    "title": "Honest 2 Betsy: The Frosty Tinsled Nutcrackeres",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 18, 2026 8:00 PM",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Holiday Show",
-        "Novelty Songs",
-        "Variety Show",
-        "Comedy",
-        "Holiday Music",
-        "Friday Night",
-        "Pottstown"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/upcoming-events/"
-  },
-  {
     "id": "discovered_oaks_gun_show_20261218",
     "type": "event",
     "title": "Oaks Gun Show – Eagle Shows at Greater Philadelphia Expo Center",
@@ -70,7 +10,7 @@
         "lng": -75.4699
       }
     },
-    "raw_date_string": "Dec 18-20, 2026",
+    "raw_date_string": "Dec 19 - 20, 2026",
     "attributes": {
       "category": "Community Event",
       "time": "Fri 1–7 PM / Sat 9 AM–5 PM / Sun 9 AM–4 PM",
@@ -100,7 +40,7 @@
         "lng": -75.4699
       }
     },
-    "raw_date_string": "Dec 18-19, 2026",
+    "raw_date_string": "Dec 19, 2026",
     "attributes": {
       "category": "Community Event",
       "vibes": [
@@ -117,68 +57,6 @@
       "image": ""
     },
     "action_link": "https://www.thecraftmap.com/fair/philadelphia-watch-show-christmas-edition-oaks-pa"
-  },
-  {
-    "id": "discovered_die_laughing_sleighin_rivet_20261218",
-    "type": "event",
-    "title": "Die Laughing Comedy: Sleighin' It",
-    "venue_info": {
-      "name": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
-      "location": {
-        "lat": 40.2454,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 18, 2026 7:30 PM",
-    "attributes": {
-      "category": "Comedy",
-      "time": "7:30 PM – 11:30 PM",
-      "vibes": [
-        "Stand-Up Comedy",
-        "Holiday Show",
-        "Charity Benefit",
-        "Penn Medicine Lung Transplant",
-        "Friday Night",
-        "Pottstown",
-        "21+"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.eventbrite.com/o/rivet-canteen-assembly-33674634857"
-  },
-  {
-    "id": "discovered_steel_river_miracle_34th_w3_20261218",
-    "type": "event",
-    "title": "Miracle on 34th Street – Steel River Playhouse (Closing Weekend)",
-    "venue_info": {
-      "name": "Steel River Playhouse, 245 E High St, Pottstown",
-      "location": {
-        "lat": 40.2454,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 18-20, 2026",
-    "attributes": {
-      "category": "Theater",
-      "time": "Fri-Sat 7:30 PM / Sun 2:00 PM",
-      "vibes": [
-        "Musical Theater",
-        "Holiday Show",
-        "Family Friendly",
-        "Classic Story",
-        "Pottstown",
-        "Indoor",
-        "Community Theater"
-      ],
-      "price": "$54"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.steelriver.org"
   },
   {
     "id": "discovered_joe_derosa_home_holidays2_colonial_20261219",
