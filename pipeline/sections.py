@@ -5,8 +5,8 @@
 - /<area>/kids/    : what is on for kids, the snow day chance, summer camps
   and the family guides, gathered from data the build already has.
 
-Each is off unless the area config turns it on (weather_page.enabled,
-kids_page.enabled), so merging this changes nothing on the site.
+Each is written only when the area config turns it on (weather_page.enabled,
+kids_page.enabled).
 """
 
 import html

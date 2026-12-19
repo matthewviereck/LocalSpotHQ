@@ -1,9 +1,9 @@
 # The evening snow day run: refresh /<area>/snow-day/ and, on nights when a
 # district is at or above the alert line, email that area's alert list.
 #
-# Inert until an area config sets snow_day.enabled (the page) and
-# snow_day.alerts (the sign-up and the email): with both off, the Python step
-# builds nothing and the job ends before it touches the server.
+# snow_day.enabled turns the page on: this run then refreshes it each school
+# night. snow_day.alerts turns on the sign-up and the email: until an area sets
+# it, the sign-up endpoint and the send script never reach the server.
 #
 # The forecast and the email are made here in Python; the send happens on the
 # server (deploy/send_snow_alert.php) because the alert list never leaves it.
@@ -43,6 +43,7 @@ jobs:
         run: |
           python -m pipeline.snowday_alert snow_out | tee result.txt
           echo "areas=$(sed -n 's/^areas=\([0-9]*\).*/\1/p' result.txt)" >> "$GITHUB_OUTPUT"
+          echo "lists=$(python -c "import json; print(len(json.load(open('snow_out/snow_alert.json'))['areas']))")" >> "$GITHUB_OUTPUT"
 
       - name: Upload and send over SSH
         if: steps.build.outputs.areas != '0' && steps.build.outputs.areas != ''
@@ -52,6 +53,7 @@ jobs:
           DEPLOY_USER: ${{ secrets.HOSTINGER_USER }}
           PORT: ${{ secrets.HOSTINGER_PORT }}
           DRY_RUN: ${{ inputs.dry_run }}
+          LISTS: ${{ steps.build.outputs.lists }}
           TEST_TO: ${{ inputs.test_to }}
         run: |
           if [ -z "$SSH_KEY" ]; then
@@ -71,6 +73,13 @@ jobs:
             $RSH "$DEPLOY_USER@$HOST" "mkdir -p ~/$DOCROOT/$slug/snow-day"
             rsync -tz -e "$RSH" "$dir/snow-day/index.html" "$DEPLOY_USER@$HOST:$DOCROOT/$slug/snow-day/index.html"
           done
+
+          # The sign-up endpoint and the send go to the server only once an
+          # area turns snow_day.alerts on; until then this run just refreshes pages.
+          if [ "$LISTS" = "0" ] || [ -z "$LISTS" ]; then
+            echo 'Pages refreshed. No area has alerts on, so nothing else was uploaded or sent.' | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
 
           $RSH "$DEPLOY_USER@$HOST" "mkdir -p ~/$DOMAIN/scripts ~/$DOMAIN/logs"
           rsync -tz -e "$RSH" web/snow_alert.php "$DEPLOY_USER@$HOST:$DOCROOT/snow_alert.php"

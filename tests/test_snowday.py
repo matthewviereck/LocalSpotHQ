@@ -246,12 +246,11 @@ class AlertTests(unittest.TestCase):
         self.assertEqual(counts, (0, 0))
         self.assertEqual(page, '')
 
-    def test_shipped_configs_are_off(self):
+    def test_shipped_configs_keep_alerts_off(self):
         import json
         for name in ('phoenixville', 'west_chester'):
             with open(os.path.join('config', f'{name}.json'), encoding='utf-8') as f:
                 snow = json.load(f)['snow_day']
-            self.assertFalse(snow['enabled'])
             self.assertFalse(snow['alerts'])
 
 

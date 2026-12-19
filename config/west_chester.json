@@ -2,10 +2,10 @@
   "id": "west_chester",
   "name": "West Chester",
   "slug": "west-chester",
-  "weather_page": {"enabled": false},
-  "kids_page": {"enabled": false},
+  "weather_page": {"enabled": true},
+  "kids_page": {"enabled": true},
   "snow_day": {
-    "enabled": false,
+    "enabled": true,
     "alerts": false,
     "alert_threshold": 30,
     "no_school_ranges": [["2026-12-24", "2027-01-01"]],

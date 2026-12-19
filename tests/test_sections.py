@@ -39,13 +39,11 @@ class SwitchTests(unittest.TestCase):
             self.assertFalse(sec.generate_kids_page('none.json', 'none.json', out, AREA))
             self.assertEqual(os.listdir(out), [])
 
-    def test_shipped_configs_are_off(self):
+    def test_shipped_configs_have_a_forecast_point(self):
         here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         for name in ('phoenixville.json', 'west_chester.json'):
             with open(os.path.join(here, 'config', name), encoding='utf-8') as f:
                 cfg = json.load(f)
-            self.assertFalse(sec.weather_on(cfg), name)
-            self.assertFalse(sec.kids_on(cfg), name)
             self.assertIsNotNone(sec.area_point(cfg), name)
 
     def test_no_home_page_links_while_off(self):
