@@ -253,3 +253,21 @@ class AlertTests(unittest.TestCase):
                 snow = json.load(f)['snow_day']
             self.assertFalse(snow['enabled'])
             self.assertFalse(snow['alerts'])
+
+
+class SearchTests(unittest.TestCase):
+    def test_sitemap_lists_the_page_only_when_it_is_on(self):
+        from pipeline import event_pages
+        with tempfile.TemporaryDirectory() as out:
+            for live in (False, True):
+                path = event_pages.generate_area_sitemap(out, AREA, [], snow_day_live=live)
+                with open(path, encoding='utf-8') as f:
+                    self.assertEqual('/phoenixville/snow-day/' in f.read(), live)
+
+    def test_page_is_indexable_with_a_canonical(self):
+        cfg = dict(AREA, snow_day={'enabled': True, 'districts': [DISTRICT]})
+        p = sd.predict(cfg['snow_day'], now_utc=PageTests.NOW, fetch=PageTests().fetch)
+        page = sd.render_page(p, cfg)
+        self.assertIn('content="index, follow"', page)
+        self.assertIn('rel="canonical" href="https://www.localspothq.com/phoenixville/snow-day/"', page)
+        self.assertIn('application/ld+json', page)

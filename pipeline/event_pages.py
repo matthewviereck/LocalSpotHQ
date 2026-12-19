@@ -388,7 +388,7 @@ def generate_event_pages(events_file, output_dir, area_config):
 
 
 def generate_area_sitemap(output_dir, area_config, event_slugs, guide_slugs=(), plan_slugs=(), case_slugs=(),
-                          camps_live=False):
+                          camps_live=False, snow_day_live=False):
     base_url = area_config['meta']['canonical_url'].rstrip('/')
     today = date.today().isoformat()
 
@@ -407,6 +407,8 @@ def generate_area_sitemap(output_dir, area_config, event_slugs, guide_slugs=(), 
         entries.extend(url(f"{base_url}/weekend-case/{slug}/", 'monthly', '0.5') for slug in case_slugs)
     if camps_live:  # the camp planner is noindex until its data file says live
         entries.append(url(f"{base_url}/camps/", 'weekly', '0.8'))
+    if snow_day_live:  # only once the area config turns the page on
+        entries.append(url(f"{base_url}/snow-day/", 'daily', '0.8'))
     entries.extend(url(f"{base_url}/events/{slug}/", 'weekly', '0.6') for slug in event_slugs)
 
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'

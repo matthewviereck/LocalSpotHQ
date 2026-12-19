@@ -367,6 +367,17 @@ def render_page(prediction, area_config, signup_html=''):
     early = ('<p class="early">Early look. This is more than a day and a half out, '
              'and snow forecasts move a lot in that time.</p>') if prediction['early'] else ''
     share_text = f"Snow day chances for {area_name} area schools"
+    json_ld = [{
+        "@context": "https://schema.org", "@type": "WebPage", "name": title,
+        "description": description, "url": canonical,
+        "dateModified": updated.date().isoformat(),
+        "publisher": {"@type": "Organization", "name": "LocalSpot", "url": "https://www.localspothq.com/"},
+    }, {
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": f"LocalSpot {area_name}", "item": f"{base_url}/"},
+            {"@type": "ListItem", "position": 2, "name": "Snow day chances", "item": canonical}],
+    }]
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -375,7 +386,9 @@ def render_page(prediction, area_config, signup_html=''):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{html.escape(title)} | LocalSpot</title>
 <meta name="description" content="{html.escape(description)}">
+<meta name="robots" content="index, follow">
 <link rel="canonical" href="{canonical}">
+<script type="application/ld+json">{json.dumps(json_ld, ensure_ascii=False)}</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LocalSpot">
 <meta property="og:url" content="{canonical}">
@@ -422,7 +435,7 @@ color:var(--ink-faint);font-size:13px}}
 </head>
 <body>
 <p class="crumb"><a href="{base_url}/">LocalSpot {html.escape(area_name)}</a></p>
-<h1>Will there be a snow day?</h1>
+<h1>Will there be a snow day in the {html.escape(area_name)} area?</h1>
 <p class="sub">Chances for {html.escape(day_name)} &middot; updated {html.escape(_long_date(updated.date()))} at {_clock(updated)}</p>
 {early}
 {cards}
