@@ -4,6 +4,8 @@
   "slug": "phoenixville",
   "snow_day": {
     "enabled": false,
+    "alerts": false,
+    "alert_threshold": 30,
     "no_school_ranges": [["2026-12-24", "2027-01-01"]],
     "districts": [
       {"name": "Phoenixville Area", "lat": 40.1304, "lng": -75.5149, "towns": ["Phoenixville", "Kimberton", "Valley Forge"], "adjust": 0},

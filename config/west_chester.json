@@ -4,6 +4,8 @@
   "slug": "west-chester",
   "snow_day": {
     "enabled": false,
+    "alerts": false,
+    "alert_threshold": 30,
     "no_school_ranges": [["2026-12-24", "2027-01-01"]],
     "districts": [
       {"name": "West Chester Area", "lat": 39.9601, "lng": -75.6055, "towns": ["West Chester"], "adjust": 0},

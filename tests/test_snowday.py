@@ -177,3 +177,79 @@ class ForwardLogTests(unittest.TestCase):
             snowday_log.append(path, rows)
             with open(path, encoding='utf-8') as f:
                 self.assertEqual(len(f.read().strip().splitlines()), 3)
+
+
+class AlertTests(unittest.TestCase):
+    NOW = PageTests.NOW
+
+    def cfg(self, **snow):
+        base = {'enabled': True, 'alerts': True, 'districts': [DISTRICT]}
+        base.update(snow)
+        return dict(AREA, slug='phoenixville', snow_day=base)
+
+    def storm(self, lat, lng):
+        return PageTests().fetch(lat, lng)
+
+    def quiet(self, lat, lng):
+        return grid(snow=[('2027-01-13T00:00:00+00:00', 24, 0)])
+
+    def build(self, cfg, fetch, now=None):
+        import json
+        from pipeline import snowday_alert
+        with tempfile.TemporaryDirectory() as out:
+            counts = snowday_alert.build(out, [cfg], now_utc=now or self.NOW, fetch=fetch)
+            with open(os.path.join(out, 'snow_alert.json'), encoding='utf-8') as f:
+                payload = json.load(f)
+            page_path = os.path.join(out, 'phoenixville', 'snow-day', 'index.html')
+            page = open(page_path, encoding='utf-8').read() if os.path.exists(page_path) else ''
+        return counts, payload, page
+
+    def test_storm_night_alerts_with_an_email_and_a_stop_link(self):
+        counts, payload, page = self.build(self.cfg(), self.storm)
+        self.assertEqual(counts, (1, 1))
+        area = payload['areas'][0]
+        self.assertTrue(area['alert'])
+        self.assertEqual(area['target'], '2027-01-13')
+        self.assertIn('Wednesday', area['subject'])
+        self.assertIn('Phoenixville Area', area['subject'])
+        self.assertIn('{{UNSUB}}', area['body'])
+        self.assertIn('This is an estimate, not an announcement', area['body'])
+        self.assertIn('/snow_alert.php', page)
+
+    def test_quiet_night_sends_nothing(self):
+        counts, payload, _ = self.build(self.cfg(), self.quiet)
+        self.assertEqual(counts, (1, 0))
+        self.assertFalse(payload['areas'][0]['alert'])
+        self.assertNotIn('body', payload['areas'][0])
+
+    def test_threshold_is_respected(self):
+        _, payload, _ = self.build(self.cfg(alert_threshold=99), self.storm)
+        self.assertFalse(payload['areas'][0]['alert'])
+
+    def test_no_alert_on_an_early_look(self):
+        from pipeline import snowday_alert
+        friday = datetime(2027, 1, 16, 1, tzinfo=timezone.utc)
+        fetch = lambda lat, lng: grid(snow=[('2027-01-18T06:00:00+00:00', 6, 150),
+                                            ('2027-01-18T12:00:00+00:00', 12, 0)])
+        p = sd.predict({'districts': [DISTRICT]}, now_utc=friday, fetch=fetch)
+        self.assertGreaterEqual(p['districts'][0]['pct'], 90)
+        self.assertFalse(snowday_alert.should_alert(p))
+
+    def test_alerts_off_means_no_card_and_no_entry(self):
+        counts, payload, page = self.build(self.cfg(alerts=False), self.storm)
+        self.assertEqual(counts, (1, 0))
+        self.assertEqual(payload['areas'], [])
+        self.assertNotIn('/snow_alert.php', page)
+
+    def test_everything_off_builds_nothing(self):
+        counts, payload, page = self.build(self.cfg(enabled=False), self.storm)
+        self.assertEqual(counts, (0, 0))
+        self.assertEqual(page, '')
+
+    def test_shipped_configs_are_off(self):
+        import json
+        for name in ('phoenixville', 'west_chester'):
+            with open(os.path.join('config', f'{name}.json'), encoding='utf-8') as f:
+                snow = json.load(f)['snow_day']
+            self.assertFalse(snow['enabled'])
+            self.assertFalse(snow['alerts'])

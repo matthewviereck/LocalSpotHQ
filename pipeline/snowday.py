@@ -411,6 +411,11 @@ text-align:center;padding:14px 6px;border-radius:var(--radius);background:var(--
 .share button{{font:inherit;font-weight:600;padding:10px 16px;border-radius:var(--radius);
 border:1px solid var(--cool);background:none;color:var(--cool);cursor:pointer}}
 .fine{{font-size:14px;color:var(--ink-soft)}}
+.alert-signup{{border:1px solid var(--rule);border-radius:var(--radius-lg);padding:16px;margin:22px 0}}
+.alert-signup h2{{font-family:var(--display);font-size:20px;margin:0 0 4px}}
+.alert-signup form{{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}}
+.alert-signup input{{flex:1;min-width:200px;font:inherit;padding:10px 12px;border:1px solid var(--rule);border-radius:var(--radius)}}
+.alert-signup button{{font:inherit;font-weight:600;padding:10px 16px;border:0;border-radius:var(--radius);background:var(--cool);color:#fff;cursor:pointer}}
 footer{{margin-top:32px;padding-top:16px;border-top:1px solid var(--rule);
 color:var(--ink-faint);font-size:13px}}
 </style>
@@ -452,7 +457,11 @@ def generate_snow_day_page(output_dir, area_config, now_utc=None, fetch=fetch_gr
     page_dir = os.path.join(output_dir, 'snow-day')
     os.makedirs(page_dir, exist_ok=True)
     with open(os.path.join(page_dir, 'index.html'), 'w', encoding='utf-8') as f:
-        f.write(render_page(prediction, area_config))
+        card = ''
+        if snow_config.get('alerts'):
+            from pipeline.snowday_alert import signup_card      # it imports this module
+            card = signup_card(area_config)
+        f.write(render_page(prediction, area_config, signup_html=card))
     print(f"  snow day page: {len(prediction['districts'])} districts, "
           f"for {prediction['target'].isoformat()}")
     return True
