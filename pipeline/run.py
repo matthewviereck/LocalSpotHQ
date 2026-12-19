@@ -30,6 +30,7 @@ from pipeline.plans import generate_plan_pages
 from pipeline.cases import generate_case_pages
 from pipeline.camps import generate_camp_pages
 from pipeline.community import emit_community
+from pipeline.snowday import generate_snow_day_page
 
 
 def load_area_config(area_id):
@@ -204,6 +205,8 @@ def run_area(area_id):
     plan_slugs = generate_plan_pages(os.path.join(data_dir, static['plans']), output_dir, config)
     case_slugs = generate_case_pages(os.path.join(data_dir, 'cases.json'), output_dir, config)
     camps_live = generate_camp_pages(os.path.join(data_dir, 'camps.json'), output_dir, config)
+    # Off unless the area config sets snow_day.enabled; not in the sitemap yet.
+    generate_snow_day_page(output_dir, config)
     generate_area_sitemap(output_dir, config, event_slugs, guide_slugs, plan_slugs, case_slugs,
                           camps_live=camps_live)
 
