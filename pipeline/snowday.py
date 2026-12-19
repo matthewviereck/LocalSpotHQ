@@ -22,9 +22,13 @@ USER_AGENT = 'LocalSpot snow day page'
 MM_PER_INCH = 25.4
 # Snow that falls while school is in session closes fewer days than snow
 # already on the ground before the buses run.
-DAYTIME_WEIGHT = 0.6
+DAYTIME_WEIGHT = 0.9
 # (effective inches, percent) points, joined by straight lines.
-SNOW_CURVE = [(0, 2), (0.5, 6), (1, 15), (2, 35), (3, 55), (4, 70), (6, 88), (8, 95)]
+# Retuned 2026-12-18 after a back test on nine past mornings (2024 to 2026):
+# these districts called off in-person school at about 2 inches every time,
+# and for snow that started during the school morning. The first curve
+# (1 in. 15, 2 in. 35, 4 in. 70; school day snow at 60%) read far too low.
+SNOW_CURVE = [(0, 2), (0.5, 10), (1, 30), (2, 65), (3, 82), (4, 90), (6, 95), (8, 97)]
 EARLY_LOOK_HOURS = 36
 
 
@@ -181,7 +185,7 @@ def score(summary, adjust=0):
 
     The rule, in order:
     1. Snow before the buses (7 PM to 8 AM) counts in full, snow during the
-       school day (8 AM to 3 PM) at 60%. That total reads off SNOW_CURVE.
+       school day (8 AM to 3 PM) at 90%. That total reads off SNOW_CURVE.
     2. Ice: a glaze adds 25, a tenth of an inch 45, a quarter inch 60.
     3. Most of the overnight snow falling after 2 AM adds 8 (plows are
        behind at bus time); snow that is all down before 2 AM takes off 5.
