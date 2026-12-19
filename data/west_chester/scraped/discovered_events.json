@@ -1,31 +1,5 @@
 [
   {
-    "id": "discovered_caligula_blushed_a_live_smiths_20261218",
-    "type": "event",
-    "title": "Caligula Blushed: A Live Smiths and Morrissey Experience",
-    "venue_info": {
-      "name": "The Kennett Flash, Kennett Square",
-      "location": {
-        "lat": 39.847,
-        "lng": -75.713
-      }
-    },
-    "raw_date_string": "Dec 18, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "All Ages"
-      ],
-      "price": "$30-$33",
-      "time": "8:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettflash.org/event/caligula-blushed-2/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
     "id": "discovered_the_2027_kennett_flash_jazz_20270114",
     "type": "event",
     "title": "The 2027 Kennett Flash Jazz Jam",
@@ -2018,32 +1992,6 @@
     "action_link": "https://kennettflash.org/event/sahara-moon/kennett-flash/kennett-square-pennsylvania/"
   },
   {
-    "id": "discovered_brandywine_winter_fun_fest_20261218",
-    "type": "event",
-    "title": "Winter Fun Fest: Brandywine Ice Rink Opening Day",
-    "venue_info": {
-      "name": "Brandywine Museum of Art, Chadds Ford",
-      "location": {
-        "lat": 39.8697,
-        "lng": -75.5917
-      }
-    },
-    "raw_date_string": "Dec 18, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family",
-        "Outdoor",
-        "Holiday"
-      ],
-      "price": "Ticketed"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.brandywine.org/museum/events/winter-fun-fest"
-  },
-  {
     "id": "discovered_longwood_spring_blooms_20270326",
     "type": "event",
     "title": "Spring Blooms at Longwood Gardens",
@@ -2220,33 +2168,6 @@
       "image": ""
     },
     "action_link": "https://www.peopleslight.org/whats-on/a-little-night-of-music/"
-  },
-  {
-    "id": "discovered_holiday_choral_concert_avon_grove_20261218",
-    "type": "event",
-    "title": "Holiday Choral Concert: Avon Grove High School",
-    "venue_info": {
-      "name": "Brandywine Museum of Art, Chadds Ford",
-      "location": {
-        "lat": 39.8694,
-        "lng": -75.5929
-      }
-    },
-    "raw_date_string": "Dec 18, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Family Friendly"
-      ],
-      "price": "Free with museum admission",
-      "time": "10:30 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.brandywine.org/museum/events/holiday-choral-concert-avon-grove-high-school"
   },
   {
     "id": "discovered_hezekiah_jones_candlelight_20261220",
