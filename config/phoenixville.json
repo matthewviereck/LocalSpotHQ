@@ -2,6 +2,20 @@
   "id": "phoenixville",
   "name": "Phoenixville",
   "slug": "phoenixville",
+  "weather_page": {"enabled": true},
+  "kids_page": {"enabled": true},
+  "snow_day": {
+    "enabled": true,
+    "alerts": false,
+    "alert_threshold": 30,
+    "no_school_ranges": [["2026-12-24", "2027-01-01"]],
+    "districts": [
+      {"name": "Phoenixville Area", "lat": 40.1304, "lng": -75.5149, "towns": ["Phoenixville", "Kimberton", "Valley Forge"], "adjust": 0},
+      {"name": "Spring-Ford Area", "lat": 40.1843, "lng": -75.5382, "towns": ["Royersford", "Spring City", "Limerick", "Oaks", "Mont Clare"], "adjust": 0},
+      {"name": "Perkiomen Valley", "lat": 40.1859, "lng": -75.4527, "towns": ["Collegeville", "Trappe", "Skippack"], "adjust": 0},
+      {"name": "Pottstown", "lat": 40.2454, "lng": -75.6496, "towns": ["Pottstown"], "adjust": 0}
+    ]
+  },
   "tagline": "Phoenixville \u2022 Oaks \u2022 Collegeville \u2022 Spring City \u2022 Pottstown",
   "region": "Schuylkill Valley",
   "cluster": {"label": "Phoenixville area", "towns": ["Phoenixville", "Collegeville", "Royersford", "Oaks"]},

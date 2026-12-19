@@ -2,6 +2,22 @@
   "id": "west_chester",
   "name": "West Chester",
   "slug": "west-chester",
+  "weather_page": {"enabled": true},
+  "kids_page": {"enabled": true},
+  "snow_day": {
+    "enabled": true,
+    "alerts": false,
+    "alert_threshold": 30,
+    "no_school_ranges": [["2026-12-24", "2027-01-01"]],
+    "districts": [
+      {"name": "West Chester Area", "lat": 39.9601, "lng": -75.6055, "towns": ["West Chester"], "adjust": 0},
+      {"name": "Downingtown Area", "lat": 40.0068, "lng": -75.7032, "towns": ["Downingtown", "Exton", "Chester Springs"], "adjust": 0},
+      {"name": "Great Valley", "lat": 40.0362, "lng": -75.5138, "towns": ["Malvern"], "adjust": 0},
+      {"name": "Coatesville Area", "lat": 39.9832, "lng": -75.8238, "towns": ["Coatesville"], "adjust": 0},
+      {"name": "Kennett Consolidated", "lat": 39.8465, "lng": -75.7116, "towns": ["Kennett Square"], "adjust": 0},
+      {"name": "Unionville-Chadds Ford", "lat": 39.8695, "lng": -75.591, "towns": ["Chadds Ford"], "adjust": 0}
+    ]
+  },
   "tagline": "West Chester \u2022 Exton \u2022 Downingtown \u2022 Kennett Square \u2022 Chadds Ford",
   "region": "Route 30 & the Brandywine",
   "geo": {

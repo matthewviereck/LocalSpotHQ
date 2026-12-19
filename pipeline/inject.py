@@ -180,6 +180,7 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
     if area_config:
         print("\n3. Substituting area placeholders...")
         meta = area_config.get('meta', {})
+        from pipeline import sections
         build_timestamp = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
         structured_data = _build_structured_data(area_config, events)
         replacements = {
@@ -197,6 +198,9 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
             '{{AREA_LINKS}}': _build_area_links(area_config),
             '{{GUIDES_LINK}}': _build_guides_link(guides),
             '{{CASE_LINK}}': _build_case_link(cases_file),
+            '{{SECTION_LINKS}}': sections.footer_links(area_config),
+            '{{TODAY_SECTION_LINKS}}': sections.today_links(area_config),
+            '{{NAV_SECTIONS}}': sections.nav_links(area_config),
         }
         for placeholder, value in replacements.items():
             if placeholder in html:
