@@ -295,7 +295,7 @@ def predict(snow_config, now_utc=None, fetch=fetch_grid):
     results = []
     for d in snow_config.get('districts', []):
         row = {'name': d['name'], 'towns': d.get('towns', []), 'pct': None,
-               'delay': None, 'reasons': [], 'note': ''}
+               'delay': None, 'reasons': [], 'note': '', 'summary': None}
         try:
             summary = summarize(fetch(d['lat'], d['lng']), target)
         except Exception as exc:                       # network, shape, anything
@@ -306,6 +306,7 @@ def predict(snow_config, now_utc=None, fetch=fetch_grid):
         if summary is None:
             row['note'] = "Too far out for a snow forecast. Check back closer to the day."
         else:
+            row['summary'] = summary
             row['pct'], row['reasons'] = score(summary, d.get('adjust', 0))
             row['delay'] = delay_chance(row['pct'])
         results.append(row)

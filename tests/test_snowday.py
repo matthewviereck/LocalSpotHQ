@@ -157,5 +157,23 @@ class PageTests(unittest.TestCase):
         self.assertIn('Too far out', result['districts'][0]['note'])
 
 
-if __name__ == '__main__':
-    unittest.main()
+
+
+
+
+class ForwardLogTests(unittest.TestCase):
+    def test_log_rows_carry_the_numbers_and_a_blank_outcome(self):
+        from pipeline import snowday_log
+        cfg = dict(AREA, snow_day={'enabled': False, 'districts': [DISTRICT]})
+        fetch = PageTests().fetch
+        rows = snowday_log.rows_for(cfg, now_utc=PageTests.NOW, fetch=fetch)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]['target_date'], '2027-01-13')
+        self.assertAlmostEqual(rows[0]['overnight_in'], 4.0, places=1)
+        self.assertEqual(rows[0]['outcome'], '')
+        with tempfile.TemporaryDirectory() as out:
+            path = os.path.join(out, 'log.csv')
+            snowday_log.append(path, rows)
+            snowday_log.append(path, rows)
+            with open(path, encoding='utf-8') as f:
+                self.assertEqual(len(f.read().strip().splitlines()), 3)
