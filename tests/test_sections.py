@@ -58,6 +58,22 @@ class SwitchTests(unittest.TestCase):
             self.assertIn(f'href="{href}"', sec.footer_links(ALL_ON))
             self.assertIn(f'href="{href}"', sec.today_links(ALL_ON))
 
+    def test_today_links_are_buttons(self):
+        self.assertEqual(sec.today_links(ALL_ON).count('class="btn btn-sm"'), 3)
+
+    def test_front_page_buttons_point_into_the_town(self):
+        html = sec.section_buttons(ALL_ON, '/phoenixville/')
+        for href in ('weather/', 'kids/', 'snow-day/'):
+            self.assertIn(f'href="/phoenixville/{href}"', html)
+        self.assertEqual(sec.section_buttons(AREA, '/phoenixville/'), '')
+
+    def test_front_page_town_section_carries_the_buttons(self):
+        from datetime import date
+        from pipeline import hub
+        block = {'slug': 'phoenixville', 'name': 'Phoenixville', 'tagline': '', 'events': [],
+                 'guides': [], 'section_buttons': sec.section_buttons(ALL_ON, '/phoenixville/')}
+        self.assertIn('href="/phoenixville/snow-day/"', hub._town_section(block, date(2026, 12, 19)))
+
     def test_template_has_the_slots(self):
         here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         with open(os.path.join(here, 'templates', 'app_template.html'), encoding='utf-8') as f:

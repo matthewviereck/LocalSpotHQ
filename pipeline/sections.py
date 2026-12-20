@@ -393,16 +393,23 @@ def footer_links(area_config):
     return '\n            '.join(out)
 
 
-def today_links(area_config):
-    """One line under the weather strip on the Today view; the only way in
-    on a phone, where the bottom bar has no room for more tabs."""
+def section_buttons(area_config, base=''):
+    """Buttons to the weather, snow day and kids pages that are switched on.
+    base is '' on a town's own home page and '/<slug>/' on the front page."""
     out = []
     if weather_on(area_config):
-        out.append('<a href="weather/">Full forecast &rarr;</a>')
+        out.append(f'<a class="btn btn-sm" href="{base}weather/">Weather</a>')
     if snow_day_on(area_config):
-        out.append('<a href="snow-day/">Snow day chance &rarr;</a>')
+        out.append(f'<a class="btn btn-sm" href="{base}snow-day/">Snow day chance</a>')
     if kids_on(area_config):
-        out.append('<a href="kids/">Kids and school &rarr;</a>')
+        out.append(f'<a class="btn btn-sm" href="{base}kids/">Kids</a>')
     if not out:
         return ''
-    return '<p class="meta" style="margin-top:6px;">' + ' &middot; '.join(out) + '</p>'
+    return ('<p class="section-buttons" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;">'
+            + ''.join(out) + '</p>')
+
+
+def today_links(area_config):
+    """Buttons under the weather strip on the Today view; the only way in
+    on a phone, where the bottom bar has no room for more tabs."""
+    return section_buttons(area_config)
