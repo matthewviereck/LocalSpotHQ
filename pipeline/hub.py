@@ -28,12 +28,12 @@ from pipeline.analytics import GA_SNIPPET
 from pipeline.brand import SITE_NAME, website
 from pipeline.geo import derive_tagline
 from pipeline.menu import hub_menu
-from pipeline.sections import section_buttons
+from pipeline.sections import area_point, kids_on, snow_day_on, weather_on
 
 SITE_URL = 'https://www.localspothq.com/'
 REGION = 'Chester County'
 CONTACT = 'contact@localspothq.com'
-EVENTS_PER_TOWN = 6
+EVENTS_PER_TOWN = 3
 UNDATED = 9e9
 
 
@@ -56,7 +56,8 @@ def area_block(area_id):
         'name': config.get('name', area_id),
         'tagline': derive_tagline(events, config) or config.get('tagline', ''),
         'events': events,
-        'section_buttons': section_buttons(config, f"/{config.get('slug', area_id)}/"),
+        'kids': kids_on(config), 'weather': weather_on(config), 'snow': snow_day_on(config),
+        'point': area_point(config),
         'guides': [{'slug': g.get('slug', ''), 'title': g.get('title', '')} for g in guides if g.get('slug')],
     }
 
@@ -88,28 +89,49 @@ def _row(area_slug, ev, today):
             f'<span class="row-meta">{_html.escape(meta)}</span></span></a>')
 
 
+def events_today(events, today):
+    """How many dated events fall on today, runs already open included."""
+    n = 0
+    for e in events:
+        ts = e.get('_sort_date')
+        if isinstance(ts, (int, float)) and ts < UNDATED and datetime.fromtimestamp(ts).date() == today:
+            n += 1
+    return n
+
+
 def _town_section(block, today):
+    """One card per town: what is on today, shortcuts into the town's page,
+    the next few events, and one big way in."""
     slug, name = block['slug'], block['name']
+    esc_name = _html.escape(name)
     rows = ''.join(_row(slug, ev, today) for ev in upcoming(block['events']))
     if not rows:
         rows = '<div class="empty"><strong>Nothing listed yet</strong>New events land every morning.</div>'
-    links = [f'<a href="/{slug}/">Everything in {_html.escape(name)}</a>',
-             f'<a href="/{slug}/this-weekend/">This weekend</a>']
+    n = events_today(block['events'], today)
+    status = [f'{n} event{"" if n == 1 else "s"} today'] if n else []
+    # Weather and snow day are filled in by the page; empty until then.
+    point = block.get('point')
+    wx = (f'<span class="town-wx" data-lat="{point[0]}" data-lng="{point[1]}"></span>'
+          if point and block.get('weather') else '')
+    snow = (f'<a class="town-snow" href="/{slug}/snow-day/" data-slug="{_html.escape(slug)}">Snow day chance</a>'
+            if block.get('snow') else '')
+    chips = [f'<a href="/{slug}/">Today</a>', f'<a href="/{slug}/this-weekend/">Weekend</a>']
+    if block.get('kids'):
+        chips.append(f'<a href="/{slug}/kids/">Kids</a>')
+    if block.get('weather'):
+        chips.append(f'<a href="/{slug}/weather/">Weather</a>')
+    chips.append(f'<a href="/{slug}/#news">News</a>')
     if block['guides']:
-        links.append(f'<a href="/{slug}/guides/">Guides</a>')
-    links.append(f'<a href="/{slug}/events.ics">Calendar feed</a>')
+        chips.append(f'<a href="/{slug}/guides/">Guides</a>')
     tagline = _html.escape(block['tagline']) if block['tagline'] else ''
     return f"""
         <section class="town" id="{_html.escape(slug)}">
-            <div class="section-head">
-                <h2>{_html.escape(name)}</h2>
-                <a class="more" href="/{slug}/">Everything in {_html.escape(name)} &rarr;</a>
-            </div>
-            <p class="meta town-weekend"><a href="/{slug}/this-weekend/">Things to do in {_html.escape(name)} this weekend &rarr;</a></p>
+            <h2>{esc_name}</h2>
             {f'<p class="meta town-tagline">{tagline}</p>' if tagline else ''}
-            {block.get('section_buttons', '')}
+            <p class="town-status">{wx}<span>{_html.escape(' · '.join(status))}</span>{snow}</p>
+            <p class="townchips">{''.join(chips)}</p>
             <div class="card card-pad">{rows}</div>
-            <p class="townlinks">{' &middot; '.join(links)}</p>
+            <a class="btn btn-primary town-open" href="/{slug}/">Open {esc_name} &rarr;</a>
         </section>"""
 
 
@@ -162,9 +184,15 @@ main {{ padding-top: 22px; }}
 .masthead {{ padding: 4px 0 18px; }}
 .masthead h1 {{ font-size: clamp(26px, 6.5vw, 38px); }}
 .masthead .dateline {{ font-family: var(--display); font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--now); margin: 0 0 6px; }}
-.town-tagline {{ margin: -6px 0 12px; }}
-.townlinks {{ font-size: 14px; margin: 10px 0 0; color: var(--ink-faint); }}
-.townlinks a {{ color: var(--ink-soft); }}
+.town {{ border: 1px solid var(--rule); border-radius: 16px; padding: 16px; background: var(--chrome); }}
+.town h2 {{ font-size: 24px; margin: 0; }}
+.town-tagline {{ margin: 2px 0 0; }}
+.town-status {{ margin: 6px 0 0; font-size: 14px; font-weight: 600; color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 4px 14px; }}
+.town-status span:empty {{ display: none; }}
+.town-status a {{ color: inherit; }}
+.townchips {{ display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }}
+.townchips a {{ border: 1px solid var(--rule); border-radius: 999px; padding: 8px 13px; font-family: var(--display); font-size: 13px; font-weight: 600; text-decoration: none; color: var(--ink); }}
+.town-open {{ display: flex; justify-content: center; margin-top: 12px; padding: 13px; font-size: 16px; }}
 .signup-pick {{ display: grid; gap: 8px; grid-template-columns: 1fr; }}
 @media (min-width: 560px) {{ .signup-pick {{ grid-template-columns: auto 1fr auto; }} }}
 .signup-pick select {{ font-family: var(--body); font-size: 16px; padding: 9px 12px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); color: var(--ink); }}
@@ -191,8 +219,7 @@ footer a {{ color: var(--ink-soft); }}
     <div class="masthead">
         <p class="dateline">{_html.escape(dateline)}</p>
         <h1>What&rsquo;s on in {_html.escape(REGION)} this week</h1>
-        <p class="lede">Events in {_html.escape(joined)}, gathered from the venues every morning. Pick your town.</p>
-        <p class="meta" style="margin-top:8px;">{towns_strip}</p>
+        <p class="lede">Pick your town. Events, kids, weather, news and the community board for {_html.escape(joined)}, all in one place.</p>
     </div>
 
     <div class="stack stack-lg">
@@ -227,6 +254,37 @@ footer a {{ color: var(--ink-soft); }}
     <p class="meta">{SITE_NAME} &middot; Viereck Group LLC &middot; updated {today.isoformat()}</p>
 </footer>
 
+<script>
+/* A returning visitor who arrives from outside goes straight to their town.
+   Following a link inside the site, or the menu's "All towns", stays here. */
+(function () {{
+    try {{
+        var t = localStorage.getItem("ls_town");
+        var inside = document.referrer && document.referrer.indexOf(location.host) !== -1;
+        if (t && !inside && location.search.indexOf("towns") === -1 && document.getElementById(t)) {{
+            location.replace("/" + t + "/");
+        }}
+    }} catch (e) {{}}
+}})();
+/* Weather and snow day chance on each town card. Both are extras: on any
+   failure the card simply shows less. */
+(function () {{
+    Array.prototype.forEach.call(document.querySelectorAll(".town-wx"), function (el) {{
+        fetch("https://api.open-meteo.com/v1/forecast?latitude=" + el.getAttribute("data-lat")
+            + "&longitude=" + el.getAttribute("data-lng")
+            + "&daily=temperature_2m_max&temperature_unit=fahrenheit&timezone=auto&forecast_days=1")
+            .then(function (r) {{ return r.json(); }})
+            .then(function (w) {{ el.textContent = Math.round(w.daily.temperature_2m_max[0]) + "\u00b0 today"; }})
+            .catch(function () {{}});
+    }});
+    Array.prototype.forEach.call(document.querySelectorAll(".town-snow"), function (el) {{
+        fetch("/" + el.getAttribute("data-slug") + "/snow-day/summary.json", {{ cache: "no-store" }})
+            .then(function (r) {{ return r.ok ? r.json() : null; }})
+            .then(function (j) {{ if (j && typeof j.pct === "number") el.textContent = "Snow day chance " + j.pct + "% " + (j.day || ""); }})
+            .catch(function () {{}});
+    }});
+}})();
+</script>
 <script>
 (function () {{
     var f = document.getElementById("signup-form");

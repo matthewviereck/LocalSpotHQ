@@ -373,13 +373,62 @@ def generate_kids_page(events_file, guides_file, output_dir, area_config,
 # ---------- links from the home page ----------
 
 def nav_links(area_config):
-    """Desktop menu entries, after Community."""
+    """Desktop menu entries, after Board."""
     out = []
     if weather_on(area_config):
         out.append('<a href="weather/">Weather</a>')
     if kids_on(area_config):
         out.append('<a href="kids/">Kids</a>')
     return '\n                '.join(out)
+
+
+def hub_tiles(area_config, guides=True):
+    """The fixed grid at the top of a town's home page: every part of the
+    site, one tap away, always in the same order. Words only, no icons.
+    Sections inside the home page carry data-nav so they switch in place."""
+    tiles = [('Events', '#events', 'events'), ('Weekend', 'this-weekend/', '')]
+    if kids_on(area_config):
+        tiles.append(('Kids', 'kids/', ''))
+    if weather_on(area_config):
+        tiles.append(('Weather', 'weather/', ''))
+    tiles.append(('News', '#news', 'news'))
+    tiles.append(('Places', '#do', 'do'))
+    if guides:
+        tiles.append(('Guides', 'guides/', ''))
+    tiles.append(('Board', '#community', 'community'))
+    out = ''
+    for label, href, nav in tiles:
+        attr = f' data-nav="{nav}"' if nav else ''
+        out += f'<a class="hubtile" href="{href}"{attr}>{label}</a>'
+    return f'<nav class="hubtiles" aria-label="Everything in {html.escape(area_config.get("name", ""))}">{out}</nav>'
+
+
+def now_tiles(area_config):
+    """Weather and snow day, side by side under the town name. The numbers
+    are filled in by the page (weather from the forecast service, snow day
+    from snow-day/summary.json), so each tile reads sensibly before that."""
+    out = ''
+    if weather_on(area_config):
+        out += ('<a class="nowtile" id="now-wx" href="weather/"><b>Weather</b>'
+                '<span>Full forecast</span></a>')
+    else:
+        out += '<div class="nowtile" id="now-wx" hidden><b></b><span></span></div>'
+    if snow_day_on(area_config):
+        out += ('<a class="nowtile nowtile-snow" id="now-snow" href="snow-day/"><b>Snow day</b>'
+                '<span>See the chance</span></a>')
+    return f'<div class="nowtiles">{out}</div>'
+
+
+def tab_bar(area_config):
+    """Phone bar: Home, Events, Kids (when that page is on, else Places),
+    News, More. More opens the shared Menu. Words only."""
+    third = ('<a href="kids/">Kids</a>' if kids_on(area_config)
+             else '<a href="#do" data-nav="do">Places</a>')
+    return ('<a href="#today" data-nav="today">Home</a>'
+            '<a href="#events" data-nav="events">Events</a>'
+            + third +
+            '<a href="#news" data-nav="news">News</a>'
+            '<a href="#more" data-more>More</a>')
 
 
 def footer_links(area_config):

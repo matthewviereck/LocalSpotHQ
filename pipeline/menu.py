@@ -101,9 +101,9 @@ def enabled_areas():
 def town_items(area_config, guides=True, camps=False):
     """(label, address, minor) for one town's sections, most used first."""
     base = f"/{area_config.get('slug', '')}/"
-    items = [('Today', base, False),
-             ('All events', base + '#events', False),
-             ('This weekend', base + 'this-weekend/', False)]
+    items = [('Home', base, False),
+             ('Events', base + '#events', False),
+             ('Weekend', base + 'this-weekend/', False)]
     if sections.kids_on(area_config):
         items.append(('Kids', base + 'kids/', False))
     if sections.weather_on(area_config):
@@ -113,16 +113,16 @@ def town_items(area_config, guides=True, camps=False):
     if camps:
         items.append(('Summer camps', base + 'camps/', False))
     items.append(('News', base + '#news', False))
-    items.append(('Places to go', base + '#do', False))
+    items.append(('Places', base + '#do', False))
     if guides:
         items.append(('Guides', base + 'guides/', False))
-    items.append(('Community board', base + '#community', False))
+    items.append(('Board', base + '#community', False))
     return items
 
 
 def short_items(area_config):
     """The few links shown beside the Menu button on a wide screen."""
-    keep = ('All events', 'This weekend', 'Kids', 'Weather')
+    keep = ('Events', 'Weekend', 'Kids', 'Weather')
     return [i for i in town_items(area_config) if i[0] in keep]
 
 
@@ -147,7 +147,7 @@ def town_menu(area_config, areas=None, guides=True, camps=False, assets=True):
     inner += _links(town_items(area_config, guides=guides, camps=camps))
     others = [(a.get('name', ''), f"/{a.get('slug', '')}/", True) for a in areas if a.get('slug') != slug]
     inner += '<p class="sm-h">More</p>'
-    inner += _links(others + [('All towns', '/', True), ('Submit an event', '/submit.html', True)])
+    inner += _links(others + [('All towns', '/?towns', True), ('Submit an event', '/submit.html', True)])
     return (CSS if assets else '') + _details(inner) + (JS if assets else '')
 
 
@@ -156,7 +156,7 @@ def hub_menu(areas=None):
     areas = enabled_areas() if areas is None else areas
     inner = ''
     for a in areas:
-        keep = ('Today', 'This weekend', 'Kids', 'Weather', 'Snow day chance')
+        keep = ('Home', 'Weekend', 'Kids', 'Weather', 'Snow day chance')
         inner += f'<p class="sm-h">{html.escape(a.get("name", ""))}</p>'
         inner += _links([i for i in town_items(a) if i[0] in keep])
     inner += '<p class="sm-h">More</p>' + _links([('Submit an event', '/submit.html', True)])
