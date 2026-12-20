@@ -2988,8 +2988,8 @@
   },
   "joe-derosa-home-for-the-holidays-2-lost-in-phoenixville": {
    "first_seen": "2026-09-03",
-   "title": "Joe DeRosa – Home for the Holidays 2: Lost in Phoenixville",
-   "venue": "The Colonial Theatre",
+   "title": "Joe DeRosa: Home for the Holidays 2 – Lost in Phoenixville",
+   "venue": "The Colonial Theatre, 227 Bridge St, Phoenixville",
    "date": "2026-12-19",
    "last_seen": "2026-12-19"
   },
@@ -4257,6 +4257,14 @@
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-31",
    "end": "2027-02-02",
+   "last_seen": "2026-12-19"
+  },
+  "philadelphia-golf-show": {
+   "first_seen": "2026-12-19",
+   "title": "Philadelphia Golf Show",
+   "venue": "Greater Philadelphia Expo Center",
+   "date": "2027-02-05",
+   "end": "2027-02-07",
    "last_seen": "2026-12-19"
   },
   "philadelphia-oddities-curiosities-expo": {
