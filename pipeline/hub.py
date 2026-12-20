@@ -27,6 +27,8 @@ sys.path.insert(0, PROJECT_ROOT)
 from pipeline.analytics import GA_SNIPPET
 from pipeline.brand import SITE_NAME, website
 from pipeline.geo import derive_tagline
+from pipeline.menu import hub_menu
+from pipeline.sections import section_buttons
 
 SITE_URL = 'https://www.localspothq.com/'
 REGION = 'Chester County'
@@ -54,6 +56,7 @@ def area_block(area_id):
         'name': config.get('name', area_id),
         'tagline': derive_tagline(events, config) or config.get('tagline', ''),
         'events': events,
+        'section_buttons': section_buttons(config, f"/{config.get('slug', area_id)}/"),
         'guides': [{'slug': g.get('slug', ''), 'title': g.get('title', '')} for g in guides if g.get('slug')],
     }
 
@@ -104,6 +107,7 @@ def _town_section(block, today):
             </div>
             <p class="meta town-weekend"><a href="/{slug}/this-weekend/">Things to do in {_html.escape(name)} this weekend &rarr;</a></p>
             {f'<p class="meta town-tagline">{tagline}</p>' if tagline else ''}
+            {block.get('section_buttons', '')}
             <div class="card card-pad">{rows}</div>
             <p class="townlinks">{' &middot; '.join(links)}</p>
         </section>"""
@@ -178,6 +182,7 @@ footer a {{ color: var(--ink-soft); }}
         <span class="brand-town">{_html.escape(REGION)}</span>
         <div class="topbar-actions">
             <a class="btn btn-sm" href="/submit.html">Submit</a>
+            {hub_menu()}
         </div>
     </div>
 </header>

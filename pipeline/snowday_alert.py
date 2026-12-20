@@ -16,7 +16,7 @@ import json
 import os
 import sys
 
-from pipeline import snowday
+from pipeline import menu, snowday
 
 DEFAULT_THRESHOLD = 30
 
@@ -91,7 +91,9 @@ def build(out_dir, configs, now_utc=None, fetch=snowday.fetch_grid):
         os.makedirs(page_dir, exist_ok=True)
         card = signup_card(cfg) if snow.get('alerts') else ''
         with open(os.path.join(page_dir, 'index.html'), 'w', encoding='utf-8') as f:
-            f.write(snowday.render_page(prediction, cfg, signup_html=card))
+            # Same shared menu the morning build adds to every page.
+            f.write(menu.add_to_html(snowday.render_page(prediction, cfg, signup_html=card),
+                                     menu.page_bar(cfg)))
         built += 1
         if not snow.get('alerts'):
             continue
