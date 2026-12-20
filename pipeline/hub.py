@@ -27,6 +27,7 @@ sys.path.insert(0, PROJECT_ROOT)
 from pipeline.analytics import GA_SNIPPET
 from pipeline.brand import SITE_NAME, website
 from pipeline.geo import derive_tagline
+from pipeline.menu import hub_menu
 from pipeline.sections import section_buttons
 
 SITE_URL = 'https://www.localspothq.com/'
@@ -181,6 +182,7 @@ footer a {{ color: var(--ink-soft); }}
         <span class="brand-town">{_html.escape(REGION)}</span>
         <div class="topbar-actions">
             <a class="btn btn-sm" href="/submit.html">Submit</a>
+            {hub_menu()}
         </div>
     </div>
 </header>

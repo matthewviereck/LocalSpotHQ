@@ -237,6 +237,10 @@ def run_area(area_id):
     from pipeline.promote import generate_promote_page
     generate_promote_page(formatted_output, output_dir, config)
 
+    # Last: every page built above that has no menu yet gets the shared one.
+    from pipeline.menu import add_to_pages
+    add_to_pages(output_dir, config, camps=bool(camps_live))
+
     print(f"\n{'='*60}")
     print(f"DONE! Output: {final_output}")
     print(f"{'='*60}")
