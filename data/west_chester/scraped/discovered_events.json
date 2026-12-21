@@ -92,7 +92,7 @@
         "Indoor",
         "Tribute"
       ],
-      "price": "$33-$38",
+      "price": "$33 - $38",
       "time": "8:00 PM"
     },
     "media": {
@@ -177,32 +177,6 @@
       "image": ""
     },
     "action_link": "https://www.brandywine.org/museum/events/sensory-friendly-evening-brandywine-railroad-2"
-  },
-  {
-    "id": "discovered_brandywine_ballet_nutcracker_20261218",
-    "type": "event",
-    "title": "Brandywine Ballet: The Nutcracker",
-    "venue_info": {
-      "name": "Emilie K. Asplundh Concert Hall, West Chester",
-      "location": {
-        "lat": 39.95,
-        "lng": -75.599
-      }
-    },
-    "raw_date_string": "Dec 18 - 20, 2026",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Family-Friendly"
-      ],
-      "price": "Ticketed"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.brandywineballet.org/2026-2027-performances"
   },
   {
     "id": "discovered_wcu_live_so_good_neil_diamond_20270213",
@@ -889,7 +863,7 @@
         "Tribute",
         "BYOB"
       ],
-      "price": "$35-$38",
+      "price": "$35 - $38",
       "time": "8:00 PM"
     },
     "media": {
@@ -974,32 +948,6 @@
       "image": ""
     },
     "action_link": "https://immaculatasymphony.org/event/concerto-concert-3/"
-  },
-  {
-    "id": "discovered_hearth_songs_at_people_s_light_20261209",
-    "type": "event",
-    "title": "Hearth Songs at People's Light",
-    "venue_info": {
-      "name": "People's Light, Malvern",
-      "location": {
-        "lat": 40.0445,
-        "lng": -75.5432
-      }
-    },
-    "raw_date_string": "Dec 9 - 20, 2026",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Music"
-      ],
-      "price": "See site"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://peopleslight.org/whats-on/20262027-season/hearth-songs/"
   },
   {
     "id": "discovered_bookbinding_workshop_level_i_20270313",
@@ -1280,7 +1228,7 @@
         "Indoor",
         "Party"
       ],
-      "price": "$25-$33",
+      "price": "$25 - $28 ($33 day of)",
       "time": "8:00 PM"
     },
     "media": {
@@ -1619,7 +1567,7 @@
         "Americana",
         "BYOB"
       ],
-      "price": "$25-$28",
+      "price": "$25 - $28",
       "time": "7:00 PM"
     },
     "media": {
@@ -1645,66 +1593,13 @@
         "Indoor",
         "All Ages"
       ],
-      "price": "$20-$23",
+      "price": "$20 - $23",
       "time": "7:00 PM"
     },
     "media": {
       "image": ""
     },
     "action_link": "https://kennettflash.org/event/frank-viele-with-special-guest-rees-shad/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
-    "id": "discovered_winterthur_brunch_with_santa_20261219",
-    "type": "event",
-    "title": "Brunch with Santa at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 19 - 20, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Family"
-      ],
-      "price": "$70; members $55; children 3-12 $25",
-      "time": "9:30 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/brunch-with-santa-17/"
-  },
-  {
-    "id": "discovered_winterthur_toy_train_display_20261219",
-    "type": "event",
-    "title": "Toy Train Display at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 19 - 20, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Indoor",
-        "Family Friendly",
-        "Holiday"
-      ],
-      "price": "Included with admission",
-      "time": "10:00 AM - 5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/model-train-display-2/"
   },
   {
     "id": "discovered_winterthur_secret_inspiration_book_20270102",
@@ -1784,31 +1679,6 @@
     "action_link": "https://historicsugartown.org/events/bookbinding-workshop-level-ii/2027-03-27/"
   },
   {
-    "id": "discovered_enchanted_christmas_ball_20261220",
-    "type": "event",
-    "title": "Enchanted Christmas Ball at Beale Manor",
-    "venue_info": {
-      "name": "Beale Manor, Parkesburg",
-      "location": {
-        "lat": 39.957,
-        "lng": -75.918
-      }
-    },
-    "raw_date_string": "Dec 20, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Family"
-      ],
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/news/health-medical/family-medicine/storybook-characters-bring-christmas-ball-to-parkesburg/"
-  },
-  {
     "id": "discovered_gingerbread_display_20261205",
     "type": "event",
     "title": "Gingerbread Creation Display and Competition",
@@ -1879,7 +1749,7 @@
         "All Ages"
       ],
       "time": "8:00 PM",
-      "price": "$20-$23"
+      "price": "$20 - $23"
     },
     "media": {
       "image": ""
@@ -1981,7 +1851,7 @@
         "BYOB"
       ],
       "time": "8:00 PM",
-      "price": "$25-$28"
+      "price": "$25 - $28"
     },
     "media": {
       "image": ""
@@ -2008,7 +1878,7 @@
         "BYOB"
       ],
       "time": "8:00 PM",
-      "price": "$32-$35"
+      "price": "$32 - $35"
     },
     "media": {
       "image": ""
@@ -2063,32 +1933,6 @@
       "image": ""
     },
     "action_link": "https://www.peopleslight.org/whats-on/a-little-night-of-music/"
-  },
-  {
-    "id": "discovered_hezekiah_jones_candlelight_20261220",
-    "type": "event",
-    "title": "Hezekiah Jones & Friends: Third Annual Candlelight Concert",
-    "venue_info": {
-      "name": "St. Matthew's Lutheran Church, Chester Springs",
-      "location": {
-        "lat": 40.0978,
-        "lng": -75.6672
-      }
-    },
-    "raw_date_string": "Dec 20, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Free",
-        "Holiday"
-      ],
-      "price": "Free (donations welcome)",
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/music/hezekiah-jones-marks-album-milestone-with-free-concert/"
   },
   {
     "id": "discovered_ahm_things_they_left_behind_20270110",
@@ -2244,33 +2088,6 @@
     "action_link": "https://www.brandywinebattlefield.org/events/"
   },
   {
-    "id": "discovered_cchc_holiday_history_stroll_20261220",
-    "type": "event",
-    "title": "Holiday History Stroll: Costumed Walking Tour of West Chester",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9626,
-        "lng": -75.6046
-      }
-    },
-    "raw_date_string": "Dec 20, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Outdoor",
-        "Holiday",
-        "History"
-      ],
-      "price": "$20",
-      "time": "1:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-20/"
-  },
-  {
     "id": "discovered_cchc_holiday_history_stroll_20261226",
     "type": "event",
     "title": "Holiday History Stroll: Costumed Walking Tour of West Chester",
@@ -2296,32 +2113,6 @@
       "image": ""
     },
     "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-26/"
-  },
-  {
-    "id": "discovered_wcrr_santas_express_20261219",
-    "type": "event",
-    "title": "Santa's Express at the West Chester Railroad",
-    "venue_info": {
-      "name": "West Chester Railroad Market Street Station, West Chester",
-      "location": {
-        "lat": 39.9585,
-        "lng": -75.601
-      }
-    },
-    "raw_date_string": "Dec 19 - 20, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Family"
-      ],
-      "price": "Ticketed",
-      "time": "11:00 AM, 1:00 PM, 3:00 PM, 5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/family-fun/santas-express-brings-holiday-magic-to-west-chester-railroad/"
   },
   {
     "id": "discovered_dukes_of_destiny_20270122",
