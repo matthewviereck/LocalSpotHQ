@@ -1497,5 +1497,1144 @@
       "image": ""
     },
     "action_link": "https://mainlineart.org/event/lunar-new-year-celebration-4"
+  },
+  {
+    "id": "discovered_118north_beaumont_collective_20261226",
+    "type": "event",
+    "title": "Beaumont Collective",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Dec 26, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_molly_martin_20261226",
+    "type": "event",
+    "title": "Molly Martin",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Dec 26, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_rift_phish_tribute_20261227",
+    "type": "event",
+    "title": "Rift: Phish Tribute",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Dec 27, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_love_you_to_tribute_to_the_b_20261230",
+    "type": "event",
+    "title": "Love You To: Tribute to The Beatles",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Dec 30, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_new_year_s_eve_with_basic_ca_20261231",
+    "type": "event",
+    "title": "New Year's Eve with Basic Cable",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Dec 31, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$75"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_julia_miralles_owen_schwinn_20270102",
+    "type": "event",
+    "title": "Julia Miralles + Owen Schwinn",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 2, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_steal_your_peach_allman_brot_20270102",
+    "type": "event",
+    "title": "Steal Your Peach: Allman Brothers x Grateful Dead Mashup",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 2, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$18"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_philly_tribute_to_hank_willi_20270103",
+    "type": "event",
+    "title": "Philly Tribute to Hank Williams with Rich Myers, Scotty Rovner, Rich Crossin, Scott Rogers & Friends",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 3, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$20"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_tony_trischka_20270106",
+    "type": "event",
+    "title": "Tony Trischka",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 6, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$30"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_dead_band_a_grateful_dead_tr_20270107",
+    "type": "event",
+    "title": "Dead Band: A Grateful Dead Tribute",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 7, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_reggae_thunder_i_yahn_i_arke_20270108",
+    "type": "event",
+    "title": "Reggae Thunder + I Yahn I Arkestra",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 8, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_jazzgrass_chamber_orchestra_20270109",
+    "type": "event",
+    "title": "Jazzgrass Chamber Orchestra",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$20"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_have_fun_don_t_die_20270109",
+    "type": "event",
+    "title": "Have Fun. Don't Die.",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_dustin_lowman_the_million_do_20270110",
+    "type": "event",
+    "title": "Dustin Lowman & The Million Dollar Bash: A Bob Dylan Tribute",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 10, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_bachelor_boys_band_20270113",
+    "type": "event",
+    "title": "Bachelor Boys Band",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 13, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_crickets_cicadas_grateful_de_20270114",
+    "type": "event",
+    "title": "Crickets & Cicadas: Grateful Dead Tribute Band",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 14, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_swing_that_cat_mighty_joe_ca_20270115",
+    "type": "event",
+    "title": "Swing That Cat + Mighty Joe Castro and the Gravamen",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 15, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_the_commission_20270116",
+    "type": "event",
+    "title": "The Commission",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_wally_smith_organ_trio_20270117",
+    "type": "event",
+    "title": "Wally Smith Organ Trio",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 17, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$5"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_wailon_a_tribute_to_outlaw_c_20270117",
+    "type": "event",
+    "title": "WailOn: A Tribute to Outlaw Country",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 17, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_copperstill_comedy_night_20270120",
+    "type": "event",
+    "title": "Copperstill Comedy Night",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 20, 2027",
+    "attributes": {
+      "category": "Comedy",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$10"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_dead_travelers_grateful_dead_20270121",
+    "type": "event",
+    "title": "Dead Travelers: Grateful Dead Explorations",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 21, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_melt_with_you_80_s_alternati_20270122",
+    "type": "event",
+    "title": "Melt With You: 80's Alternative Tribute",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 22, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_shaman_the_santana_experienc_20270123",
+    "type": "event",
+    "title": "Shaman: The Santana Experience",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_the_gab_cinque_band_billy_wa_20270124",
+    "type": "event",
+    "title": "The Gab Cinque Band + Billy Walton Band",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 24, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_be5d_be_in_the_5th_dimension_20270128",
+    "type": "event",
+    "title": "Be5D: Be in the 5th Dimension",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 28, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_almost_there_20270129",
+    "type": "event",
+    "title": "Almost There",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 29, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_take_me_home_tribute_to_phil_20270130",
+    "type": "event",
+    "title": "Take Me Home: Tribute to Phil Collins",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_that_1_guy_20270131",
+    "type": "event",
+    "title": "That 1 Guy",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 31, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_rml_stem_paper_circuits_20261228",
+    "type": "event",
+    "title": "STEM Fun: Paper Circuits (Grades 3-8, led by Conestoga HS STEM Club)",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0429,
+        "lng": -75.389
+      }
+    },
+    "raw_date_string": "Dec 28, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Kids"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18088725"
+  },
+  {
+    "id": "discovered_rml_reading_rocks_20270108",
+    "type": "event",
+    "title": "Reading Rocks! Music, Dance and Comedy Show with Mr. Matt from Turtle Dance Music",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0429,
+        "lng": -75.389
+      }
+    },
+    "raw_date_string": "Jan 8, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Kids"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18292829"
+  },
+  {
+    "id": "discovered_rml_friday_film_practical_magic2_20270122",
+    "type": "event",
+    "title": "Friday Film: Practical Magic 2",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0429,
+        "lng": -75.389
+      }
+    },
+    "raw_date_string": "Jan 22, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18294633"
+  },
+  {
+    "id": "discovered_rml_messy_art_kids_20270123",
+    "type": "event",
+    "title": "Messy Creative Art Adventures for Kids (Grades K-5)",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0429,
+        "lng": -75.389
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Kids"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18297643"
+  },
+  {
+    "id": "discovered_tredyffrin_lego_family_20261226",
+    "type": "event",
+    "title": "Family Makerspace: Lego Build a Kit",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.0567,
+        "lng": -75.4027
+      }
+    },
+    "raw_date_string": "Dec 26, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Kids"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18113415"
+  },
+  {
+    "id": "discovered_tredyffrin_zen_mindfulness_day_20270102",
+    "type": "event",
+    "title": "Zen Meditation's New Year Day of Mindfulness",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.0567,
+        "lng": -75.4027
+      }
+    },
+    "raw_date_string": "Jan 2, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18234380"
+  },
+  {
+    "id": "discovered_tredyffrin_vincibot_family_20270116",
+    "type": "event",
+    "title": "Family Makerspace: VinciBot Robotics (ages 7+ with adult)",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.0567,
+        "lng": -75.4027
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Kids"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18279255"
+  },
+  {
+    "id": "discovered_bmfi_frozen2_matinee_20270116",
+    "type": "event",
+    "title": "Frozen II: BMFI Family Saturday Matinee",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.023,
+        "lng": -75.3162
+      }
+    },
+    "raw_date_string": "Jan 16 - 30, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family",
+        "Matinee"
+      ],
+      "price": "$6 adults, $5 kids"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/frozen-ii/"
+  },
+  {
+    "id": "discovered_bmfi_peter_pan_syndrome_20270116",
+    "type": "event",
+    "title": "Stage on Screen: Peter Pan. Syndrome (Dmitry Krymov)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.023,
+        "lng": -75.3162
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Stage on Screen",
+        "Special Event"
+      ],
+      "price": "$20"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/peter-pan-syndrome/"
+  },
+  {
+    "id": "discovered_bmfi_mozarts_sister_20270130",
+    "type": "event",
+    "title": "Mozart's Sister (documentary special screening)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.023,
+        "lng": -75.3162
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Music",
+        "Documentary",
+        "Special Event"
+      ],
+      "price": "$20"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/mozarts-sister/"
+  },
+  {
+    "id": "discovered_bmc_wbb_dickinson_20270116",
+    "type": "event",
+    "title": "Bryn Mawr College Women's Basketball vs. Dickinson",
+    "venue_info": {
+      "name": "Class of 1958 Gymnasium (Schwartz Gym), Bryn Mawr College, Bryn Mawr",
+      "location": {
+        "lat": 40.0288,
+        "lng": -75.3127
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brynmawr.edu/inside/latest/events/basketball-vs-dickinson-college-0"
+  },
+  {
+    "id": "discovered_bmc_wbb_pride_game_20270130",
+    "type": "event",
+    "title": "Bryn Mawr College Women's Basketball vs. Ursinus (Pride Game)",
+    "venue_info": {
+      "name": "Class of 1958 Gymnasium (Schwartz Gym), Bryn Mawr College, Bryn Mawr",
+      "location": {
+        "lat": 40.0288,
+        "lng": -75.3127
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports",
+        "Pride"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://gobrynmawr.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_hc_basketball_doubleheader_20270102",
+    "type": "event",
+    "title": "Haverford Basketball Doubleheader: Women vs. Penn State Brandywine (1 PM), Men vs. Goucher (3 PM)",
+    "venue_info": {
+      "name": "Gooding '84 Arena, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 2, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_hc_basketball_swarthmore_20270113",
+    "type": "event",
+    "title": "Haverford vs. Swarthmore Basketball Rivalry Doubleheader (Women 5 PM, Men 7 PM)",
+    "venue_info": {
+      "name": "Gooding '84 Arena, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 13, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports",
+        "Rivalry"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_hc_squash_home_weekend_20270116",
+    "type": "event",
+    "title": "Haverford Squash Home Weekend: vs. Denison (Sat) and Wesleyan (Sun), men's and women's",
+    "venue_info": {
+      "name": "GIAC Squash Courts, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 16 - 17, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/mens-squash/schedule"
+  },
+  {
+    "id": "discovered_hc_basketball_doubleheader_20270123",
+    "type": "event",
+    "title": "Haverford Basketball Doubleheader vs. Washington College (Women 1 PM, Men 3 PM)",
+    "venue_info": {
+      "name": "Gooding '84 Arena, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_hc_mbb_ursinus_20270130",
+    "type": "event",
+    "title": "Haverford Men's Basketball vs. Ursinus",
+    "venue_info": {
+      "name": "Gooding '84 Arena, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_hc_squash_hobart_vassar_20270130",
+    "type": "event",
+    "title": "Haverford Squash vs. Hobart/William Smith (10:30 AM) and Vassar (3:30 PM)",
+    "venue_info": {
+      "name": "GIAC Squash Courts, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/womens-squash/schedule"
   }
 ]

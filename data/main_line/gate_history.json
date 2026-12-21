@@ -65,5 +65,77 @@
         ]
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "weekends": [
+      {
+        "friday": "2026-12-25",
+        "total": 9,
+        "by_town": {
+          "Ardmore": 4,
+          "Wayne": 3,
+          "Bryn Mawr": 1,
+          "Strafford": 1
+        },
+        "passes": false,
+        "short_towns": [
+          "Wayne",
+          "Bryn Mawr",
+          "Ardmore"
+        ]
+      },
+      {
+        "friday": "2027-01-01",
+        "total": 11,
+        "by_town": {
+          "Wayne": 6,
+          "Ardmore": 1,
+          "Bryn Mawr": 1,
+          "Bala Cynwyd": 1,
+          "Strafford": 1,
+          "Haverford": 1
+        },
+        "passes": false,
+        "short_towns": [
+          "Bryn Mawr",
+          "Ardmore"
+        ]
+      },
+      {
+        "friday": "2027-01-08",
+        "total": 19,
+        "by_town": {
+          "Wayne": 8,
+          "Ardmore": 4,
+          "Bryn Mawr": 2,
+          "Villanova": 2,
+          "Bala Cynwyd": 1,
+          "Berwyn": 1,
+          "Devon": 1
+        },
+        "passes": false,
+        "short_towns": [
+          "Bryn Mawr",
+          "Ardmore"
+        ]
+      },
+      {
+        "friday": "2027-01-15",
+        "total": 26,
+        "by_town": {
+          "Wayne": 8,
+          "Bryn Mawr": 6,
+          "Ardmore": 4,
+          "Bala Cynwyd": 3,
+          "Haverford": 3,
+          "Strafford": 2
+        },
+        "passes": false,
+        "short_towns": [
+          "Ardmore"
+        ]
+      }
+    ]
   }
 ]
