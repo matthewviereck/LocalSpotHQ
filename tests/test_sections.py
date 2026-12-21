@@ -71,14 +71,49 @@ class SwitchTests(unittest.TestCase):
         from datetime import date
         from pipeline import hub
         block = {'slug': 'phoenixville', 'name': 'Phoenixville', 'tagline': '', 'events': [],
-                 'guides': [], 'section_buttons': sec.section_buttons(ALL_ON, '/phoenixville/')}
-        self.assertIn('href="/phoenixville/snow-day/"', hub._town_section(block, date(2026, 12, 19)))
+                 'guides': [], 'kids': True, 'weather': True, 'snow': True, 'point': (40.13, -75.51)}
+        card = hub._town_section(block, date(2026, 12, 19))
+        for href in ('snow-day/', 'kids/', 'weather/', 'this-weekend/'):
+            self.assertIn(f'href="/phoenixville/{href}"', card)
+        self.assertIn('Open Phoenixville', card)
+        bare = hub._town_section(dict(block, kids=False, weather=False, snow=False), date(2026, 12, 19))
+        for part in ('snow-day/', 'kids/', 'weather/'):
+            self.assertNotIn(part, bare)
+
+    def test_hub_tiles_cover_the_site_in_a_fixed_order(self):
+        import re
+        labels = re.findall(r'>([A-Za-z]+)</a>', sec.hub_tiles(ALL_ON))
+        self.assertEqual(labels, ['Events', 'Weekend', 'Kids', 'Weather', 'News', 'Places', 'Guides', 'Board'])
+        off = re.findall(r'>([A-Za-z]+)</a>', sec.hub_tiles(AREA, guides=False))
+        self.assertEqual(off, ['Events', 'Weekend', 'News', 'Places', 'Board'])
+
+    def test_tiles_and_bar_are_words_only(self):
+        for html in (sec.hub_tiles(ALL_ON), sec.tab_bar(ALL_ON), sec.now_tiles(ALL_ON)):
+            self.assertTrue(html.isascii(), html)
+            self.assertNotIn('&#', html)
+
+    def test_tab_bar_has_kids_only_when_that_page_is_on(self):
+        self.assertIn('href="kids/"', sec.tab_bar(ALL_ON))
+        self.assertNotIn('kids/', sec.tab_bar(AREA))
+        self.assertIn('data-more', sec.tab_bar(AREA))
+
+    def test_now_tiles_follow_the_switches(self):
+        self.assertIn('href="snow-day/"', sec.now_tiles(ALL_ON))
+        self.assertNotIn('snow-day/', sec.now_tiles(AREA))
+        self.assertNotIn('weather/', sec.now_tiles(AREA))
+
+    def test_snow_day_summary_is_the_highest_district(self):
+        from datetime import date
+        from pipeline import snowday
+        pred = {'target': date(2026, 12, 21), 'districts': [{'pct': 2}, {'pct': 40}, {'pct': None}]}
+        self.assertEqual(snowday.summary(pred), {'pct': 40, 'day': 'Mon', 'target': '2026-12-21'})
+        self.assertIsNone(snowday.summary({'target': date(2026, 12, 21), 'districts': [{'pct': None}]})['pct'])
 
     def test_template_has_the_slots(self):
         here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         with open(os.path.join(here, 'templates', 'app_template.html'), encoding='utf-8') as f:
             page = f.read()
-        for slot in ('{{NAV_SECTIONS}}', '{{SECTION_LINKS}}', '{{TODAY_SECTION_LINKS}}'):
+        for slot in ('{{NAV_SECTIONS}}', '{{SECTION_LINKS}}', '{{HUB_TILES}}', '{{NOW_TILES}}', '{{TAB_BAR}}'):
             self.assertEqual(page.count(slot), 1, slot)
 
     def test_sitemap_lists_each_page_only_when_on(self):

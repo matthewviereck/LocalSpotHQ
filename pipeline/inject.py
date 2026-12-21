@@ -199,8 +199,10 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
             '{{GUIDES_LINK}}': _build_guides_link(guides),
             '{{CASE_LINK}}': _build_case_link(cases_file),
             '{{SECTION_LINKS}}': sections.footer_links(area_config),
-            '{{TODAY_SECTION_LINKS}}': sections.today_links(area_config),
             '{{NAV_SECTIONS}}': sections.nav_links(area_config),
+            '{{HUB_TILES}}': sections.hub_tiles(area_config, guides=bool(guides)),
+            '{{NOW_TILES}}': sections.now_tiles(area_config),
+            '{{TAB_BAR}}': sections.tab_bar(area_config),
             '{{SITE_MENU}}': menu.town_menu(area_config, guides=bool(guides)),
         }
         for placeholder, value in replacements.items():

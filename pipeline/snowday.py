@@ -460,6 +460,20 @@ document.getElementById('share').addEventListener('click', function () {{
 """
 
 
+def summary(prediction):
+    """The one number the town home page shows: the highest district chance,
+    and the day it is for. pct is None when no forecast could be read."""
+    pcts = [d['pct'] for d in prediction['districts'] if d.get('pct') is not None]
+    day = prediction['target']
+    return {'pct': max(pcts) if pcts else None, 'day': day.strftime('%a'),
+            'target': day.isoformat()}
+
+
+def write_summary(page_dir, prediction):
+    with open(os.path.join(page_dir, 'summary.json'), 'w', encoding='utf-8') as f:
+        json.dump(summary(prediction), f)
+
+
 def generate_snow_day_page(output_dir, area_config, now_utc=None, fetch=fetch_grid):
     """Write output/<area>/snow-day/index.html. Returns True when a page was
     written; False (and nothing written) unless the area turns it on."""
@@ -475,6 +489,7 @@ def generate_snow_day_page(output_dir, area_config, now_utc=None, fetch=fetch_gr
             from pipeline.snowday_alert import signup_card      # it imports this module
             card = signup_card(area_config)
         f.write(render_page(prediction, area_config, signup_html=card))
+    write_summary(page_dir, prediction)
     print(f"  snow day page: {len(prediction['districts'])} districts, "
           f"for {prediction['target'].isoformat()}")
     return True

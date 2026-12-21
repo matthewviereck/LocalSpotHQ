@@ -71,7 +71,7 @@ jobs:
           for dir in snow_out/*/; do
             slug=$(basename "$dir")
             $RSH "$DEPLOY_USER@$HOST" "mkdir -p ~/$DOCROOT/$slug/snow-day"
-            rsync -tz -e "$RSH" "$dir/snow-day/index.html" "$DEPLOY_USER@$HOST:$DOCROOT/$slug/snow-day/index.html"
+            rsync -tz -e "$RSH" "$dir/snow-day/index.html" "$dir/snow-day/summary.json" "$DEPLOY_USER@$HOST:$DOCROOT/$slug/snow-day/"
           done
 
           # The sign-up endpoint and the send go to the server only once an

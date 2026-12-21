@@ -26,7 +26,7 @@ class BrandTest(unittest.TestCase):
 
     def test_root_has_site_name_and_weekend_link(self):
         self.assertIn('<meta property="og:site_name" content="LocalSpot">', self.page)
-        self.assertIn('href="/phoenixville/this-weekend/">Things to do in Phoenixville this weekend', self.page)
+        self.assertIn('href="/phoenixville/this-weekend/">Weekend', self.page)
 
     def test_no_hq_variant_left_in_templates(self):
         root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
