@@ -895,15 +895,17 @@
             .catch(() => { /* the tile keeps its plain label */ });
     }
 
-    // The evening snow day run rewrites this small file, so the tile stays
-    // as fresh as the snow day page itself.
+    // Read from a hidden tag in the snow day page itself (the server refuses
+    // .json files), so the tile is as fresh as that page, evening run included.
     function loadSnowDay() {
         const el = $("#now-snow");
         if (!el) return;
-        fetch("snow-day/summary.json", { cache: "no-store" })
-            .then(r => r.ok ? r.json() : null)
-            .then(j => {
-                if (!j || typeof j.pct !== "number") return;
+        fetch("snow-day/", { cache: "no-store" })
+            .then(r => r.ok ? r.text() : "")
+            .then(page => {
+                const m = /id="snow-summary" data-pct="(\d+)" data-day="(\w*)"/.exec(page);
+                if (!m) return;
+                const j = { pct: Number(m[1]), day: m[2] };
                 el.innerHTML = "<b>" + j.pct + "%</b><span>Snow day chance " + esc(j.day || "") + "</span>";
                 const chips = $("#hub-kids-chips");
                 if (chips) chips.innerHTML = '<a href="snow-day/">Snow day chance ' + j.pct + '%</a>';

@@ -278,9 +278,12 @@ footer a {{ color: var(--ink-soft); }}
             .catch(function () {{}});
     }});
     Array.prototype.forEach.call(document.querySelectorAll(".town-snow"), function (el) {{
-        fetch("/" + el.getAttribute("data-slug") + "/snow-day/summary.json", {{ cache: "no-store" }})
-            .then(function (r) {{ return r.ok ? r.json() : null; }})
-            .then(function (j) {{ if (j && typeof j.pct === "number") el.textContent = "Snow day chance " + j.pct + "% " + (j.day || ""); }})
+        fetch("/" + el.getAttribute("data-slug") + "/snow-day/", {{ cache: "no-store" }})
+            .then(function (r) {{ return r.ok ? r.text() : ""; }})
+            .then(function (page) {{
+                var m = /id="snow-summary" data-pct="(\\d+)" data-day="(\\w*)"/.exec(page);
+                if (m) el.textContent = "Snow day chance " + m[1] + "% " + m[2];
+            }})
             .catch(function () {{}});
     }});
 }})();
