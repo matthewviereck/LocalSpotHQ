@@ -436,6 +436,7 @@ color:var(--ink-faint);font-size:13px}}
 <body>
 <p class="crumb"><a href="{base_url}/">LocalSpot {html.escape(area_name)}</a></p>
 <h1>Will there be a snow day in the {html.escape(area_name)} area?</h1>
+{summary_tag(prediction)}
 <p class="sub">Chances for {html.escape(day_name)} &middot; updated {html.escape(_long_date(updated.date()))} at {_clock(updated)}</p>
 {early}
 {cards}
@@ -469,9 +470,13 @@ def summary(prediction):
             'target': day.isoformat()}
 
 
-def write_summary(page_dir, prediction):
-    with open(os.path.join(page_dir, 'summary.json'), 'w', encoding='utf-8') as f:
-        json.dump(summary(prediction), f)
+def summary_tag(prediction):
+    """The summary as a hidden tag inside the snow day page. The home pages
+    read the number from here: the server refuses every .json file on
+    purpose (web/.htaccess), so it cannot travel as a file of its own."""
+    s = summary(prediction)
+    pct = '' if s['pct'] is None else s['pct']
+    return f'<span id="snow-summary" data-pct="{pct}" data-day="{s["day"]}" hidden></span>'
 
 
 def generate_snow_day_page(output_dir, area_config, now_utc=None, fetch=fetch_grid):
@@ -489,7 +494,6 @@ def generate_snow_day_page(output_dir, area_config, now_utc=None, fetch=fetch_gr
             from pipeline.snowday_alert import signup_card      # it imports this module
             card = signup_card(area_config)
         f.write(render_page(prediction, area_config, signup_html=card))
-    write_summary(page_dir, prediction)
     print(f"  snow day page: {len(prediction['districts'])} districts, "
           f"for {prediction['target'].isoformat()}")
     return True

@@ -108,6 +108,11 @@ class SwitchTests(unittest.TestCase):
         pred = {'target': date(2026, 12, 21), 'districts': [{'pct': 2}, {'pct': 40}, {'pct': None}]}
         self.assertEqual(snowday.summary(pred), {'pct': 40, 'day': 'Mon', 'target': '2026-12-21'})
         self.assertIsNone(snowday.summary({'target': date(2026, 12, 21), 'districts': [{'pct': None}]})['pct'])
+        # It travels inside the page: the server refuses .json files.
+        self.assertIn('id="snow-summary" data-pct="40" data-day="Mon"', snowday.summary_tag(pred))
+        with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                               'templates', 'app_template.html'), encoding='utf-8') as f:
+            self.assertNotIn('.json"', f.read().split('function loadSnowDay')[1].split('function ')[0])
 
     def test_template_has_the_slots(self):
         here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

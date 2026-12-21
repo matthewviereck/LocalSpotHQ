@@ -94,7 +94,6 @@ def build(out_dir, configs, now_utc=None, fetch=snowday.fetch_grid):
             # Same shared menu the morning build adds to every page.
             f.write(menu.add_to_html(snowday.render_page(prediction, cfg, signup_html=card),
                                      menu.page_bar(cfg)))
-        snowday.write_summary(page_dir, prediction)
         built += 1
         if not snow.get('alerts'):
             continue
