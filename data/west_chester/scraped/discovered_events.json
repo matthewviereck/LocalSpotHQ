@@ -1228,7 +1228,7 @@
         "Indoor",
         "Party"
       ],
-      "price": "$25 - $28 ($33 day of)",
+      "price": "$25 - $28",
       "time": "8:00 PM"
     },
     "media": {
@@ -1389,33 +1389,6 @@
       "image": ""
     },
     "action_link": "https://bvsymphony.org/event/masterworks-3-concert/"
-  },
-  {
-    "id": "discovered_esherick_winter_solstice_20261221",
-    "type": "event",
-    "title": "Winter Solstice at the Studio: Gathering Stories of Esherick",
-    "venue_info": {
-      "name": "Wharton Esherick Museum, Malvern",
-      "location": {
-        "lat": 40.0548,
-        "lng": -75.4985
-      }
-    },
-    "raw_date_string": "Dec 21, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Tour",
-        "Historic",
-        "Storytelling"
-      ],
-      "price": "$30 ($25 members)",
-      "time": "10:00 AM or 1:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://whartonesherickmuseum.org/event/winter-solstice-at-the-studio/"
   },
   {
     "id": "discovered_longwood_conte_ennis_20270407",
@@ -2241,5 +2214,32 @@
       "image": ""
     },
     "action_link": "https://kennettflash.org/event/flint-hill-with-shoeless/kennett-flash/kennett-square-pennsylvania/"
+  },
+  {
+    "id": "discovered_flyers_try_hockey_brandywine_20270109",
+    "type": "event",
+    "title": "\"Try Hockey for Free\" Clinic with the Philadelphia Flyers",
+    "venue_info": {
+      "name": "Brandywine Museum of Art, Chadds Ford",
+      "location": {
+        "lat": 39.8695,
+        "lng": -75.5926
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Outdoor",
+        "Kids"
+      ],
+      "price": "Free (advance registration)",
+      "time": "10:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brandywine.org/museum/events/try-hockey-free-clinic-philadelphia-flyers-brandywine-museum-art"
   }
 ]
