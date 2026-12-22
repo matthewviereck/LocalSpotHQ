@@ -1,17 +1,21 @@
 """One menu for every page.
 
-Before this, only the town home page had a menu, and it differed between a
-phone (five tabs along the bottom) and a computer (links along the top).
-Event pages, guides, the weekend page, weather, kids and snow day had no
-menu at all, only a small link back home, and the front page had none.
+A visitor gets exactly one way to move around, the same on every page:
 
-This module builds one "Menu" button that opens the same list everywhere:
-the town's sections first, then the other towns. Three places use it:
+  * on a phone, the bar along the bottom: Home, Events, Kids, News, More.
+    More opens the full list (every section, the other towns, Submit).
+  * on a computer, one row of links along the top with every section.
 
-  * the town home page, through the {{SITE_MENU}} slot in the top bar
-  * the front page (pipeline/hub.py), with one group per town
-  * every other built page, through add_to_pages(), which puts a slim bar
-    with the brand, a few links and the Menu button at the top of the body
+There is no separate Menu button and no grid of section buttons; having
+all three at once read as "two menus" and was confusing.
+
+Three places use this module:
+
+  * the town home page keeps its own top row and bottom bar (they switch
+    views in place) and takes the More list from more_list()
+  * every other built page gets page_bar() through add_to_pages(): the
+    brand and link row at the top, the same bottom bar, the same More list
+  * the front page has no menu; its town cards are the way in
 
 The block carries its own styles so it looks the same whatever stylesheet
 the page uses.
@@ -27,22 +31,16 @@ from pipeline import sections
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MARK = 'data-site-menu'
 
+# Below this width the bottom bar is the menu; from it up, the top row is.
+WIDE = 900
+
 CSS = """<style>
-.sitemenu{position:relative;font-family:var(--body,system-ui,sans-serif)}
-.sitemenu>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;
- font-weight:600;font-size:14px;line-height:1;padding:9px 13px;border-radius:10px;
- border:1px solid var(--rule,#d9dee8);background:var(--chrome,#fff);color:var(--ink,#101828);
- user-select:none;-webkit-tap-highlight-color:transparent}
-.sitemenu>summary::-webkit-details-marker{display:none}
-.sitemenu>summary::before{content:"";width:15px;height:11px;
- background:linear-gradient(currentColor,currentColor) 0 0/100% 2px no-repeat,
- linear-gradient(currentColor,currentColor) 0 50%/100% 2px no-repeat,
- linear-gradient(currentColor,currentColor) 0 100%/100% 2px no-repeat}
-.sitemenu[open]>summary{background:var(--ink,#101828);color:#fff;border-color:var(--ink,#101828)}
-.sitemenu>nav{position:absolute;right:0;top:calc(100% + 8px);z-index:60;
- width:min(300px,calc(100vw - 24px));max-height:calc(100vh - 90px);overflow:auto;
+.sitemenu{font-family:var(--body,system-ui,sans-serif)}
+.sitemenu>summary{display:none}
+.sitemenu>nav{position:fixed;left:10px;right:10px;bottom:calc(64px + env(safe-area-inset-bottom,0px));
+ z-index:60;max-height:calc(100vh - 150px);overflow:auto;
  background:#fff;border:1px solid var(--rule,#d9dee8);border-radius:14px;padding:8px;
- box-shadow:0 14px 40px rgba(16,24,40,.18)}
+ box-shadow:0 14px 40px rgba(16,24,40,.22)}
 .sitemenu>nav a{display:block;padding:11px 12px;border-radius:9px;font-size:16px;font-weight:600;
  color:var(--ink,#101828);text-decoration:none}
 .sitemenu>nav a:hover,.sitemenu>nav a:focus{background:var(--wash,#eef3fb)}
@@ -50,28 +48,43 @@ CSS = """<style>
 .sitemenu .sm-h{margin:10px 12px 2px;font-size:11px;font-weight:700;letter-spacing:.09em;
  text-transform:uppercase;color:var(--ink-faint,#667085)}
 .sitemenu .sm-h:first-child{margin-top:4px}
-.sitebar{display:flex;align-items:center;gap:14px;margin:-8px 0 16px;padding:0 0 12px;
+.sitebar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:-8px 0 16px;padding:0 0 12px;
  border-bottom:1px solid var(--rule,#d9dee8);font-family:var(--body,system-ui,sans-serif)}
 .sitebar .sb-brand{font-family:var(--display,inherit);font-weight:700;font-size:17px;
  color:var(--ink,#101828);text-decoration:none;white-space:nowrap}
 .sitebar .sb-brand span{font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
  color:var(--ink-faint,#667085);margin-left:6px}
-.sitebar .sb-links{display:none;gap:14px;font-size:14px;font-weight:600}
+.sitebar .sb-links{display:none;flex-wrap:wrap;gap:4px 14px;font-size:14px;font-weight:600}
 .sitebar .sb-links a{color:var(--ink-soft,#475467);text-decoration:none}
-.sitebar .sb-links a:hover{color:var(--ink,#101828)}
-.sitebar .sitemenu{margin-left:auto}
-@media(min-width:760px){.sitebar .sb-links{display:flex}}
-/* On a phone the top bar has no room for both; Submit is in the list. */
-@media(max-width:560px){.topbar-actions>.btn{display:none}}
-@media print{.sitebar,.sitemenu{display:none}}
+.sitebar .sb-links a:hover,.sitebar .sb-links a[aria-current="page"]{color:var(--ink,#101828)}
+.sitetabs{position:fixed;bottom:0;left:0;right:0;z-index:50;display:grid;grid-template-columns:repeat(5,1fr);
+ background:var(--chrome,#fff);border-top:1px solid var(--rule,#d9dee8);
+ padding-bottom:env(safe-area-inset-bottom,0)}
+.sitetabs a{padding:15px 2px 13px;text-align:center;text-decoration:none;color:var(--ink-faint,#667085);
+ font-family:var(--display,system-ui,sans-serif);font-size:13px;font-weight:600;
+ border-top:3px solid transparent;margin-top:-1px}
+.sitetabs a[aria-current="page"],[data-more][aria-expanded="true"]{color:var(--ink,#101828);border-top-color:var(--now,#1f4fd8)}
+body:has(>.sitetabs){padding-bottom:84px}
+@media(min-width:900px){.sitebar .sb-links{display:flex}.sitetabs,.sitemenu{display:none}
+ body:has(>.sitetabs){padding-bottom:24px}}
+@media print{.sitebar,.sitemenu,.sitetabs{display:none}}
 </style>"""
 
-# Closes the list after a pick (the town home page switches views without
-# loading a new page) and on a tap anywhere else.
+# More opens and closes the full list; a pick or a tap anywhere else closes
+# it. Links to the page being read are marked as the current one.
 JS = """<script>
 document.addEventListener("click",function(e){
- document.querySelectorAll("details.sitemenu[open]").forEach(function(d){
-  if(!d.contains(e.target)||e.target.closest("nav a"))d.removeAttribute("open");});
+ var d=document.querySelector("details.sitemenu"),m=e.target.closest&&e.target.closest("[data-more]");
+ if(!d)return;
+ var open=d.hasAttribute("open");
+ if(m){e.preventDefault();open=!open;}
+ else if(open&&(!d.contains(e.target)||e.target.closest("nav a")))open=false;
+ else return;
+ if(open)d.setAttribute("open","");else d.removeAttribute("open");
+ document.querySelectorAll("[data-more]").forEach(function(b){b.setAttribute("aria-expanded",open?"true":"false");});
+});
+document.querySelectorAll(".sitebar .sb-links a,.sitetabs a").forEach(function(a){
+ if(!a.hash&&a.pathname===location.pathname)a.setAttribute("aria-current","page");
 });
 </script>"""
 
@@ -120,10 +133,27 @@ def town_items(area_config, guides=True, camps=False):
     return items
 
 
-def short_items(area_config):
-    """The few links shown beside the Menu button on a wide screen."""
-    keep = ('Events', 'Weekend', 'Kids', 'Weather')
-    return [i for i in town_items(area_config) if i[0] in keep]
+ROW = ('Home', 'Events', 'Weekend', 'Kids', 'Weather', 'News', 'Places', 'Guides', 'Board')
+IN_PAGE = {'Home': 'today', 'Events': 'events', 'News': 'news', 'Places': 'do', 'Board': 'community'}
+
+
+def row_items(area_config, guides=True):
+    """The top row on a computer: every section, in one fixed order."""
+    return [i for i in town_items(area_config, guides=guides) if i[0] in ROW]
+
+
+def nav_row(area_config, guides=True):
+    """The same row for the town home page itself, where five of the
+    sections are views of that page and switch without a reload."""
+    base = f"/{area_config.get('slug', '')}/"
+    out = []
+    for label, href, _ in row_items(area_config, guides=guides):
+        view = IN_PAGE.get(label)
+        if view:
+            out.append(f'<a href="#{view}" data-nav="{view}">{label}</a>')
+        else:
+            out.append(f'<a href="{html.escape(href[len(base):])}">{label}</a>')
+    return '\n                '.join(out)
 
 
 def _links(items):
@@ -135,12 +165,13 @@ def _links(items):
 
 
 def _details(inner):
-    return (f'<details class="sitemenu" {MARK}><summary>Menu</summary>'
-            f'<nav aria-label="Site menu">{inner}</nav></details>')
+    return (f'<details class="sitemenu" {MARK}><summary>More</summary>'
+            f'<nav aria-label="Everything on the site">{inner}</nav></details>')
 
 
-def town_menu(area_config, areas=None, guides=True, camps=False, assets=True):
-    """The Menu button for any page that belongs to one town."""
+def more_list(area_config, areas=None, guides=True, camps=False, assets=True):
+    """The full list the More button opens: this town's sections, then the
+    other towns and Submit."""
     areas = enabled_areas() if areas is None else areas
     slug = area_config.get('slug', '')
     inner = f'<p class="sm-h">{html.escape(area_config.get("name", ""))}</p>'
@@ -151,27 +182,18 @@ def town_menu(area_config, areas=None, guides=True, camps=False, assets=True):
     return (CSS if assets else '') + _details(inner) + (JS if assets else '')
 
 
-def hub_menu(areas=None):
-    """The Menu button for the front page: one short group per town."""
-    areas = enabled_areas() if areas is None else areas
-    inner = ''
-    for a in areas:
-        keep = ('Home', 'Weekend', 'Kids', 'Weather', 'Snow day chance')
-        inner += f'<p class="sm-h">{html.escape(a.get("name", ""))}</p>'
-        inner += _links([i for i in town_items(a) if i[0] in keep])
-    inner += '<p class="sm-h">More</p>' + _links([('Submit an event', '/submit.html', True)])
-    return CSS + _details(inner) + JS
-
-
 def page_bar(area_config, areas=None, guides=True, camps=False):
-    """Slim top bar for pages that had no menu: brand, a few links, Menu."""
+    """What every page other than a town home page gets: the brand and the
+    link row at the top, the phone bar at the bottom, and the More list."""
     slug = area_config.get('slug', '')
     name = html.escape(area_config.get('name', ''))
-    links = ''.join(f'<a href="{html.escape(h)}">{html.escape(l)}</a>' for l, h, _ in short_items(area_config))
+    links = ''.join(f'<a href="{html.escape(h)}">{html.escape(l)}</a>'
+                    for l, h, _ in row_items(area_config, guides=guides))
     return (f'{CSS}<div class="sitebar" {MARK}>'
             f'<a class="sb-brand" href="/{html.escape(slug)}/">LocalSpot<span>{name}</span></a>'
-            f'<span class="sb-links">{links}</span>'
-            f'{town_menu(area_config, areas, guides=guides, camps=camps, assets=False)}</div>{JS}')
+            f'<span class="sb-links">{links}</span></div>'
+            f'<nav class="sitetabs" aria-label="Sections">{sections.tab_bar(area_config, base=f"/{slug}/")}</nav>'
+            f'{more_list(area_config, areas, guides=guides, camps=camps, assets=False)}{JS}')
 
 
 _BODY = re.compile(r'<body[^>]*>', re.I)

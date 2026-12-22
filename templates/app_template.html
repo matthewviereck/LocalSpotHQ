@@ -59,7 +59,7 @@
     <style>
         /* ---- app shell (only what the design system doesn't cover) ---- */
         body { padding-bottom: 68px; }
-        @media (min-width: 720px) { body { padding-bottom: 0; } }
+        @media (min-width: 900px) { body { padding-bottom: 0; } }
 
         .topbar {
             position: sticky; top: 0; z-index: 40;
@@ -89,12 +89,13 @@
         }
         .topbar-actions { margin-left: auto; display: flex; gap: 8px; align-items: center; }
 
-        /* desktop nav */
+        /* One menu per screen: this row from 900px up, the bottom bar below. */
         .navdesk { display: none; gap: 2px; margin-left: 18px; }
-        @media (min-width: 720px) { .navdesk { display: flex; } }
+        @media (min-width: 900px) { .navdesk { display: flex; } }
+        @media (max-width: 899px) { .topbar-actions > .btn { display: none; } }
         .navdesk a {
             font-family: var(--display); font-size: 14px; font-weight: 600;
-            padding: 7px 12px; border-radius: var(--radius);
+            padding: 7px 10px; border-radius: var(--radius);
             text-decoration: none; color: var(--ink-soft);
         }
         .navdesk a:hover { background: var(--surface-sunk); color: var(--ink); }
@@ -108,32 +109,28 @@
             border-top: 1px solid var(--rule);
             padding-bottom: env(safe-area-inset-bottom, 0);
         }
-        @media (min-width: 720px) { .tabbar { display: none; } }
+        @media (min-width: 900px) { .tabbar { display: none; } }
         .tabbar a {
             padding: 15px 2px 13px; text-align: center;
             text-decoration: none; color: var(--ink-faint);
             font-family: var(--display); font-size: 13px; font-weight: 600;
             border-top: 3px solid transparent; margin-top: -1px;
         }
-        .tabbar a[aria-current="page"] { color: var(--ink); border-top-color: var(--now); }
+        .tabbar a[aria-current="page"], .tabbar a[aria-expanded="true"] { color: var(--ink); border-top-color: var(--now); }
 
-        /* home page hub: weather and snow day pair, then the fixed grid */
-        .nowtiles { display: flex; gap: 8px; margin-top: 12px; }
+        /* home page: weather, and the snow day chance when school is in session */
+        .nowtiles { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
         .nowtile {
-            flex: 1; min-width: 0; border-radius: var(--radius); padding: 11px 13px;
+            flex: 1 1 250px; min-width: 0; border-radius: var(--radius); padding: 11px 13px;
             background: var(--surface-sunk); text-decoration: none; color: var(--ink);
         }
-        .nowtile b { display: block; font-family: var(--display); font-size: 21px; line-height: 1.15; }
+        .nowtile b { display: block; font-family: var(--display); font-size: 17px; font-weight: 600; line-height: 1.25; }
         .nowtile span { font-size: 12.5px; color: var(--ink-soft); }
-        .nowtile-snow { background: #e9f6ee; }
-        .hubtiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }
-        @media (min-width: 720px) { .hubtiles { grid-template-columns: repeat(8, 1fr); } }
-        .hubtile {
-            background: var(--ink); color: var(--paper); border-radius: 12px;
-            padding: 14px 2px; text-align: center; text-decoration: none;
-            font-family: var(--display); font-size: 13px; font-weight: 700;
-        }
-        .hubtile:hover { opacity: .88; }
+        .nowtile-snow { background: #e9f6ee; flex-basis: 150px; }
+        /* A long time ("10:00 AM or 1:00 PM") gets its own line above the
+           title instead of breaking into three in the narrow time column. */
+        .row.row-longtime { flex-wrap: wrap; row-gap: 3px; }
+        .row.row-longtime .row-time { flex: 0 0 100%; white-space: nowrap; }
         .hubchips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; }
         .hubchips:empty { display: none; }
         .hubchips a {
@@ -225,16 +222,10 @@
             <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>LocalSpot</a>
             <span class="brand-town">{{AREA_LABEL}}</span>
             <nav class="navdesk" aria-label="Sections">
-                <a href="#today"     data-nav="today">Home</a>
-                <a href="#events"    data-nav="events">Events</a>
-                <a href="#news"      data-nav="news">News</a>
-                <a href="#do"        data-nav="do">Places</a>
-                <a href="#community" data-nav="community">Board</a>
-                {{NAV_SECTIONS}}
+                {{NAV_ROW}}
             </nav>
             <div class="topbar-actions">
                 <a class="btn btn-sm" href="../submit.html">Submit</a>
-                {{SITE_MENU}}
             </div>
         </div>
     </header>
@@ -245,10 +236,9 @@
         <section id="view-today" class="view active" aria-label="Home">
             <div class="masthead">
                 <p class="dateline" id="today-dateline">&nbsp;</p>
-                <h1>What&rsquo;s on in {{AREA_NAME}}</h1>
+                <h1>What&rsquo;s on near {{AREA_NAME}}</h1>
                 {{CLUSTER_LINE}}
                 {{NOW_TILES}}
-                {{HUB_TILES}}
             </div>
 
             <div class="stack stack-lg">
@@ -415,6 +405,7 @@
     <nav class="tabbar" aria-label="Sections">
         {{TAB_BAR}}
     </nav>
+    {{MORE_LIST}}
 </div>
 
 <script>
@@ -435,7 +426,7 @@
     "use strict";
 
     const AREA = "{{AREA_NAME}}";
-    const HAS_KIDS = !!document.querySelector('.hubtile[href="kids/"]');
+    const HAS_KIDS = !!document.querySelector('.tabbar a[href="kids/"]');
     const $  = (s, r) => (r || document).querySelector(s);
     const $$ = (s, r) => Array.prototype.slice.call((r || document).querySelectorAll(s));
     const esc = s => String(s == null ? "" : s)
@@ -472,8 +463,9 @@
 
     function eventRow(e, opts) {
         opts = opts || {};
-        return '<a class="row" href="' + eventHref(e) + '">'
-             + '<span class="row-time">' + (opts.showDate ? esc(e.date || "") : timeLabel(e)) + '</span>'
+        const when = opts.showDate ? esc(e.date || "") : timeLabel(e);
+        return '<a class="row' + (when.length > 9 ? ' row-longtime' : '') + '" href="' + eventHref(e) + '">'
+             + '<span class="row-time">' + when + '</span>'
              + '<span class="row-body">'
              +   '<span class="row-title">' + esc(e.title) + '</span>'
              +   '<span class="row-meta">' + (e.promoted ? '<span class="chip chip-promo">Promoted</span> ' : '') + placeLabel(e) + '</span>'
@@ -883,13 +875,10 @@
             .then(wx => {
                 if (!wx || !wx.daily || !wx.daily.time.length) return;
                 const hi = i => Math.round(wx.daily.temperature_2m_max[i]);
-                const lo = Math.round(wx.daily.temperature_2m_min[0]);
-                let line = word(wx.daily.weathercode[0]) + " · low " + lo + "°";
-                if (wx.daily.time.length > 1) {
-                    const d = new Date(wx.daily.time[1] + "T12:00:00");
-                    line += " · " + d.toLocaleDateString("en-US", { weekday: "short" }) + " " + hi(1) + "°";
-                }
-                el.innerHTML = "<b>" + hi(0) + "&deg;</b><span>" + esc(line) + "</span>";
+                let line = "Today " + hi(0) + "°, tonight " + Math.round(wx.daily.temperature_2m_min[0]) + "°";
+                if (wx.daily.time.length > 1) line += ", tomorrow " + hi(1) + "°";
+                const sky = word(wx.daily.weathercode[0]);
+                el.innerHTML = "<b>" + esc(line) + "</b><span>" + esc(sky) + " today · Full forecast</span>";
                 el.hidden = false;
             })
             .catch(() => { /* the tile keeps its plain label */ });
@@ -980,15 +969,7 @@
     };
 
     document.addEventListener("click", function (ev) {
-        const more = ev.target.closest && ev.target.closest("[data-more]");
-        if (more) {
-            ev.preventDefault();
-            const d = $("details.sitemenu");
-            // After this click has finished, or the menu's own outside-tap
-            // handler would close it again straight away.
-            if (d) setTimeout(() => { d.open = !d.open; }, 0);
-            return;
-        }
+        // The More button and its list are handled by the shared menu script.
         const a = ev.target.closest && ev.target.closest("[data-nav]");
         if (a) { ev.preventDefault(); const v = a.getAttribute("data-nav");
                  history.replaceState(null, "", "#" + v); show(v); return; }

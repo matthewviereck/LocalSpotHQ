@@ -27,8 +27,7 @@ sys.path.insert(0, PROJECT_ROOT)
 from pipeline.analytics import GA_SNIPPET
 from pipeline.brand import SITE_NAME, website
 from pipeline.geo import derive_tagline
-from pipeline.menu import hub_menu
-from pipeline.sections import area_point, kids_on, snow_day_on, weather_on
+from pipeline.sections import area_point, kids_on, snow_box_on, weather_on
 
 SITE_URL = 'https://www.localspothq.com/'
 REGION = 'Chester County'
@@ -56,7 +55,7 @@ def area_block(area_id):
         'name': config.get('name', area_id),
         'tagline': derive_tagline(events, config) or config.get('tagline', ''),
         'events': events,
-        'kids': kids_on(config), 'weather': weather_on(config), 'snow': snow_day_on(config),
+        'kids': kids_on(config), 'weather': weather_on(config), 'snow': snow_box_on(config),
         'point': area_point(config),
         'guides': [{'slug': g.get('slug', ''), 'title': g.get('title', '')} for g in guides if g.get('slug')],
     }
@@ -210,7 +209,6 @@ footer a {{ color: var(--ink-soft); }}
         <span class="brand-town">{_html.escape(REGION)}</span>
         <div class="topbar-actions">
             <a class="btn btn-sm" href="/submit.html">Submit</a>
-            {hub_menu()}
         </div>
     </div>
 </header>
