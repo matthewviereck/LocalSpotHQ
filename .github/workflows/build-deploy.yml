@@ -158,6 +158,12 @@ jobs:
           rsync -tz -e "$RSH" web/subscribe.php "$DEPLOY_USER@$HOST:$DOCROOT/subscribe.php"
           # The SMTP sender every script includes; credentials in ../.smtp.json
           rsync -tz -e "$RSH" web/mailer.php "$DEPLOY_USER@$HOST:$DOCROOT/mailer.php"
+          # "Submit an event": the page ships with every deploy so it cannot
+          # drift from the repo again (a hand-uploaded copy once posted to a
+          # folder that no longer exists, and every submission was lost).
+          # The script it posts to, /submit_event.php, is already on the
+          # server and is left as it is.
+          rsync -tz -e "$RSH" web/submit.html "$DEPLOY_USER@$HOST:$DOCROOT/submit.html"
 
           # "Promote this event": the Stripe webhook sits next to subscribe.php
           # (signing secret one level above the docroot) and rewrites the
@@ -174,7 +180,7 @@ jobs:
           # Hub page, rebuilt each run so its per-area counts stay honest, plus
           # the sitemap index and robots.txt that point crawlers at every area
           # sitemap. Individual files, no --delete: everything else at the
-          # docroot (images, .htaccess, submit.html) is managed by hand.
+          # docroot (images, .htaccess) is managed by hand.
           rsync -tz -e "$RSH" output/index.html "$DEPLOY_USER@$HOST:$DOCROOT/index.html"
           # The root page links /localspot.css (each area only ships its own copy)
           rsync -tz -e "$RSH" output/localspot.css "$DEPLOY_USER@$HOST:$DOCROOT/localspot.css"
