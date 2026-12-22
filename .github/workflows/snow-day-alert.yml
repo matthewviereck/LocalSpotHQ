@@ -1,0 +1,92 @@
+# The evening snow day run: refresh /<area>/snow-day/ and, on nights when a
+# district is at or above the alert line, email that area's alert list.
+#
+# snow_day.enabled turns the page on: this run then refreshes it each school
+# night. snow_day.alerts turns on the sign-up and the email: until an area sets
+# it, the sign-up endpoint and the send script never reach the server.
+#
+# The forecast and the email are made here in Python; the send happens on the
+# server (deploy/send_snow_alert.php) because the alert list never leaves it.
+# Same secrets as build-deploy.yml.
+
+name: Snow day alert
+
+on:
+  schedule:
+    - cron: '0 21 * * 0-4' # Sun to Thu 21:00 UTC = 4 PM EST. Actions cron often starts late.
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Log who would be mailed, send nothing'
+        type: boolean
+        default: false
+      test_to:
+        description: 'Send one copy per alerting area to this address only'
+        type: string
+        default: ''
+
+concurrency:
+  group: snow-day-alert
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build the pages and the alert file
+        id: build
+        run: |
+          python -m pipeline.snowday_alert snow_out | tee result.txt
+          echo "areas=$(sed -n 's/^areas=\([0-9]*\).*/\1/p' result.txt)" >> "$GITHUB_OUTPUT"
+          echo "lists=$(python -c "import json; print(len(json.load(open('snow_out/snow_alert.json'))['areas']))")" >> "$GITHUB_OUTPUT"
+
+      - name: Upload and send over SSH
+        if: steps.build.outputs.areas != '0' && steps.build.outputs.areas != ''
+        env:
+          SSH_KEY: ${{ secrets.HOSTINGER_SSH_KEY }}
+          HOST: ${{ secrets.HOSTINGER_HOST }}
+          DEPLOY_USER: ${{ secrets.HOSTINGER_USER }}
+          PORT: ${{ secrets.HOSTINGER_PORT }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          LISTS: ${{ steps.build.outputs.lists }}
+          TEST_TO: ${{ inputs.test_to }}
+        run: |
+          if [ -z "$SSH_KEY" ]; then
+            echo 'HOSTINGER_* secrets not set - nothing uploaded or sent.' | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -p "$PORT" "$HOST" > ~/.ssh/known_hosts 2>/dev/null
+          RSH="ssh -p $PORT -i $HOME/.ssh/deploy_key"
+          DOMAIN=domains/localspothq.com
+          DOCROOT=$DOMAIN/public_html
+
+          for dir in snow_out/*/; do
+            slug=$(basename "$dir")
+            $RSH "$DEPLOY_USER@$HOST" "mkdir -p ~/$DOCROOT/$slug/snow-day"
+            rsync -tz -e "$RSH" "$dir/snow-day/index.html" "$DEPLOY_USER@$HOST:$DOCROOT/$slug/snow-day/index.html"
+          done
+
+          # The sign-up endpoint and the send go to the server only once an
+          # area turns snow_day.alerts on; until then this run just refreshes pages.
+          if [ "$LISTS" = "0" ] || [ -z "$LISTS" ]; then
+            echo 'Pages refreshed. No area has alerts on, so nothing else was uploaded or sent.' | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          $RSH "$DEPLOY_USER@$HOST" "mkdir -p ~/$DOMAIN/scripts ~/$DOMAIN/logs"
+          rsync -tz -e "$RSH" web/snow_alert.php "$DEPLOY_USER@$HOST:$DOCROOT/snow_alert.php"
+          rsync -tz -e "$RSH" deploy/send_snow_alert.php snow_out/snow_alert.json "$DEPLOY_USER@$HOST:$DOMAIN/scripts/"
+
+          FLAGS=""
+          if [ "$DRY_RUN" = "true" ]; then FLAGS="$FLAGS --dry-run"; fi
+          if [ -n "$TEST_TO" ]; then FLAGS="$FLAGS --to=$TEST_TO"; fi
+          echo "### Snow day alert" >> "$GITHUB_STEP_SUMMARY"
+          $RSH "$DEPLOY_USER@$HOST" "php ~/$DOMAIN/scripts/send_snow_alert.php $FLAGS" | tee -a "$GITHUB_STEP_SUMMARY"

@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 
 from pipeline.brand import SITE_NAME, SITE_URL
 from pipeline.geo import derive_tagline
+from pipeline.clusters import cluster_label, cluster_line_html
 
 
 def _build_area_links(area_config):
@@ -179,10 +180,13 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
     if area_config:
         print("\n3. Substituting area placeholders...")
         meta = area_config.get('meta', {})
+        from pipeline import menu, sections
         build_timestamp = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
         structured_data = _build_structured_data(area_config, events)
         replacements = {
             '{{AREA_NAME}}': area_config.get('name', ''),
+            '{{AREA_LABEL}}': cluster_label(area_config),
+            '{{CLUSTER_LINE}}': cluster_line_html(area_config),
             '{{AREA_TAGLINE}}': derive_tagline(events, area_config),
             '{{META_TITLE}}': meta.get('title', ''),
             '{{META_DESCRIPTION}}': meta.get('description', ''),
@@ -194,6 +198,11 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
             '{{AREA_LINKS}}': _build_area_links(area_config),
             '{{GUIDES_LINK}}': _build_guides_link(guides),
             '{{CASE_LINK}}': _build_case_link(cases_file),
+            '{{SECTION_LINKS}}': sections.footer_links(area_config),
+            '{{NAV_ROW}}': menu.nav_row(area_config, guides=bool(guides)),
+            '{{NOW_TILES}}': sections.now_tiles(area_config),
+            '{{TAB_BAR}}': sections.tab_bar(area_config),
+            '{{MORE_LIST}}': menu.more_list(area_config, guides=bool(guides)),
         }
         for placeholder, value in replacements.items():
             if placeholder in html:

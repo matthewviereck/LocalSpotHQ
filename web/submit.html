@@ -294,12 +294,12 @@
             };
 
             // Send to PHP handler
-            fetch('/localspot/submit_event.php', {
+            fetch('/submit_event.php', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(data)
             })
-            .then(r => r.json())
+            .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
             .then(result => {
                 if (result.success) {
                     document.getElementById('form-content').classList.add('hidden');
@@ -311,12 +311,10 @@
                 }
             })
             .catch(() => {
-                // Fallback: save to localStorage and show success anyway
-                const submissions = JSON.parse(localStorage.getItem('localspot_submissions') || '[]');
-                submissions.push(data);
-                localStorage.setItem('localspot_submissions', JSON.stringify(submissions));
-                document.getElementById('form-content').classList.add('hidden');
-                document.getElementById('success-state').classList.remove('hidden');
+                // Never show the thank you screen unless the server saved it.
+                alert('Your event was not sent. Please try again in a minute, or email it to contact@localspothq.com');
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fa-solid fa-paper-plane mr-2"></i> Submit Event';
             });
         }
 

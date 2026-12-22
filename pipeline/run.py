@@ -29,7 +29,9 @@ from pipeline.guides import generate_guide_pages
 from pipeline.plans import generate_plan_pages
 from pipeline.cases import generate_case_pages
 from pipeline.camps import generate_camp_pages
+from pipeline.sections import generate_kids_page, generate_weather_page
 from pipeline.community import emit_community
+from pipeline.snowday import generate_snow_day_page
 
 
 def load_area_config(area_id):
@@ -204,8 +206,15 @@ def run_area(area_id):
     plan_slugs = generate_plan_pages(os.path.join(data_dir, static['plans']), output_dir, config)
     case_slugs = generate_case_pages(os.path.join(data_dir, 'cases.json'), output_dir, config)
     camps_live = generate_camp_pages(os.path.join(data_dir, 'camps.json'), output_dir, config)
+    # Off unless the area config sets snow_day.enabled; in the sitemap once on.
+    snow_day_live = generate_snow_day_page(output_dir, config)
+    # Weather and kids sections: off unless weather_page / kids_page say enabled.
+    weather_live = generate_weather_page(output_dir, config)
+    kids_live = generate_kids_page(formatted_output, os.path.join(data_dir, 'guides.json'),
+                                   output_dir, config, camps_live=camps_live)
     generate_area_sitemap(output_dir, config, event_slugs, guide_slugs, plan_slugs, case_slugs,
-                          camps_live=camps_live)
+                          camps_live=camps_live, snow_day_live=snow_day_live,
+                          weather_live=weather_live, kids_live=kids_live)
 
     # Step 9a: Every slug that was ever published but isn't in this build
     # gets a 301, a stub or a 410 (output/<area>/.htaccess + stub pages).
@@ -227,6 +236,10 @@ def run_area(area_id):
     # /promoted.json at run time (see pipeline/promote.py), never built.
     from pipeline.promote import generate_promote_page
     generate_promote_page(formatted_output, output_dir, config)
+
+    # Last: every page built above that has no menu yet gets the shared one.
+    from pipeline.menu import add_to_pages
+    add_to_pages(output_dir, config, camps=bool(camps_live))
 
     print(f"\n{'='*60}")
     print(f"DONE! Output: {final_output}")

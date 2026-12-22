@@ -325,7 +325,7 @@ class FeedConfig(unittest.TestCase):
             feed = s['options']['feed']
             for key in ('id', 'format', 'url', 'venue'):
                 self.assertIn(key, feed, feed.get('id'))
-            self.assertIn(feed['format'], ('ics', 'squarespace', 'elfsight', 'fooevents', 'wix'))
+            self.assertIn(feed['format'], ('ics', 'squarespace', 'elfsight', 'fooevents', 'wix', 'tribe'))
             self.assertIn(s['output_file'], cfg['merge_sources'], feed['id'])
             for pattern in (feed.get('exclude_title'), feed.get('require_location')):
                 if pattern:
@@ -334,3 +334,49 @@ class FeedConfig(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class TribeFormat(unittest.TestCase):
+    """The Events Calendar REST API (Perkiomen Valley Chamber)."""
+
+    def test_reads_pages_with_venue_and_local_time(self):
+        from scrapers.calendar_feeds import parse_tribe
+        pages = [{'events': [{
+            'title': 'Fasnacht Cooking Demonstration',
+            'start_date': '2027-02-13 11:00:00', 'end_date': '2027-02-13 14:00:00',
+            'all_day': False, 'url': 'https://pvc.example/e/1',
+            'venue': {'venue': "The Speaker's House", 'address': '151 W. Main Street',
+                      'city': 'Trappe', 'stateprovince': 'PA',
+                      'geo_lat': '40.1956', 'geo_lng': '-75.4681'},
+            'categories': [{'name': 'History'}],
+        }]}, {'events': [{'title': 'No date'}]}]
+        items = parse_tribe(pages)
+        self.assertEqual(len(items), 1)
+        it = items[0]
+        self.assertEqual((it['start'].hour, it['end'].hour), (11, 14))
+        self.assertEqual(it['location'], "The Speaker's House, 151 W. Main Street, Trappe, PA")
+        self.assertEqual(it['location_coords'], (40.1956, -75.4681))
+        self.assertEqual(it['categories'], ['History'])
+class JsonLdFormat(unittest.TestCase):
+    """schema.org Event JSON-LD in a page (Ardmore Music Hall via Tixr)."""
+
+    PAGE = ('<html><script type="application/ld+json">{"@graph": [{"@type": "Place"}]}</script>'
+            '<script type="application/ld+json">[{"@type": "Event", "name": "Bisco Sixer \\\\\'26",'
+            ' "url": "https://t.example/1", "startDate": "2026-12-27T01:00:00+00:00",'
+            ' "endDate": "2026-12-27T04:55:00+00:00",'
+            ' "location": {"@type": "Place", "name": "Ardmore Music Hall",'
+            ' "address": {"addressLocality": "Ardmore"}}},'
+            ' {"@type": "MusicEvent", "name": "Cancelled Show", "startDate": "2027-01-02",'
+            ' "eventStatus": "https://schema.org/EventCancelled"}]</script></html>')
+
+    def test_reads_events_in_eastern_time(self):
+        from scrapers.calendar_feeds import parse_jsonld
+        items = parse_jsonld(self.PAGE)
+        self.assertEqual(len(items), 2)
+        first = items[0]
+        self.assertEqual(first['title'], "Bisco Sixer '26")
+        # 01:00 UTC on Dec 27 is 8 PM Eastern on Dec 26
+        self.assertEqual((first['start'].day, first['start'].hour), (26, 20))
+        self.assertEqual(first['location'], 'Ardmore Music Hall, Ardmore')
+        self.assertTrue(items[1]['all_day'])
+        self.assertEqual(items[1]['status'], 'CANCELLED')

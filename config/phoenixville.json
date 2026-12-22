@@ -3,8 +3,23 @@
   "name": "Phoenixville",
   "slug": "phoenixville",
   "facebook_page": "https://www.facebook.com/LocalSpotPhoenixville",
+  "weather_page": {"enabled": true},
+  "kids_page": {"enabled": true},
+  "snow_day": {
+    "enabled": true,
+    "alerts": false,
+    "alert_threshold": 30,
+    "no_school_ranges": [["2026-12-24", "2027-01-01"]],
+    "districts": [
+      {"name": "Phoenixville Area", "lat": 40.1304, "lng": -75.5149, "towns": ["Phoenixville", "Kimberton", "Valley Forge"], "adjust": 0},
+      {"name": "Spring-Ford Area", "lat": 40.1843, "lng": -75.5382, "towns": ["Royersford", "Spring City", "Limerick", "Oaks", "Mont Clare"], "adjust": 0},
+      {"name": "Perkiomen Valley", "lat": 40.1859, "lng": -75.4527, "towns": ["Collegeville", "Trappe", "Skippack"], "adjust": 0},
+      {"name": "Pottstown", "lat": 40.2454, "lng": -75.6496, "towns": ["Pottstown"], "adjust": 0}
+    ]
+  },
   "tagline": "Phoenixville \u2022 Oaks \u2022 Collegeville \u2022 Spring City \u2022 Pottstown",
   "region": "Schuylkill Valley",
+  "cluster": {"label": "Phoenixville area", "towns": ["Phoenixville", "Collegeville", "Royersford", "Oaks"]},
   "geo": {
     "radius_miles": 6,
     "tagline_towns": 5
@@ -161,6 +176,69 @@
         "category": "Kids & Family",
         "may_be_empty": true
       }}
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_troubles_end.json",
+      "options": {"feed": {
+        "id": "troubles_end",
+        "format": "squarespace",
+        "url": "https://www.troublesendbrewing.com/calendar",
+        "link": "https://www.troublesendbrewing.com/live-music-calendar",
+        "venue": {"name": "Troubles' End Brewing, Collegeville", "lat": 40.1856, "lng": -75.4524},
+        "category": "Live Music",
+        "vibes": ["Live Music", "Brewery"],
+        "may_be_empty": true
+      }}
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_royersford_library.json",
+      "options": {"feed": {
+        "id": "royersford_library",
+        "format": "ics",
+        "url": "https://mnl.libcal.com/ical_subscribe.php?src=p&cid=20533",
+        "link": "https://mnl.libcal.com/calendar?cid=20533",
+        "venue": {"name": "Royersford Free Public Library, Royersford", "lat": 40.183, "lng": -75.537},
+        "exclude_categories": ["Library Closed", "Virtual"],
+        "exclude_title": "private event|closed|closing|\\besl\\b|appointment|tutor|one[- ]on[- ]one|office hours|board meeting|\\bvirtual\\b|donations",
+        "max_repeats": 2,
+        "category_map": {"preschool|school age|family|children|kids|teen": "Kids & Family"},
+        "vibes": ["Library", "Free"]
+      }}
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_evansburg_vineyards.json",
+      "options": {"feed": {
+        "id": "evansburg_vineyards",
+        "format": "ics",
+        "url": "https://evansburgvineyards.com/events/?ical=1",
+        "link": "https://evansburgvineyards.com/events/",
+        "venue": {"name": "Evansburg Vineyards, Collegeville", "lat": 40.187, "lng": -75.395},
+        "exclude_title": "closed for|private",
+        "max_repeats": 3,
+        "vibes": ["Winery"],
+        "may_be_empty": true
+      }}
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_perkiomen_valley_chamber.json",
+      "options": {"feed": {
+        "id": "perkiomen_valley_chamber",
+        "format": "tribe",
+        "url": "https://www.perkiomenvalleychamber.org",
+        "link": "https://www.perkiomenvalleychamber.org/events/",
+        "venue": {"name": "Collegeville", "lat": 40.1859, "lng": -75.4527},
+        "exclude_title": "networking|happy hour|young professionals|ribbon cutting|board meeting|luncheon|mixer|webinar|business|sex ed",
+        "max_repeats": 2,
+        "may_be_empty": true
+      }}
     }
   ],
   "recurring_events": {
@@ -184,6 +262,10 @@
     "scraped/feed_water_tower_live.json",
     "scraped/feed_souljoels.json",
     "scraped/feed_barn_yard.json",
+    "scraped/feed_troubles_end.json",
+    "scraped/feed_royersford_library.json",
+    "scraped/feed_evansburg_vineyards.json",
+    "scraped/feed_perkiomen_valley_chamber.json",
     "scraped/discovered_events.json",
     "recurring_events.json"
   ],

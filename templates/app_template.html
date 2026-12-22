@@ -59,7 +59,7 @@
     <style>
         /* ---- app shell (only what the design system doesn't cover) ---- */
         body { padding-bottom: 68px; }
-        @media (min-width: 720px) { body { padding-bottom: 0; } }
+        @media (min-width: 900px) { body { padding-bottom: 0; } }
 
         .topbar {
             position: sticky; top: 0; z-index: 40;
@@ -89,12 +89,13 @@
         }
         .topbar-actions { margin-left: auto; display: flex; gap: 8px; align-items: center; }
 
-        /* desktop nav */
+        /* One menu per screen: this row from 900px up, the bottom bar below. */
         .navdesk { display: none; gap: 2px; margin-left: 18px; }
-        @media (min-width: 720px) { .navdesk { display: flex; } }
+        @media (min-width: 900px) { .navdesk { display: flex; } }
+        @media (max-width: 899px) { .topbar-actions > .btn { display: none; } }
         .navdesk a {
             font-family: var(--display); font-size: 14px; font-weight: 600;
-            padding: 7px 12px; border-radius: var(--radius);
+            padding: 7px 10px; border-radius: var(--radius);
             text-decoration: none; color: var(--ink-soft);
         }
         .navdesk a:hover { background: var(--surface-sunk); color: var(--ink); }
@@ -108,21 +109,41 @@
             border-top: 1px solid var(--rule);
             padding-bottom: env(safe-area-inset-bottom, 0);
         }
-        @media (min-width: 720px) { .tabbar { display: none; } }
+        @media (min-width: 900px) { .tabbar { display: none; } }
         .tabbar a {
-            display: flex; flex-direction: column; align-items: center; gap: 3px;
-            padding: 9px 2px 7px;
+            padding: 15px 2px 13px; text-align: center;
             text-decoration: none; color: var(--ink-faint);
-            font-family: var(--display); font-size: 10.5px; font-weight: 600;
-            letter-spacing: .02em;
+            font-family: var(--display); font-size: 13px; font-weight: 600;
+            border-top: 3px solid transparent; margin-top: -1px;
         }
-        .tabbar a[aria-current="page"] { color: var(--ink); }
-        .tabbar a[aria-current="page"] .tb-dot { background: var(--now); }
-        .tb-dot {
-            width: 5px; height: 5px; border-radius: 50%;
-            background: transparent; margin-bottom: 1px;
+        .tabbar a[aria-current="page"], .tabbar a[aria-expanded="true"] { color: var(--ink); border-top-color: var(--now); }
+
+        /* home page: weather, and the snow day chance when school is in session */
+        .nowtiles { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+        .nowtile {
+            flex: 1 1 250px; min-width: 0; border-radius: var(--radius); padding: 11px 13px;
+            background: var(--surface-sunk); text-decoration: none; color: var(--ink);
         }
-        .tb-ico { font-size: 17px; line-height: 1; }
+        .nowtile b { display: block; font-family: var(--display); font-size: 17px; font-weight: 600; line-height: 1.25; }
+        .nowtile span { font-size: 12.5px; color: var(--ink-soft); }
+        .nowtile-snow { background: #e9f6ee; flex-basis: 150px; }
+        /* A long time ("10:00 AM or 1:00 PM") gets its own line above the
+           title instead of breaking into three in the narrow time column. */
+        .row.row-longtime { flex-wrap: wrap; row-gap: 3px; }
+        .row.row-longtime .row-time { flex: 0 0 100%; white-space: nowrap; }
+        .hubchips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; }
+        .hubchips:empty { display: none; }
+        .hubchips a {
+            border: 1px solid var(--rule); border-radius: 999px; padding: 8px 13px;
+            font-family: var(--display); font-size: 13px; font-weight: 600;
+            text-decoration: none; color: var(--ink); background: var(--chrome);
+        }
+        .hubactions { display: grid; gap: 8px; margin-top: 12px; }
+        .hubactions .btn { text-align: center; justify-content: center; }
+        .hubnews { display: block; padding: 11px 0; border-bottom: 1px solid var(--rule);
+            font-family: var(--display); font-size: 15.5px; font-weight: 600; line-height: 1.3;
+            color: var(--ink); text-decoration: none; }
+        .hubnews:last-child { border-bottom: 0; }
 
         main { padding: 20px 0 40px; }
         .view { display: none; }
@@ -136,8 +157,6 @@
             letter-spacing: .12em; text-transform: uppercase;
             color: var(--now); margin: 0 0 6px;
         }
-        .wx { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; font-size: 13.5px; color: var(--ink-soft); }
-        .wx b { font-family: var(--display); }
 
         /* search + filters (events view) */
         .searchbar {
@@ -201,13 +220,9 @@
     <header class="topbar">
         <div class="topbar-in">
             <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>LocalSpot</a>
-            <span class="brand-town">{{AREA_NAME}}</span>
+            <span class="brand-town">{{AREA_LABEL}}</span>
             <nav class="navdesk" aria-label="Sections">
-                <a href="#today"     data-nav="today">Today</a>
-                <a href="#events"    data-nav="events">Events</a>
-                <a href="#news"      data-nav="news">News</a>
-                <a href="#do"        data-nav="do">Explore</a>
-                <a href="#community" data-nav="community">Community</a>
+                {{NAV_ROW}}
             </nav>
             <div class="topbar-actions">
                 <a class="btn btn-sm" href="../submit.html">Submit</a>
@@ -218,31 +233,60 @@
     <main class="wrap-wide">
 
         <!-- ============ TODAY ============ -->
-        <section id="view-today" class="view active" aria-label="Today">
+        <section id="view-today" class="view active" aria-label="Home">
             <div class="masthead">
                 <p class="dateline" id="today-dateline">&nbsp;</p>
-                <h1>What&rsquo;s on in {{AREA_NAME}}</h1>
-                <p class="meta"><a href="this-weekend/">Things to do in {{AREA_NAME}} this weekend &rarr;</a></p>
-                <div class="wx" id="wx"></div>
+                <h1>What&rsquo;s on near {{AREA_NAME}}</h1>
+                {{CLUSTER_LINE}}
+                {{NOW_TILES}}
             </div>
 
             <div class="stack stack-lg">
                 <div id="today-marquee"></div>
 
+                <section id="hub-weekend" hidden>
+                    <div class="section-head">
+                        <h2>This weekend</h2>
+                        <a class="more" href="this-weekend/" id="hub-weekend-all">All</a>
+                    </div>
+                    <div id="hub-weekend-list"></div>
+                </section>
+
+                <section id="hub-kids" hidden>
+                    <div class="section-head">
+                        <h2>Kids and school</h2>
+                        <a class="more" href="kids/">All</a>
+                    </div>
+                    <div id="hub-kids-list"></div>
+                    <p class="hubchips" id="hub-kids-chips"></p>
+                </section>
+
                 <section>
                     <div class="section-head">
-                        <h2>Latest news</h2>
-                        <a class="more" href="#news" data-nav="news">All news</a>
+                        <h2>News</h2>
+                        <a class="more" href="#news" data-nav="news">All</a>
                     </div>
                     <div id="today-news"></div>
                 </section>
 
                 <section>
                     <div class="section-head">
-                        <h2>Coming up</h2>
-                        <a class="more" href="#events" data-nav="events">All events</a>
+                        <h2>Places and guides</h2>
+                        <a class="more" href="#do" data-nav="do">All</a>
                     </div>
-                    <div id="today-upcoming"></div>
+                    <p class="hubchips" id="hub-places"></p>
+                </section>
+
+                <section>
+                    <div class="section-head">
+                        <h2>Community board</h2>
+                        <a class="more" href="#community" data-nav="community">All</a>
+                    </div>
+                    <div id="today-community"></div>
+                    <div class="hubactions">
+                        <a class="btn btn-now" href="community.php#post">Post to the board</a>
+                        <a class="btn" href="../submit.html">Submit an event</a>
+                    </div>
                 </section>
 
                 <section id="today-signup">
@@ -257,14 +301,6 @@
                 <section>
                     <div class="section-head"><h2>Good to know</h2></div>
                     <dl class="facts" id="today-facts"></dl>
-                </section>
-
-                <section>
-                    <div class="section-head">
-                        <h2>From the board</h2>
-                        <a class="more" href="#community" data-nav="community">Community</a>
-                    </div>
-                    <div id="today-community"></div>
                 </section>
 
                 <section id="today-factcard"></section>
@@ -301,10 +337,10 @@
         </section>
 
         <!-- ============ DO ============ -->
-        <section id="view-do" class="view" aria-label="Explore">
+        <section id="view-do" class="view" aria-label="Places">
             <div class="masthead">
                 <p class="dateline">Any day of the week</p>
-                <h1>Things to do</h1>
+                <h1>Places</h1>
                 <p class="lede">Places, trails and ready-made plans that don&rsquo;t depend on the calendar.</p>
             </div>
 
@@ -333,7 +369,7 @@
         </section>
 
         <!-- ============ COMMUNITY ============ -->
-        <section id="view-community" class="view" aria-label="Community">
+        <section id="view-community" class="view" aria-label="Board">
             <div class="masthead">
                 <p class="dateline">Neighbours talking</p>
                 <h1>Community board</h1>
@@ -353,8 +389,9 @@
             {{GUIDES_LINK}}
             <a href="this-weekend/">This weekend</a>
             {{CASE_LINK}}
+            {{SECTION_LINKS}}
             <a href="events.ics">Calendar feed</a>
-            <a href="community.php">Community</a>
+            <a href="community.php">Board</a>
             <a href="../submit.html">Submit an event</a>
             <a href="promote/">Promote an event</a>
         </div>
@@ -366,12 +403,9 @@
     </footer>
 
     <nav class="tabbar" aria-label="Sections">
-        <a href="#today"     data-nav="today"><span class="tb-dot"></span><span class="tb-ico">&#9788;</span>Today</a>
-        <a href="#events"    data-nav="events"><span class="tb-dot"></span><span class="tb-ico">&#9635;</span>Events</a>
-        <a href="#news"      data-nav="news"><span class="tb-dot"></span><span class="tb-ico">&#9636;</span>News</a>
-        <a href="#do"        data-nav="do"><span class="tb-dot"></span><span class="tb-ico">&#9906;</span>Explore</a>
-        <a href="#community" data-nav="community"><span class="tb-dot"></span><span class="tb-ico">&#9788;</span>Talk</a>
+        {{TAB_BAR}}
     </nav>
+    {{MORE_LIST}}
 </div>
 
 <script>
@@ -392,6 +426,7 @@
     "use strict";
 
     const AREA = "{{AREA_NAME}}";
+    const HAS_KIDS = !!document.querySelector('.tabbar a[href="kids/"]');
     const $  = (s, r) => (r || document).querySelector(s);
     const $$ = (s, r) => Array.prototype.slice.call((r || document).querySelectorAll(s));
     const esc = s => String(s == null ? "" : s)
@@ -428,8 +463,9 @@
 
     function eventRow(e, opts) {
         opts = opts || {};
-        return '<a class="row" href="' + eventHref(e) + '">'
-             + '<span class="row-time">' + (opts.showDate ? esc(e.date || "") : timeLabel(e)) + '</span>'
+        const when = opts.showDate ? esc(e.date || "") : timeLabel(e);
+        return '<a class="row' + (when.length > 9 ? ' row-longtime' : '') + '" href="' + eventHref(e) + '">'
+             + '<span class="row-time">' + when + '</span>'
              + '<span class="row-body">'
              +   '<span class="row-title">' + esc(e.title) + '</span>'
              +   '<span class="row-meta">' + (e.promoted ? '<span class="chip chip-promo">Promoted</span> ' : '') + placeLabel(e) + '</span>'
@@ -468,7 +504,7 @@
         else                      { heading = "Happening today";      list = [];
                                     note = "Nothing listed today. Check back — new events land daily."; }
 
-        const SHOWN = 6;
+        const SHOWN = 3;
         const m = $("#today-marquee");
         if (m) {
             const overflow = list.length - SHOWN;
@@ -480,34 +516,89 @@
                       + '</div>'
                       + (overflow > 0
                           ? '<p style="margin:12px 0 0;"><a class="more" href="#events" data-nav="events">'
-                            + '+' + overflow + ' more today &rarr;</a></p>'
+                            + 'All ' + list.length + ' &rarr;</a></p>'
                           : "")
                     : '<p class="meta" style="margin-top:8px;">' + esc(note) + '</p>')
                 + '</div>';
         }
 
-        // news
+        // news: headlines only here; the News view has the summaries
         const tn = $("#today-news");
         if (tn) {
             tn.innerHTML = newsData.length
-                ? newsData.slice(0, 3).map(newsItem).join("")
-                : emptyState("No news yet this week", "Check back — the feed refreshes daily.");
+                ? newsData.slice(0, 3).map(n => '<a class="hubnews" href="' + (n.link ? esc(n.link) : "#news") + '"'
+                    + (n.link ? ' target="_blank" rel="noopener"' : ' data-nav="news"') + '>' + esc(n.title) + '</a>').join("")
+                : emptyState("No news yet this week", "Check back, the feed refreshes daily.");
         }
 
-        // coming up (next 5 dated events beyond today)
-        const upcoming = promotedFirst(eventsData
-            .filter(e => dated(e) && e.date_category !== "today"))
-            .slice(0, 5);
-        const tu = $("#today-upcoming");
-        if (tu) {
-            tu.innerHTML = upcoming.length
-                ? '<div class="card card-pad">' + upcoming.map(e => eventRow(e, { showDate: true })).join("") + '</div>'
-                : emptyState("Nothing scheduled", "");
-        }
-
+        renderWeekend(list);
+        renderKids();
+        renderPlaces();
         renderFacts();
         renderFactCard();
         renderCommunityPreview();
+    }
+
+    // Friday to Sunday of this week; from Monday to Thursday that is the
+    // weekend ahead, on the weekend itself it is what is left of it.
+    function weekendBounds() {
+        const d = new Date(); d.setHours(0, 0, 0, 0);
+        const dow = d.getDay();                              // 0 Sunday
+        const start = new Date(d), end = new Date(d);
+        if (dow === 0) { /* Sunday: today only */ }
+        else if (dow >= 5) end.setDate(d.getDate() + (7 - dow));
+        else { start.setDate(d.getDate() + (5 - dow)); end.setDate(d.getDate() + (7 - dow)); }
+        end.setHours(23, 59, 59, 0);
+        return [start.getTime() / 1000, end.getTime() / 1000];
+    }
+
+    // Up to three weekend picks that are not already in the Today block.
+    function renderWeekend(shownToday) {
+        const wrap = $("#hub-weekend"), el = $("#hub-weekend-list");
+        if (!wrap || !el) return;
+        // On Sunday the weekend that is left is today, already shown above.
+        if (new Date().getDay() === 0) { wrap.hidden = true; return; }
+        const b = weekendBounds();
+        const skip = {};
+        (shownToday || []).slice(0, 3).forEach(e => { skip[e.slug || e.title] = true; });
+        const all = eventsData.filter(e => dated(e) && !e.ongoing && e._sort_date >= b[0] && e._sort_date <= b[1]);
+        const picks = promotedFirst(all.filter(e => !skip[e.slug || e.title])).slice(0, 3);
+        wrap.hidden = !picks.length;
+        if (!picks.length) return;
+        el.innerHTML = '<div class="card card-pad">' + picks.map(e => eventRow(e, { showDate: true })).join("") + '</div>';
+        const more = $("#hub-weekend-all");
+        if (more) more.innerHTML = "All " + all.length + " &rarr;";
+    }
+
+    // Same words the kids page is built from (pipeline/sections.py).
+    const KID_WORDS = /\b(kids|child(ren)?('s)?|famil(y|ies)|toddlers?|tots?|preschool(ers)?|story ?times?|santa|teens?|tweens?|youth|puppets?|egg hunt|trick or treat|all ages|scouts?|lego|magic show)\b/i;
+
+    function renderKids() {
+        const wrap = $("#hub-kids"), el = $("#hub-kids-list");
+        if (!wrap || !el || !HAS_KIDS) return;
+        const seen = {};
+        const picks = eventsData.filter(e => {
+            if (!dated(e) || !KID_WORDS.test((e.title || "") + " " + (e.type || ""))) return false;
+            const k = e.slug || e.title;
+            if (seen[k]) return false;
+            seen[k] = true; return true;
+        }).slice(0, 3);
+        wrap.hidden = false;
+        el.innerHTML = picks.length
+            ? '<div class="card card-pad">' + picks.map(e => eventRow(e, { showDate: true })).join("") + '</div>'
+            : emptyState("Nothing for kids listed yet", "New events land every morning.");
+    }
+
+    function renderPlaces() {
+        const el = $("#hub-places");
+        if (!el) return;
+        const chips = guidesData.slice(0, 3).map(g =>
+            // The part before the colon is the name; the rest is a subtitle.
+            '<a href="guides/' + esc(g.slug) + '/">' + esc(String(g.title || "").split(":")[0]) + '</a>');
+        if (diningData.length)  chips.push('<a href="#do" data-nav="do">Eating and drinking</a>');
+        if (outingsData.length) chips.push('<a href="#do" data-nav="do">Outdoors</a>');
+        if (plansData.length)   chips.push('<a href="plans/">Plans</a>');
+        el.innerHTML = chips.join("");
     }
 
     function renderFacts() {
@@ -761,18 +852,15 @@
     /* ---------- WEATHER (Open-Meteo, keyless; decorative) ---------- */
 
     function loadWeather() {
-        const el = $("#wx");
+        const el = $("#now-wx");
         if (!el) return;
-        // Unicode escapes rather than literal emoji: this file is rewritten by
-        // the injector and round-tripped through several tools, and literal
-        // astral-plane characters have been corrupted that way before.
-        const icon = c => c <= 1  ? "☀️"   // clear
-                        : c <= 3  ? "⛅"         // partly cloudy
-                        : c <= 48 ? "☁️"   // cloud / fog
-                        : c <= 67 ? "☔"         // rain
-                        : c <= 77 ? "❄️"   // snow
-                        : c <= 82 ? "☔"         // showers
-                        :           "⛈️";  // storm
+        const word = c => c <= 1  ? "Clear"
+                        : c <= 3  ? "Partly cloudy"
+                        : c <= 48 ? "Cloudy"
+                        : c <= 67 ? "Rain"
+                        : c <= 77 ? "Snow"
+                        : c <= 82 ? "Showers"
+                        :           "Storms";
         fetch("https://geocoding-api.open-meteo.com/v1/search?name="
             + encodeURIComponent(AREA) + "&count=1&countryCode=US")
             .then(r => r.json())
@@ -782,25 +870,36 @@
                 return fetch("https://api.open-meteo.com/v1/forecast?latitude=" + spot.latitude
                     + "&longitude=" + spot.longitude
                     + "&daily=weathercode,temperature_2m_max,temperature_2m_min"
-                    + "&temperature_unit=fahrenheit&timezone=auto&forecast_days=4").then(r => r.json());
+                    + "&temperature_unit=fahrenheit&timezone=auto&forecast_days=2").then(r => r.json());
             })
             .then(wx => {
-                if (!wx || !wx.daily) return;
-                const days = wx.daily.time.map((t, i) => ({
-                    d: new Date(t + "T12:00:00"),
-                    code: wx.daily.weathercode[i],
-                    hi: Math.round(wx.daily.temperature_2m_max[i]),
-                    lo: Math.round(wx.daily.temperature_2m_min[i])
-                }));
-                if (!days.length) return;
-                const t = days[0];
-                el.innerHTML = "<b>" + icon(t.code) + " " + t.hi + "&deg;</b>"
-                    + '<span class="meta">low ' + t.lo + "&deg;</span>"
-                    + days.slice(1).map(x => '<span class="meta">'
-                        + x.d.toLocaleDateString("en-US", { weekday: "short" }) + " "
-                        + icon(x.code) + " " + x.hi + "&deg;</span>").join("");
+                if (!wx || !wx.daily || !wx.daily.time.length) return;
+                const hi = i => Math.round(wx.daily.temperature_2m_max[i]);
+                let line = "Today " + hi(0) + "°, tonight " + Math.round(wx.daily.temperature_2m_min[0]) + "°";
+                if (wx.daily.time.length > 1) line += ", tomorrow " + hi(1) + "°";
+                const sky = word(wx.daily.weathercode[0]);
+                el.innerHTML = "<b>" + esc(line) + "</b><span>" + esc(sky) + " today · Full forecast</span>";
+                el.hidden = false;
             })
-            .catch(() => { /* decoration only */ });
+            .catch(() => { /* the tile keeps its plain label */ });
+    }
+
+    // Read from a hidden tag in the snow day page itself (the server refuses
+    // .json files), so the tile is as fresh as that page, evening run included.
+    function loadSnowDay() {
+        const el = $("#now-snow");
+        if (!el) return;
+        fetch("snow-day/", { cache: "no-store" })
+            .then(r => r.ok ? r.text() : "")
+            .then(page => {
+                const m = /id="snow-summary" data-pct="(\d+)" data-day="(\w*)"/.exec(page);
+                if (!m) return;
+                const j = { pct: Number(m[1]), day: m[2] };
+                el.innerHTML = "<b>" + j.pct + "%</b><span>Snow day chance " + esc(j.day || "") + "</span>";
+                const chips = $("#hub-kids-chips");
+                if (chips) chips.innerHTML = '<a href="snow-day/">Snow day chance ' + j.pct + '%</a>';
+            })
+            .catch(() => {});
     }
 
     /* ---------- PROMOTED PINS + SIGNUP ---------- */
@@ -858,7 +957,10 @@
         renderToday();
         openFromHash();
         loadWeather();
+        loadSnowDay();
         bindSignup();
+        // The front page sends a returning visitor straight back here.
+        try { localStorage.setItem("ls_town", AREA_SLUG); } catch (e) {}
         loadPromoted().then(n => {
             if (!n) return;
             renderToday();
@@ -867,6 +969,7 @@
     };
 
     document.addEventListener("click", function (ev) {
+        // The More button and its list are handled by the shared menu script.
         const a = ev.target.closest && ev.target.closest("[data-nav]");
         if (a) { ev.preventDefault(); const v = a.getAttribute("data-nav");
                  history.replaceState(null, "", "#" + v); show(v); return; }

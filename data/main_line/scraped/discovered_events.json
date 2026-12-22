@@ -1,0 +1,2640 @@
+[
+  {
+    "id": "discovered_craftforms_20270102",
+    "type": "event",
+    "title": "CraftForms 2026: 31st International Juried Exhibition of Contemporary Fine Craft",
+    "venue_info": {
+      "name": "Wayne Art Center, Wayne",
+      "location": {
+        "lat": 40.0468,
+        "lng": -75.3905
+      }
+    },
+    "raw_date_string": "Jan 2 - 23, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Gallery"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://wayneart.org/exhibitions/craftforms-2026-31st-international-juried-exhibition-of-contemporary-fine-craft"
+  },
+  {
+    "id": "discovered_made_in_philadelphia_20270102",
+    "type": "event",
+    "title": "Made in Philadelphia: A Celebration of Contemporary Craft",
+    "venue_info": {
+      "name": "Wayne Art Center, Wayne",
+      "location": {
+        "lat": 40.0468,
+        "lng": -75.3905
+      }
+    },
+    "raw_date_string": "Jan 2 - 23, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Gallery"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://wayneart.org/exhibitions/made-in-philadelphia-a-celebration-of-contemporary-craft"
+  },
+  {
+    "id": "discovered_attraction_to_abstraction_20270102",
+    "type": "event",
+    "title": "Attraction to Abstraction 2026",
+    "venue_info": {
+      "name": "Wayne Art Center, Wayne",
+      "location": {
+        "lat": 40.0468,
+        "lng": -75.3905
+      }
+    },
+    "raw_date_string": "Jan 2 - 23, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Gallery"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://wayneart.org/exhibitions/attraction-to-abstraction-2026"
+  },
+  {
+    "id": "discovered_wac_provencal_evening_20270114",
+    "type": "event",
+    "title": "French Provencal Culinary Evening with Chef Patrick & Nina Gauthron",
+    "venue_info": {
+      "name": "Wayne Art Center, Wayne",
+      "location": {
+        "lat": 40.0468,
+        "lng": -75.3905
+      }
+    },
+    "raw_date_string": "Jan 14, 2027",
+    "attributes": {
+      "category": "Food & Drink",
+      "vibes": [
+        "Indoor",
+        "Ticketed"
+      ],
+      "price": "$165 members / $190 non-members",
+      "time": "6:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://wayneart.org/events/2182/patron-french-provenal-culinary-evening-with-chef-patrick-nina-gauthron-and-sommelier-michael-walsh"
+  },
+  {
+    "id": "discovered_rml_1776_film_20261229",
+    "type": "event",
+    "title": "250th Birthday Film Screening: 1776 The Musical (1972)",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0436,
+        "lng": -75.3889
+      }
+    },
+    "raw_date_string": "Dec 29, 2026",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Film"
+      ],
+      "time": "6:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18058763"
+  },
+  {
+    "id": "discovered_rml_clayton_platt_20270105",
+    "type": "event",
+    "title": "Author Talk: Clayton Platt, Magic in the Moment",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0436,
+        "lng": -75.3889
+      }
+    },
+    "raw_date_string": "Jan 5, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Talk"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18227285"
+  },
+  {
+    "id": "discovered_rml_eac_lecture_20270113",
+    "type": "event",
+    "title": "Radnor EAC Lecture: Emerging Diseases Due to Climate Change",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0436,
+        "lng": -75.3889
+      }
+    },
+    "raw_date_string": "Jan 13, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Talk"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18287387"
+  },
+  {
+    "id": "discovered_rml_delco_movie_20270115",
+    "type": "event",
+    "title": "DELCO: The Movie (2025) with Director Chris Pierdomenico",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0436,
+        "lng": -75.3889
+      }
+    },
+    "raw_date_string": "Jan 15, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Film"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18207699"
+  },
+  {
+    "id": "discovered_rml_benedett_20270127",
+    "type": "event",
+    "title": "Author Talk: Barbara J. Benedett, A Practical Philanthropist",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0436,
+        "lng": -75.3889
+      }
+    },
+    "raw_date_string": "Jan 27, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Talk"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18238695"
+  },
+  {
+    "id": "discovered_tpl_family_escape_room_20261230",
+    "type": "event",
+    "title": "Family Escape Room",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.056,
+        "lng": -75.403
+      }
+    },
+    "raw_date_string": "Dec 30, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Registration"
+      ],
+      "time": "1:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18047715"
+  },
+  {
+    "id": "discovered_tpl_camerata_20270116",
+    "type": "event",
+    "title": "Camerata Philadelphia Concert",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.056,
+        "lng": -75.403
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Classical"
+      ],
+      "price": "Free (donations suggested)",
+      "time": "4:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18207698"
+  },
+  {
+    "id": "discovered_tpl_bridging_blocks_20270120",
+    "type": "event",
+    "title": "Bridging Blocks / WHYY: Can One Age Gracefully in Chester County?",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.056,
+        "lng": -75.403
+      }
+    },
+    "raw_date_string": "Jan 20, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Talk"
+      ],
+      "time": "12:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18207459"
+  },
+  {
+    "id": "discovered_etl_solar_talk_20270113",
+    "type": "event",
+    "title": "Got Sun? Let's Talk Solar!",
+    "venue_info": {
+      "name": "Easttown Library, Berwyn",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.4389
+      }
+    },
+    "raw_date_string": "Jan 13, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Talk"
+      ],
+      "time": "6:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18243141"
+  },
+  {
+    "id": "discovered_etl_book_sale_20270109",
+    "type": "event",
+    "title": "Friends of Easttown Library Monthly Book Sale",
+    "venue_info": {
+      "name": "Easttown Library, Berwyn",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.4389
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Indoor",
+        "Bargains"
+      ],
+      "time": "10:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/17602807"
+  },
+  {
+    "id": "discovered_mluc_hiroya_tsukamoto_20270109",
+    "type": "event",
+    "title": "A Journey Through Strings and Stories with Hiroya Tsukamoto",
+    "venue_info": {
+      "name": "Main Line Unitarian Church, Devon",
+      "location": {
+        "lat": 40.0335,
+        "lng": -75.418
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Indoor",
+        "Acoustic"
+      ],
+      "price": "$25",
+      "time": "7:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mluc.org/event/a-journey-through-strings-and-stories-with-hiroya-tsukamoto-2027/"
+  },
+  {
+    "id": "discovered_mluc_jazz_sanctuary_20270127",
+    "type": "event",
+    "title": "Jazz Sanctuary: Jazz & Joe",
+    "venue_info": {
+      "name": "Main Line Unitarian Church, Devon",
+      "location": {
+        "lat": 40.0335,
+        "lng": -75.418
+      }
+    },
+    "raw_date_string": "Jan 27, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Jazz"
+      ],
+      "price": "Free",
+      "time": "7:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mluc.org/event/jazz-sanctuary-jazz-joe-3/2027-01-27/"
+  },
+  {
+    "id": "discovered_mluc_beethoven_lumos_20270129",
+    "type": "event",
+    "title": "A Beethoven Candlelit Experience, Presented by Lumos",
+    "venue_info": {
+      "name": "Main Line Unitarian Church, Devon",
+      "location": {
+        "lat": 40.0335,
+        "lng": -75.418
+      }
+    },
+    "raw_date_string": "Jan 29, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Indoor",
+        "Classical",
+        "Candlelight"
+      ],
+      "price": "$30 - $75",
+      "time": "6:00 PM and 8:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mluc.org/event/a-beethoven-candlelit-experience-presented-by-lumos/"
+  },
+  {
+    "id": "discovered_eu_playwriting_readings_20270130",
+    "type": "event",
+    "title": "EU Playwriting Festival: Staged Readings",
+    "venue_info": {
+      "name": "McInnis Theatre, Eastern University, St. Davids",
+      "location": {
+        "lat": 40.0505,
+        "lng": -75.368
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Indoor",
+        "New Plays"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eastern.edu/events/eu-playwriting-festival"
+  },
+  {
+    "id": "discovered_nova_mbb_providence_20261222",
+    "type": "event",
+    "title": "Villanova Men's Basketball vs. Providence",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Dec 22, 2026",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "6:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_nova_wbb_uconn_20261223",
+    "type": "event",
+    "title": "Villanova Women's Basketball vs. UConn (Christmas Game)",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Dec 23, 2026",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "1:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_bmfi_looney_tunes_20261226",
+    "type": "event",
+    "title": "Looney Tunes Showcase (BMFI Family Saturday Matinee)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.0228,
+        "lng": -75.3186
+      }
+    },
+    "raw_date_string": "Dec 26, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Indoor",
+        "Family"
+      ],
+      "price": "$5-$6",
+      "time": "11:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/looney-tunes-showcase-3/"
+  },
+  {
+    "id": "discovered_nova_mbb_fdu_20261229",
+    "type": "event",
+    "title": "Villanova Men's Basketball vs. FDU",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Dec 29, 2026",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_nova_wbb_georgetown_20261230",
+    "type": "event",
+    "title": "Villanova Women's Basketball vs. Georgetown",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Dec 30, 2026",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_bm_farmers_market_20270102",
+    "type": "event",
+    "title": "Bryn Mawr Farmers Market (Winter Market)",
+    "venue_info": {
+      "name": "Bryn Mawr Station Parking Lot, Bryn Mawr",
+      "location": {
+        "lat": 40.0222,
+        "lng": -75.3165
+      }
+    },
+    "raw_date_string": "Jan 2, 2027",
+    "attributes": {
+      "category": "Farmers Market",
+      "vibes": [
+        "Outdoor"
+      ],
+      "time": "10:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://marketspread.com/market/15456/bryn-mawr-farmers-market/events/105246/"
+  },
+  {
+    "id": "discovered_bmfi_frozen_20270109",
+    "type": "event",
+    "title": "Frozen (BMFI Family Saturday Matinee)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.0228,
+        "lng": -75.3186
+      }
+    },
+    "raw_date_string": "Jan 9 - 23, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Indoor",
+        "Family"
+      ],
+      "price": "$5-$6",
+      "time": "11:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/frozen/"
+  },
+  {
+    "id": "discovered_nova_mbb_marquette_20270109",
+    "type": "event",
+    "title": "Villanova Men's Basketball vs. Marquette",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "5:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_bmfi_talk_cinema_20270110",
+    "type": "event",
+    "title": "Talk Cinema: Sneak Preview with Discussion",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.0228,
+        "lng": -75.3186
+      }
+    },
+    "raw_date_string": "Jan 10, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor"
+      ],
+      "price": "$20",
+      "time": "10:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://talkcinema.com/sneak-previews/bryn-mawr-2025-26"
+  },
+  {
+    "id": "discovered_nova_wbb_xavier_20270110",
+    "type": "event",
+    "title": "Villanova Women's Basketball vs. Xavier",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Jan 10, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "2:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_nova_mbb_seton_hall_20270112",
+    "type": "event",
+    "title": "Villanova Men's Basketball vs. Seton Hall",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Jan 12, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "6:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_nova_wbb_butler_20270113",
+    "type": "event",
+    "title": "Villanova Women's Basketball vs. Butler",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Jan 13, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_gran_partita_goodhart_20270116",
+    "type": "event",
+    "title": "Chamber Orchestra of Philadelphia: Mozart Gran Partita",
+    "venue_info": {
+      "name": "Goodhart Hall, Bryn Mawr College, Bryn Mawr",
+      "location": {
+        "lat": 40.0276,
+        "lng": -75.3143
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "4:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://chamberorchestra.org/mozart-gran-partita/"
+  },
+  {
+    "id": "discovered_bm_farmers_market_20270116",
+    "type": "event",
+    "title": "Bryn Mawr Farmers Market (Winter Market)",
+    "venue_info": {
+      "name": "Bryn Mawr Station Parking Lot, Bryn Mawr",
+      "location": {
+        "lat": 40.0222,
+        "lng": -75.3165
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Farmers Market",
+      "vibes": [
+        "Outdoor"
+      ],
+      "time": "10:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://marketspread.com/market/15456/bryn-mawr-farmers-market/events/105247/"
+  },
+  {
+    "id": "discovered_nova_mbb_xavier_20270119",
+    "type": "event",
+    "title": "Villanova Men's Basketball vs. Xavier",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Jan 19, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "6:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_bmfi_city_lights_20270120",
+    "type": "event",
+    "title": "City Lights with Cinema Classics Seminar (Jennifer Fleeger)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.0228,
+        "lng": -75.3186
+      }
+    },
+    "raw_date_string": "Jan 20, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "7:15 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/city-lights/"
+  },
+  {
+    "id": "discovered_bmfi_renoir_love_20270123",
+    "type": "event",
+    "title": "Exhibition on Screen: Renoir & Love",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.0228,
+        "lng": -75.3186
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor"
+      ],
+      "price": "$20",
+      "time": "12:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/exhibition-on-screen-renoir-love/"
+  },
+  {
+    "id": "discovered_nova_wbb_providence_20270123",
+    "type": "event",
+    "title": "Villanova Women's Basketball vs. Providence",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "2:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_bmfi_vivre_sa_vie_20270126",
+    "type": "event",
+    "title": "Vivre Sa Vie with Talkback (BMFI/Bryn Mawr College French Film Series)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.0228,
+        "lng": -75.3186
+      }
+    },
+    "raw_date_string": "Jan 26, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/vivre-sa-vie/"
+  },
+  {
+    "id": "discovered_nova_mbb_creighton_20270127",
+    "type": "event",
+    "title": "Villanova Men's Basketball vs. Creighton",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Jan 27, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_rose_you_are_who_you_eat_20270128",
+    "type": "event",
+    "title": "Rose: You Are Who You Eat (Bryn Mawr Performing Arts Series)",
+    "venue_info": {
+      "name": "Goodhart Hall, Bryn Mawr College, Bryn Mawr",
+      "location": {
+        "lat": 40.0276,
+        "lng": -75.3143
+      }
+    },
+    "raw_date_string": "Jan 28 - 30, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brynmawr.edu/inside/offices-services/performing-arts-series"
+  },
+  {
+    "id": "discovered_nova_wbb_st_johns_20270128",
+    "type": "event",
+    "title": "Villanova Women's Basketball vs. St. John's",
+    "venue_info": {
+      "name": "Finneran Pavilion, Villanova",
+      "location": {
+        "lat": 40.0349,
+        "lng": -75.3378
+      }
+    },
+    "raw_date_string": "Jan 28, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor"
+      ],
+      "time": "8:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_bm_farmers_market_20270130",
+    "type": "event",
+    "title": "Bryn Mawr Farmers Market (Winter Market)",
+    "venue_info": {
+      "name": "Bryn Mawr Station Parking Lot, Bryn Mawr",
+      "location": {
+        "lat": 40.0222,
+        "lng": -75.3165
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Farmers Market",
+      "vibes": [
+        "Outdoor"
+      ],
+      "time": "10:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://marketspread.com/market/15456/bryn-mawr-farmers-market/events/105248/"
+  },
+  {
+    "id": "discovered_narberth_kids_book_swap_20261222",
+    "type": "event",
+    "title": "Book Swap for Kids",
+    "venue_info": {
+      "name": "Narberth Community Library, Narberth",
+      "location": {
+        "lat": 40.0083,
+        "lng": -75.262
+      }
+    },
+    "raw_date_string": "Dec 22, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Indoor",
+        "Family"
+      ],
+      "time": "5:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://narberthlibrary.org/events/join-our-book-swap-for-kids/"
+  },
+  {
+    "id": "discovered_pennwynne_stuffed_animal_sleepover_20261228",
+    "type": "event",
+    "title": "Stuffed Animal Sleepover",
+    "venue_info": {
+      "name": "Penn Wynne Library, Wynnewood",
+      "location": {
+        "lat": 39.988,
+        "lng": -75.264
+      }
+    },
+    "raw_date_string": "Dec 28, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Indoor",
+        "Family"
+      ],
+      "time": "Drop off by 7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://lmls.libcal.com/event/17894315"
+  },
+  {
+    "id": "discovered_pennwynne_stuffed_animal_clinic_20261229",
+    "type": "event",
+    "title": "Stuffed Animal Clinic",
+    "venue_info": {
+      "name": "Penn Wynne Library, Wynnewood",
+      "location": {
+        "lat": 39.988,
+        "lng": -75.264
+      }
+    },
+    "raw_date_string": "Dec 29, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Indoor",
+        "Family",
+        "Drop-in"
+      ],
+      "time": "3:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://lmls.libcal.com/event/17895241"
+  },
+  {
+    "id": "discovered_pennwynne_drive_in_movie_20261230",
+    "type": "event",
+    "title": "\"Drive In\" Movie Matinee (Toy Story 5)",
+    "venue_info": {
+      "name": "Penn Wynne Library, Wynnewood",
+      "location": {
+        "lat": 39.988,
+        "lng": -75.264
+      }
+    },
+    "raw_date_string": "Dec 30, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Indoor",
+        "Family"
+      ],
+      "time": "2:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://lmls.libcal.com/event/17898258"
+  },
+  {
+    "id": "discovered_belmont_community_vision_board_20270102",
+    "type": "event",
+    "title": "Community 2027 Vision Board",
+    "venue_info": {
+      "name": "Belmont Hills Library, Bala Cynwyd",
+      "location": {
+        "lat": 40.0185,
+        "lng": -75.2445
+      }
+    },
+    "raw_date_string": "Jan 02 - 08, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Indoor",
+        "Family",
+        "Drop-in"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://lmls.libcal.com/event/17900555"
+  },
+  {
+    "id": "discovered_pennwynne_rubber_ducky_day_20270113",
+    "type": "event",
+    "title": "Rubber Ducky Day",
+    "venue_info": {
+      "name": "Penn Wynne Library, Wynnewood",
+      "location": {
+        "lat": 39.988,
+        "lng": -75.264
+      }
+    },
+    "raw_date_string": "Jan 13, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Indoor",
+        "Family",
+        "Drop-in"
+      ],
+      "time": "All day"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://lmls.libcal.com/event/18192240"
+  },
+  {
+    "id": "discovered_maguire_force_field_brantley_20270113",
+    "type": "event",
+    "title": "Force/Field: The Art of James Brantley (exhibition)",
+    "venue_info": {
+      "name": "Frances M. Maguire Art Museum, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.999,
+        "lng": -75.247
+      }
+    },
+    "raw_date_string": "Jan 13 - Apr 04, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free",
+        "Indoor"
+      ],
+      "price": "Free ($10 suggested donation)"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.sju.edu/maguire-art-museum/exhibitions/force-field"
+  },
+  {
+    "id": "discovered_mlac_little_luxuries_opening_20270116",
+    "type": "event",
+    "title": "Little Luxuries: First Dibs Preview & Opening Reception",
+    "venue_info": {
+      "name": "Main Line Art Center, Haverford",
+      "location": {
+        "lat": 40.0128,
+        "lng": -75.3001
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Gallery Opening"
+      ],
+      "price": "$25 preview (4-6 PM); $10 suggested donation public reception (6-8 PM)",
+      "time": "4:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mainlineart.org/event/little-luxuries-first-dibs-preview-opening-reception"
+  },
+  {
+    "id": "discovered_mlac_little_luxuries_exhibit_20270116",
+    "type": "event",
+    "title": "Little Luxuries (juried small works exhibition)",
+    "venue_info": {
+      "name": "Main Line Art Center, Haverford",
+      "location": {
+        "lat": 40.0128,
+        "lng": -75.3001
+      }
+    },
+    "raw_date_string": "Jan 16 - Feb 19, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mainlineart.org/exhibition/little-luxuries"
+  },
+  {
+    "id": "discovered_haverford_mlk_day_service_20270118",
+    "type": "event",
+    "title": "MLK Day of Service",
+    "venue_info": {
+      "name": "Alumni Field House, Haverford College, Haverford",
+      "location": {
+        "lat": 40.007,
+        "lng": -75.306
+      }
+    },
+    "raw_date_string": "Jan 18, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Indoor",
+        "Volunteer"
+      ],
+      "time": "10:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.haverford.edu/events/2027/01/18/mlk-day-service-0"
+  },
+  {
+    "id": "discovered_haverford_feel_for_game_opening_20270122",
+    "type": "event",
+    "title": "A Feel for the Game: Opening Talk & Reception",
+    "venue_info": {
+      "name": "Cantor Fitzgerald Gallery, Haverford College, Haverford",
+      "location": {
+        "lat": 40.007,
+        "lng": -75.306
+      }
+    },
+    "raw_date_string": "Jan 22, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Gallery Opening"
+      ],
+      "time": "4:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.haverford.edu/events/2027/01/22/feel-game-opening-talk-reception-0"
+  },
+  {
+    "id": "discovered_haverford_voice_recital_20270122",
+    "type": "event",
+    "title": "Voice Recital: Jessica Beebe, Daniel Schwartz and Nathan Zullinger",
+    "venue_info": {
+      "name": "Jaharis Recital Hall, Roberts Hall, Haverford College, Haverford",
+      "location": {
+        "lat": 40.007,
+        "lng": -75.306
+      }
+    },
+    "raw_date_string": "Jan 22, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Indoor",
+        "Classical"
+      ],
+      "time": "5:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.haverford.edu/events/2027/01/22/voice-recital-jessica-beebe-soprano-daniel-schwartz-baritone-and-nathan-0"
+  },
+  {
+    "id": "discovered_haverford_feel_for_game_exhibit_20270123",
+    "type": "event",
+    "title": "A Feel for the Game (exhibition: Theaster Gates, Hank Willis Thomas and others)",
+    "venue_info": {
+      "name": "Cantor Fitzgerald Gallery, Haverford College, Haverford",
+      "location": {
+        "lat": 40.007,
+        "lng": -75.306
+      }
+    },
+    "raw_date_string": "Jan 23 - Apr 11, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.haverford.edu/events/2027/01/23/feel-game-exhibition"
+  },
+  {
+    "id": "discovered_haverford_history_talk_wynn_20270127",
+    "type": "event",
+    "title": "Founding, Struggling, Surviving, Succeeding: A Financial History of Haverford College (Part One) with Dick Wynn",
+    "venue_info": {
+      "name": "Lutnick Library, Haverford College, Haverford",
+      "location": {
+        "lat": 40.007,
+        "lng": -75.306
+      }
+    },
+    "raw_date_string": "Jan 27, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Talk"
+      ],
+      "time": "4:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.haverford.edu/events/2027/01/27/founding-struggling-surviving-succeeding-financial-and-administrative-history-0"
+  },
+  {
+    "id": "discovered_haverford_moynihan_talk_20270128",
+    "type": "event",
+    "title": "Distinguished Visitors Talk: Donald Moynihan, \"The New Politicization\"",
+    "venue_info": {
+      "name": "Chase Auditorium, Haverford College, Haverford",
+      "location": {
+        "lat": 40.007,
+        "lng": -75.306
+      }
+    },
+    "raw_date_string": "Jan 28, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Talk"
+      ],
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.haverford.edu/events/2027/01/28/distinguished-visitors-talk-donald-moynihan-ford-schools-j-ira-and-nicki-harris-3"
+  },
+  {
+    "id": "discovered_mlac_writers_open_mic_20270128",
+    "type": "event",
+    "title": "Monthly Writers Open Mic",
+    "venue_info": {
+      "name": "Main Line Art Center, Haverford",
+      "location": {
+        "lat": 40.0128,
+        "lng": -75.3001
+      }
+    },
+    "raw_date_string": "Jan 28, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Free"
+      ],
+      "price": "Free ($10 suggested donation)",
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mainlineart.org/event/monthly-writers-open-mic"
+  },
+  {
+    "id": "discovered_maguire_force_field_reception_20270128",
+    "type": "event",
+    "title": "Force/Field: The Art of James Brantley, Panel & Opening Reception",
+    "venue_info": {
+      "name": "Frances M. Maguire Art Museum, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.999,
+        "lng": -75.247
+      }
+    },
+    "raw_date_string": "Jan 28, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Gallery Opening"
+      ],
+      "time": "5:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.sju.edu/maguire-art-museum/exhibitions/force-field"
+  },
+  {
+    "id": "discovered_haverford_dog_nature_walk_20270129",
+    "type": "event",
+    "title": "Discover the Trail: A Dog-Friendly Nature Walk",
+    "venue_info": {
+      "name": "Haverford College Arboretum Nature Trail, Haverford",
+      "location": {
+        "lat": 40.007,
+        "lng": -75.306
+      }
+    },
+    "raw_date_string": "Jan 29, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Outdoor",
+        "Dog-friendly"
+      ],
+      "price": "$5 members, $10 non-members",
+      "time": "12:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.haverford.edu/events/2027/01/29/discover-trail-dog-friendly-nature-walk"
+  },
+  {
+    "id": "discovered_mlac_lunar_new_year_20270131",
+    "type": "event",
+    "title": "Lunar New Year Celebration (Year of the Goat, Lion Dance)",
+    "venue_info": {
+      "name": "Main Line Art Center, Haverford",
+      "location": {
+        "lat": 40.0128,
+        "lng": -75.3001
+      }
+    },
+    "raw_date_string": "Jan 31, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family",
+        "Indoor",
+        "Outdoor"
+      ],
+      "price": "$10 suggested donation",
+      "time": "12:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mainlineart.org/event/lunar-new-year-celebration-4"
+  },
+  {
+    "id": "discovered_118north_beaumont_collective_20261226",
+    "type": "event",
+    "title": "Beaumont Collective",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Dec 26, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_molly_martin_20261226",
+    "type": "event",
+    "title": "Molly Martin",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Dec 26, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_rift_phish_tribute_20261227",
+    "type": "event",
+    "title": "Rift: Phish Tribute",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Dec 27, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_love_you_to_tribute_to_the_b_20261230",
+    "type": "event",
+    "title": "Love You To: Tribute to The Beatles",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Dec 30, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_new_year_s_eve_with_basic_ca_20261231",
+    "type": "event",
+    "title": "New Year's Eve with Basic Cable",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Dec 31, 2026",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$75"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_julia_miralles_owen_schwinn_20270102",
+    "type": "event",
+    "title": "Julia Miralles + Owen Schwinn",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 2, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_steal_your_peach_allman_brot_20270102",
+    "type": "event",
+    "title": "Steal Your Peach: Allman Brothers x Grateful Dead Mashup",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 2, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$18"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_philly_tribute_to_hank_willi_20270103",
+    "type": "event",
+    "title": "Philly Tribute to Hank Williams with Rich Myers, Scotty Rovner, Rich Crossin, Scott Rogers & Friends",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 3, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$20"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_tony_trischka_20270106",
+    "type": "event",
+    "title": "Tony Trischka",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 6, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$30"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_dead_band_a_grateful_dead_tr_20270107",
+    "type": "event",
+    "title": "Dead Band: A Grateful Dead Tribute",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 7, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_reggae_thunder_i_yahn_i_arke_20270108",
+    "type": "event",
+    "title": "Reggae Thunder + I Yahn I Arkestra",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 8, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_jazzgrass_chamber_orchestra_20270109",
+    "type": "event",
+    "title": "Jazzgrass Chamber Orchestra",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$20"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_have_fun_don_t_die_20270109",
+    "type": "event",
+    "title": "Have Fun. Don't Die.",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_dustin_lowman_the_million_do_20270110",
+    "type": "event",
+    "title": "Dustin Lowman & The Million Dollar Bash: A Bob Dylan Tribute",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 10, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_bachelor_boys_band_20270113",
+    "type": "event",
+    "title": "Bachelor Boys Band",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 13, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_crickets_cicadas_grateful_de_20270114",
+    "type": "event",
+    "title": "Crickets & Cicadas: Grateful Dead Tribute Band",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 14, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_swing_that_cat_mighty_joe_ca_20270115",
+    "type": "event",
+    "title": "Swing That Cat + Mighty Joe Castro and the Gravamen",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 15, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_the_commission_20270116",
+    "type": "event",
+    "title": "The Commission",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_wally_smith_organ_trio_20270117",
+    "type": "event",
+    "title": "Wally Smith Organ Trio",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 17, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$5"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_wailon_a_tribute_to_outlaw_c_20270117",
+    "type": "event",
+    "title": "WailOn: A Tribute to Outlaw Country",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 17, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_copperstill_comedy_night_20270120",
+    "type": "event",
+    "title": "Copperstill Comedy Night",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 20, 2027",
+    "attributes": {
+      "category": "Comedy",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$10"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_dead_travelers_grateful_dead_20270121",
+    "type": "event",
+    "title": "Dead Travelers: Grateful Dead Explorations",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 21, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_melt_with_you_80_s_alternati_20270122",
+    "type": "event",
+    "title": "Melt With You: 80's Alternative Tribute",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 22, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_shaman_the_santana_experienc_20270123",
+    "type": "event",
+    "title": "Shaman: The Santana Experience",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_the_gab_cinque_band_billy_wa_20270124",
+    "type": "event",
+    "title": "The Gab Cinque Band + Billy Walton Band",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 24, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_be5d_be_in_the_5th_dimension_20270128",
+    "type": "event",
+    "title": "Be5D: Be in the 5th Dimension",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 28, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_almost_there_20270129",
+    "type": "event",
+    "title": "Almost There",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 29, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_take_me_home_tribute_to_phil_20270130",
+    "type": "event",
+    "title": "Take Me Home: Tribute to Phil Collins",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_118north_that_1_guy_20270131",
+    "type": "event",
+    "title": "That 1 Guy",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0445,
+        "lng": -75.388
+      }
+    },
+    "raw_date_string": "Jan 31, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "21+"
+      ],
+      "price": "$15"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/calendar/"
+  },
+  {
+    "id": "discovered_rml_stem_paper_circuits_20261228",
+    "type": "event",
+    "title": "STEM Fun: Paper Circuits (Grades 3-8, led by Conestoga HS STEM Club)",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0429,
+        "lng": -75.389
+      }
+    },
+    "raw_date_string": "Dec 28, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Kids"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18088725"
+  },
+  {
+    "id": "discovered_rml_reading_rocks_20270108",
+    "type": "event",
+    "title": "Reading Rocks! Music, Dance and Comedy Show with Mr. Matt from Turtle Dance Music",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0429,
+        "lng": -75.389
+      }
+    },
+    "raw_date_string": "Jan 8, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Kids"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18292829"
+  },
+  {
+    "id": "discovered_rml_friday_film_practical_magic2_20270122",
+    "type": "event",
+    "title": "Friday Film: Practical Magic 2",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0429,
+        "lng": -75.389
+      }
+    },
+    "raw_date_string": "Jan 22, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18294633"
+  },
+  {
+    "id": "discovered_rml_messy_art_kids_20270123",
+    "type": "event",
+    "title": "Messy Creative Art Adventures for Kids (Grades K-5)",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0429,
+        "lng": -75.389
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Kids"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18297643"
+  },
+  {
+    "id": "discovered_tredyffrin_lego_family_20261226",
+    "type": "event",
+    "title": "Family Makerspace: Lego Build a Kit",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.0567,
+        "lng": -75.4027
+      }
+    },
+    "raw_date_string": "Dec 26, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Kids"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18113415"
+  },
+  {
+    "id": "discovered_tredyffrin_zen_mindfulness_day_20270102",
+    "type": "event",
+    "title": "Zen Meditation's New Year Day of Mindfulness",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.0567,
+        "lng": -75.4027
+      }
+    },
+    "raw_date_string": "Jan 2, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18234380"
+  },
+  {
+    "id": "discovered_tredyffrin_vincibot_family_20270116",
+    "type": "event",
+    "title": "Family Makerspace: VinciBot Robotics (ages 7+ with adult)",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.0567,
+        "lng": -75.4027
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Kids"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18279255"
+  },
+  {
+    "id": "discovered_bmfi_frozen2_matinee_20270116",
+    "type": "event",
+    "title": "Frozen II: BMFI Family Saturday Matinee",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.023,
+        "lng": -75.3162
+      }
+    },
+    "raw_date_string": "Jan 16 - 30, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family",
+        "Matinee"
+      ],
+      "price": "$6 adults, $5 kids"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/frozen-ii/"
+  },
+  {
+    "id": "discovered_bmfi_peter_pan_syndrome_20270116",
+    "type": "event",
+    "title": "Stage on Screen: Peter Pan. Syndrome (Dmitry Krymov)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.023,
+        "lng": -75.3162
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Stage on Screen",
+        "Special Event"
+      ],
+      "price": "$20"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/peter-pan-syndrome/"
+  },
+  {
+    "id": "discovered_bmfi_mozarts_sister_20270130",
+    "type": "event",
+    "title": "Mozart's Sister (documentary special screening)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.023,
+        "lng": -75.3162
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Music",
+        "Documentary",
+        "Special Event"
+      ],
+      "price": "$20"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/mozarts-sister/"
+  },
+  {
+    "id": "discovered_bmc_wbb_dickinson_20270116",
+    "type": "event",
+    "title": "Bryn Mawr College Women's Basketball vs. Dickinson",
+    "venue_info": {
+      "name": "Class of 1958 Gymnasium (Schwartz Gym), Bryn Mawr College, Bryn Mawr",
+      "location": {
+        "lat": 40.0288,
+        "lng": -75.3127
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brynmawr.edu/inside/latest/events/basketball-vs-dickinson-college-0"
+  },
+  {
+    "id": "discovered_bmc_wbb_pride_game_20270130",
+    "type": "event",
+    "title": "Bryn Mawr College Women's Basketball vs. Ursinus (Pride Game)",
+    "venue_info": {
+      "name": "Class of 1958 Gymnasium (Schwartz Gym), Bryn Mawr College, Bryn Mawr",
+      "location": {
+        "lat": 40.0288,
+        "lng": -75.3127
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports",
+        "Pride"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://gobrynmawr.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_hc_basketball_doubleheader_20270102",
+    "type": "event",
+    "title": "Haverford Basketball Doubleheader: Women vs. Penn State Brandywine (1 PM), Men vs. Goucher (3 PM)",
+    "venue_info": {
+      "name": "Gooding '84 Arena, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 2, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_hc_basketball_swarthmore_20270113",
+    "type": "event",
+    "title": "Haverford vs. Swarthmore Basketball Rivalry Doubleheader (Women 5 PM, Men 7 PM)",
+    "venue_info": {
+      "name": "Gooding '84 Arena, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 13, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports",
+        "Rivalry"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_hc_squash_home_weekend_20270116",
+    "type": "event",
+    "title": "Haverford Squash Home Weekend: vs. Denison (Sat) and Wesleyan (Sun), men's and women's",
+    "venue_info": {
+      "name": "GIAC Squash Courts, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 16 - 17, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/mens-squash/schedule"
+  },
+  {
+    "id": "discovered_hc_basketball_doubleheader_20270123",
+    "type": "event",
+    "title": "Haverford Basketball Doubleheader vs. Washington College (Women 1 PM, Men 3 PM)",
+    "venue_info": {
+      "name": "Gooding '84 Arena, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_hc_mbb_ursinus_20270130",
+    "type": "event",
+    "title": "Haverford Men's Basketball vs. Ursinus",
+    "venue_info": {
+      "name": "Gooding '84 Arena, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_hc_squash_hobart_vassar_20270130",
+    "type": "event",
+    "title": "Haverford Squash vs. Hobart/William Smith (10:30 AM) and Vassar (3:30 PM)",
+    "venue_info": {
+      "name": "GIAC Squash Courts, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0103,
+        "lng": -75.3078
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports"
+      ],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/womens-squash/schedule"
+  }
+]

@@ -1,31 +1,5 @@
 [
   {
-    "id": "discovered_caligula_blushed_a_live_smiths_20261218",
-    "type": "event",
-    "title": "Caligula Blushed: A Live Smiths and Morrissey Experience",
-    "venue_info": {
-      "name": "The Kennett Flash, Kennett Square",
-      "location": {
-        "lat": 39.847,
-        "lng": -75.713
-      }
-    },
-    "raw_date_string": "Dec 18, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "All Ages"
-      ],
-      "price": "$30-$33",
-      "time": "8:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://kennettflash.org/event/caligula-blushed-2/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
     "id": "discovered_the_2027_kennett_flash_jazz_20270114",
     "type": "event",
     "title": "The 2027 Kennett Flash Jazz Jam",
@@ -118,7 +92,7 @@
         "Indoor",
         "Tribute"
       ],
-      "price": "$33-$38",
+      "price": "$33 - $38",
       "time": "8:00 PM"
     },
     "media": {
@@ -203,32 +177,6 @@
       "image": ""
     },
     "action_link": "https://www.brandywine.org/museum/events/sensory-friendly-evening-brandywine-railroad-2"
-  },
-  {
-    "id": "discovered_brandywine_ballet_nutcracker_20261218",
-    "type": "event",
-    "title": "Brandywine Ballet: The Nutcracker",
-    "venue_info": {
-      "name": "Emilie K. Asplundh Concert Hall, West Chester",
-      "location": {
-        "lat": 39.95,
-        "lng": -75.599
-      }
-    },
-    "raw_date_string": "Dec 18 - 20, 2026",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Family-Friendly"
-      ],
-      "price": "Ticketed"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.brandywineballet.org/2026-2027-performances"
   },
   {
     "id": "discovered_wcu_live_so_good_neil_diamond_20270213",
@@ -379,32 +327,6 @@
       "image": ""
     },
     "action_link": "https://midnightinthesquare.com/"
-  },
-  {
-    "id": "discovered_malvern_history_center_holidays_20261219",
-    "type": "event",
-    "title": "History Center: Holidays Open House",
-    "venue_info": {
-      "name": "Malvern History Center, Malvern",
-      "location": {
-        "lat": 40.0366,
-        "lng": -75.5145
-      }
-    },
-    "raw_date_string": "Dec 19, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Free",
-        "Holiday",
-        "Indoor"
-      ],
-      "time": "2:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.malvern.org/Calendar.aspx?EID=578"
   },
   {
     "id": "discovered_brandywine_railroad_holidays_20261114",
@@ -941,7 +863,7 @@
         "Tribute",
         "BYOB"
       ],
-      "price": "$35-$38",
+      "price": "$35 - $38",
       "time": "8:00 PM"
     },
     "media": {
@@ -1026,32 +948,6 @@
       "image": ""
     },
     "action_link": "https://immaculatasymphony.org/event/concerto-concert-3/"
-  },
-  {
-    "id": "discovered_hearth_songs_at_people_s_light_20261209",
-    "type": "event",
-    "title": "Hearth Songs at People's Light",
-    "venue_info": {
-      "name": "People's Light, Malvern",
-      "location": {
-        "lat": 40.0445,
-        "lng": -75.5432
-      }
-    },
-    "raw_date_string": "Dec 9 - 20, 2026",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Music"
-      ],
-      "price": "See site"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://peopleslight.org/whats-on/20262027-season/hearth-songs/"
   },
   {
     "id": "discovered_bookbinding_workshop_level_i_20270313",
@@ -1332,7 +1228,7 @@
         "Indoor",
         "Party"
       ],
-      "price": "$25-$33",
+      "price": "$25 - $28",
       "time": "8:00 PM"
     },
     "media": {
@@ -1367,32 +1263,6 @@
     "action_link": "https://www.brandywinebattlefield.org/events/"
   },
   {
-    "id": "discovered_winterthur_holiday_nights_20261218",
-    "type": "event",
-    "title": "Holiday Nights at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 18 - 19, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Evening"
-      ],
-      "price": "Ticketed",
-      "time": "5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/holiday-nights-5/"
-  },
-  {
     "id": "discovered_cchc_season_of_lights_20261202",
     "type": "event",
     "title": "Season of Lights at the Chester County History Center",
@@ -1418,33 +1288,6 @@
       "image": ""
     },
     "action_link": "https://mycchc.org/calendar-events/season-of-lights-copy/"
-  },
-  {
-    "id": "discovered_santa_on_the_firetruck_20261219",
-    "type": "event",
-    "title": "Santa on the Firetruck",
-    "venue_info": {
-      "name": "Downtown West Chester, West Chester",
-      "location": {
-        "lat": 39.9601,
-        "lng": -75.6055
-      }
-    },
-    "raw_date_string": "Dec 19, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Free",
-        "Outdoor",
-        "Holiday"
-      ],
-      "price": "Free",
-      "time": "3:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.greaterwestchester.com/santafiretruck.html"
   },
   {
     "id": "discovered_plein_air_inside_out_20270319",
@@ -1546,33 +1389,6 @@
       "image": ""
     },
     "action_link": "https://bvsymphony.org/event/masterworks-3-concert/"
-  },
-  {
-    "id": "discovered_esherick_winter_solstice_20261221",
-    "type": "event",
-    "title": "Winter Solstice at the Studio: Gathering Stories of Esherick",
-    "venue_info": {
-      "name": "Wharton Esherick Museum, Malvern",
-      "location": {
-        "lat": 40.0548,
-        "lng": -75.4985
-      }
-    },
-    "raw_date_string": "Dec 21, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Tour",
-        "Historic",
-        "Storytelling"
-      ],
-      "price": "$30 ($25 members)",
-      "time": "10:00 AM or 1:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://whartonesherickmuseum.org/event/winter-solstice-at-the-studio/"
   },
   {
     "id": "discovered_longwood_conte_ennis_20270407",
@@ -1680,32 +1496,6 @@
     "action_link": "https://longwoodgardens.org/events-performances/events/international-organ-day"
   },
   {
-    "id": "discovered_cchc_exhibition_tour_whose_revolution_20261219",
-    "type": "event",
-    "title": "Exhibition Tour: Whose Revolution?",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9619,
-        "lng": -75.6047
-      }
-    },
-    "raw_date_string": "Dec 19, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Indoor",
-        "History"
-      ],
-      "price": "$16 adults; $5 students",
-      "time": "11:00 AM - 12:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://mycchc.org/calendar-events/exhibition-tour-whose-revolution/2026-12-19/"
-  },
-  {
     "id": "discovered_bryn_mawr_rehab_art_exhibition_20261108",
     "type": "event",
     "title": "Bryn Mawr Rehab Art Ability Exhibition and Sale",
@@ -1750,7 +1540,7 @@
         "Americana",
         "BYOB"
       ],
-      "price": "$25-$28",
+      "price": "$25 - $28",
       "time": "7:00 PM"
     },
     "media": {
@@ -1776,66 +1566,13 @@
         "Indoor",
         "All Ages"
       ],
-      "price": "$20-$23",
+      "price": "$20 - $23",
       "time": "7:00 PM"
     },
     "media": {
       "image": ""
     },
     "action_link": "https://kennettflash.org/event/frank-viele-with-special-guest-rees-shad/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
-    "id": "discovered_winterthur_brunch_with_santa_20261219",
-    "type": "event",
-    "title": "Brunch with Santa at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 19 - 20, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Family"
-      ],
-      "price": "$70; members $55; children 3-12 $25",
-      "time": "9:30 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/brunch-with-santa-17/"
-  },
-  {
-    "id": "discovered_winterthur_toy_train_display_20261219",
-    "type": "event",
-    "title": "Toy Train Display at Winterthur",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 19 - 20, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Indoor",
-        "Family Friendly",
-        "Holiday"
-      ],
-      "price": "Included with admission",
-      "time": "10:00 AM - 5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/model-train-display-2/"
   },
   {
     "id": "discovered_winterthur_secret_inspiration_book_20270102",
@@ -1915,31 +1652,6 @@
     "action_link": "https://historicsugartown.org/events/bookbinding-workshop-level-ii/2027-03-27/"
   },
   {
-    "id": "discovered_enchanted_christmas_ball_20261220",
-    "type": "event",
-    "title": "Enchanted Christmas Ball at Beale Manor",
-    "venue_info": {
-      "name": "Beale Manor, Parkesburg",
-      "location": {
-        "lat": 39.957,
-        "lng": -75.918
-      }
-    },
-    "raw_date_string": "Dec 20, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Family"
-      ],
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/news/health-medical/family-medicine/storybook-characters-bring-christmas-ball-to-parkesburg/"
-  },
-  {
     "id": "discovered_gingerbread_display_20261205",
     "type": "event",
     "title": "Gingerbread Creation Display and Competition",
@@ -2010,38 +1722,12 @@
         "All Ages"
       ],
       "time": "8:00 PM",
-      "price": "$20-$23"
+      "price": "$20 - $23"
     },
     "media": {
       "image": ""
     },
     "action_link": "https://kennettflash.org/event/sahara-moon/kennett-flash/kennett-square-pennsylvania/"
-  },
-  {
-    "id": "discovered_brandywine_winter_fun_fest_20261218",
-    "type": "event",
-    "title": "Winter Fun Fest: Brandywine Ice Rink Opening Day",
-    "venue_info": {
-      "name": "Brandywine Museum of Art, Chadds Ford",
-      "location": {
-        "lat": 39.8697,
-        "lng": -75.5917
-      }
-    },
-    "raw_date_string": "Dec 18, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family",
-        "Outdoor",
-        "Holiday"
-      ],
-      "price": "Ticketed"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.brandywine.org/museum/events/winter-fun-fest"
   },
   {
     "id": "discovered_longwood_spring_blooms_20270326",
@@ -2138,7 +1824,7 @@
         "BYOB"
       ],
       "time": "8:00 PM",
-      "price": "$25-$28"
+      "price": "$25 - $28"
     },
     "media": {
       "image": ""
@@ -2165,7 +1851,7 @@
         "BYOB"
       ],
       "time": "8:00 PM",
-      "price": "$32-$35"
+      "price": "$32 - $35"
     },
     "media": {
       "image": ""
@@ -2220,85 +1906,6 @@
       "image": ""
     },
     "action_link": "https://www.peopleslight.org/whats-on/a-little-night-of-music/"
-  },
-  {
-    "id": "discovered_holiday_choral_concert_avon_grove_20261218",
-    "type": "event",
-    "title": "Holiday Choral Concert: Avon Grove High School",
-    "venue_info": {
-      "name": "Brandywine Museum of Art, Chadds Ford",
-      "location": {
-        "lat": 39.8694,
-        "lng": -75.5929
-      }
-    },
-    "raw_date_string": "Dec 18, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Indoor",
-        "Holiday",
-        "Family Friendly"
-      ],
-      "price": "Free with museum admission",
-      "time": "10:30 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.brandywine.org/museum/events/holiday-choral-concert-avon-grove-high-school"
-  },
-  {
-    "id": "discovered_hezekiah_jones_candlelight_20261220",
-    "type": "event",
-    "title": "Hezekiah Jones & Friends: Third Annual Candlelight Concert",
-    "venue_info": {
-      "name": "St. Matthew's Lutheran Church, Chester Springs",
-      "location": {
-        "lat": 40.0978,
-        "lng": -75.6672
-      }
-    },
-    "raw_date_string": "Dec 20, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Free",
-        "Holiday"
-      ],
-      "price": "Free (donations welcome)",
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/music/hezekiah-jones-marks-album-milestone-with-free-concert/"
-  },
-  {
-    "id": "discovered_winterthur_guaraldi_20261219",
-    "type": "event",
-    "title": "Christmastime Is Here: The Music of Vince Guaraldi",
-    "venue_info": {
-      "name": "Winterthur Museum, Garden & Library, Winterthur DE",
-      "location": {
-        "lat": 39.8061,
-        "lng": -75.5983
-      }
-    },
-    "raw_date_string": "Dec 19, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Holiday",
-        "Family"
-      ],
-      "price": "$28-$30; members $24-$26; children $10-$12",
-      "time": "2:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.winterthur.org/calendar/christmastime-is-here-the-music-of-vince-guaraldi/"
   },
   {
     "id": "discovered_ahm_things_they_left_behind_20270110",
@@ -2454,60 +2061,6 @@
     "action_link": "https://www.brandywinebattlefield.org/events/"
   },
   {
-    "id": "discovered_cchc_holiday_history_stroll_20261219",
-    "type": "event",
-    "title": "Holiday History Stroll: Costumed Walking Tour of West Chester",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9626,
-        "lng": -75.6046
-      }
-    },
-    "raw_date_string": "Dec 19, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Outdoor",
-        "Holiday",
-        "History"
-      ],
-      "price": "$20",
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-19/1/"
-  },
-  {
-    "id": "discovered_cchc_holiday_history_stroll_20261220",
-    "type": "event",
-    "title": "Holiday History Stroll: Costumed Walking Tour of West Chester",
-    "venue_info": {
-      "name": "Chester County History Center, West Chester",
-      "location": {
-        "lat": 39.9626,
-        "lng": -75.6046
-      }
-    },
-    "raw_date_string": "Dec 20, 2026",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Outdoor",
-        "Holiday",
-        "History"
-      ],
-      "price": "$20",
-      "time": "1:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-20/"
-  },
-  {
     "id": "discovered_cchc_holiday_history_stroll_20261226",
     "type": "event",
     "title": "Holiday History Stroll: Costumed Walking Tour of West Chester",
@@ -2533,32 +2086,6 @@
       "image": ""
     },
     "action_link": "https://mycchc.org/calendar-events/holiday-history-stroll/2026-12-26/"
-  },
-  {
-    "id": "discovered_wcrr_santas_express_20261219",
-    "type": "event",
-    "title": "Santa's Express at the West Chester Railroad",
-    "venue_info": {
-      "name": "West Chester Railroad Market Street Station, West Chester",
-      "location": {
-        "lat": 39.9585,
-        "lng": -75.601
-      }
-    },
-    "raw_date_string": "Dec 19 - 20, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Holiday",
-        "Family"
-      ],
-      "price": "Ticketed",
-      "time": "11:00 AM, 1:00 PM, 3:00 PM, 5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.mychesco.com/a/entertainment/family-fun/santas-express-brings-holiday-magic-to-west-chester-railroad/"
   },
   {
     "id": "discovered_dukes_of_destiny_20270122",
@@ -2635,5 +2162,84 @@
       "image": ""
     },
     "action_link": "https://www.winterthur.org/calendar/holiday-nights-10/"
+  },
+  {
+    "id": "discovered_former_ruins_20270108",
+    "type": "event",
+    "title": "Former Ruins with special guest Andrew Joseph Connell",
+    "venue_info": {
+      "name": "The Kennett Flash, Kennett Square",
+      "location": {
+        "lat": 39.847,
+        "lng": -75.713
+      }
+    },
+    "raw_date_string": "Jan 8, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Indoor",
+        "All Ages"
+      ],
+      "price": "$15 - $18",
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://kennettflash.org/event/former-ruins-with-special-guest-andrew-joseph-connell/kennett-flash/kennett-square-pennsylvania/"
+  },
+  {
+    "id": "discovered_flint_hill_shoeless_20270129",
+    "type": "event",
+    "title": "Flint Hill with Shoeless",
+    "venue_info": {
+      "name": "The Kennett Flash, Kennett Square",
+      "location": {
+        "lat": 39.847,
+        "lng": -75.713
+      }
+    },
+    "raw_date_string": "Jan 29, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Indoor",
+        "All Ages"
+      ],
+      "price": "$20 - $23",
+      "time": "8:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://kennettflash.org/event/flint-hill-with-shoeless/kennett-flash/kennett-square-pennsylvania/"
+  },
+  {
+    "id": "discovered_flyers_try_hockey_brandywine_20270109",
+    "type": "event",
+    "title": "\"Try Hockey for Free\" Clinic with the Philadelphia Flyers",
+    "venue_info": {
+      "name": "Brandywine Museum of Art, Chadds Ford",
+      "location": {
+        "lat": 39.8695,
+        "lng": -75.5926
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Outdoor",
+        "Kids"
+      ],
+      "price": "Free (advance registration)",
+      "time": "10:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brandywine.org/museum/events/try-hockey-free-clinic-philadelphia-flyers-brandywine-museum-art"
   }
 ]

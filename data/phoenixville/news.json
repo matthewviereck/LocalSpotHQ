@@ -1,5 +1,50 @@
 [
   {
+    "title": "Colonial Theatre plans a 13-hour 'Lord of the Rings' marathon on Jan. 2",
+    "category": "News",
+    "summary": "The Colonial will show all three extended-edition Lord of the Rings films back to back on Saturday, Jan. 2, starting at 10 a.m. with an hour dinner break before the finale. General admission is $30.",
+    "date": "2026-12-21",
+    "loc": "Colonial Theatre, Bridge Street, Phoenixville",
+    "link": "https://wmmr.com/2026/12/21/phoenixvilles-colonial-theatre-will-screen-all-three-extended-lord-of-the-rings-films-in-13-hour-marathon/",
+    "img": ""
+  },
+  {
+    "title": "Refinery's owner on building a Phoenixville boutique and a Malvern sequel",
+    "category": "News",
+    "summary": "Kelly Miller opened Refinery in Phoenixville in 2017 after noticing the town had no shop selling new women's clothing. Her second store, Refinery on King in Malvern, opened this past July with lifestyle goods, local art and a permanent jewelry station.",
+    "date": "2026-12-21",
+    "loc": "Downtown Phoenixville",
+    "link": "https://vista.today/2026/12/kelly-miller-refinery-phoenixville-malvern/",
+    "img": ""
+  },
+  {
+    "title": "Pottstown boys take sole possession of first in the PAC Frontier",
+    "category": "News",
+    "summary": "Malachi Robbins scored 19 as Pottstown beat rival Pottsgrove 70-35 at home on Dec. 19, the Trojans' third league win of the week. Phoenixville's boys fell to visiting Rustin the same morning despite 18 points from Logan Kern.",
+    "date": "2026-12-20",
+    "loc": "Pottstown High School, Pottstown",
+    "link": "https://www.pottsmerc.com/2026/12/20/high-school-roundup-dec-19-robbins-delivers-game-high-19-points-as-pottstown-doubles-up-pottsgrove-to-cap-3-0-week/",
+    "img": ""
+  },
+  {
+    "title": "249 years ago today, Washington's army marched into Valley Forge",
+    "category": "News",
+    "summary": "Dec. 19 marks the anniversary of about 12,000 Continental soldiers arriving at Valley Forge in 1777 after defeats at Brandywine, the Battle of the Clouds and Paoli. The six-month encampment that followed is remembered as a turning point for the army.",
+    "date": "2026-12-19",
+    "loc": "Valley Forge National Historical Park",
+    "link": "https://vista.today/2026/12/valley-forge-march-in-249th-anniversary/",
+    "img": ""
+  },
+  {
+    "title": "Three Phoenixville residents graduate from Montco's police academy",
+    "category": "News",
+    "summary": "Kade Breisblatt, Staff Sgt. Daniel Gray and Sgt. Kyle Isleib, all of Phoenixville, were among 35 cadets who finished Montgomery County Community College's Municipal Police Academy this month.",
+    "date": "2026-12-19",
+    "loc": "Montgomery County Community College",
+    "link": "https://morethanthecurve.com/two-locals-graduate-from-montgomery-county-community-colleges-municipal-police-academy/",
+    "img": ""
+  },
+  {
     "title": "Toll Brothers starts work on 93 townhomes at the old Phoenixville Kindergarten Center",
     "category": "Development",
     "summary": "Site work has begun on Townes at Phoenixville, which combines the former school district kindergarten property and the neighboring Phoenixville Industrial Complex into about 15 acres. Plans call for 73 townhouses and 20 twins starting in the low $600,000s, with roughly three acres kept as public open space.",
@@ -9,21 +54,66 @@
     "img": ""
   },
   {
+    "title": "Charlie Campbell's triple-double puts Phoenixville girls alone atop the PAC Frontier",
+    "category": "News",
+    "summary": "Campbell had 14 points, 12 rebounds and 13 blocks and Allyson Turner scored 27 as the Phantoms beat previously unbeaten Pottsgrove 53-43 on Dec. 17 to move to 4-0 in the division. The Phoenixville boys also won at Pottsgrove, 75-49, on 11 three-pointers.",
+    "date": "2026-12-18",
+    "loc": "Pottsgrove High School, Pottstown",
+    "link": "https://www.pottsmerc.com/2026/12/18/high-school-roundup-dec-17-perk-valley-survives-late-pjp-surge-improves-to-4-0-against-pac-competition/",
+    "img": ""
+  },
+  {
+    "title": "Phoenixville police warn of scam calls from fake officers",
+    "category": "News",
+    "summary": "Callers posing as police have been demanding money from area residents under threat of arrest or bogus warrants. The department says it never phones anyone for payment and asks people to warn older relatives; suspected victims can call 610-935-2440.",
+    "date": "2026-12-18",
+    "loc": "Phoenixville",
+    "link": "https://patch.com/pennsylvania/phoenixville/police-impersonation-scam-hits-phoenixville",
+    "img": ""
+  },
+  {
+    "title": "Pottsgrove school board approves bids for a $16.9 million stadium rebuild",
+    "category": "Development",
+    "summary": "The board accepted construction bids for the Pottsgrove High School stadium project, whose price has risen by $3.3 million since it was first proposed. The district says much of the work is needed to bring the aging facility up to code and accessibility standards.",
+    "date": "2026-12-18",
+    "loc": "Pottsgrove High School, Lower Pottsgrove",
+    "link": "https://www.pottsmerc.com/2026/12/18/pottsgrove-school-board-oks-bids-for-16-9-million-stadium-project/",
+    "img": ""
+  },
+  {
+    "title": "Pottstown adopts a $64 million 2027 budget with a 2.8% tax increase",
+    "category": "News",
+    "summary": "Pottstown Borough Council passed its 2027 spending plan, which raises property taxes 2.8 percent.",
+    "date": "2026-12-18",
+    "loc": "Pottstown Borough",
+    "link": "https://www.pottsmerc.com/2026/12/18/pottstown-council-oks-64-million-budget-for-2027-raising-taxes-2-8/",
+    "img": ""
+  },
+  {
+    "title": "Collegeville native Jerry Ostroski named to the Oklahoma Sports Hall of Fame",
+    "category": "News",
+    "summary": "The Owen J. Roberts graduate, a first-team All-America lineman at Tulsa who went on to play for the Buffalo Bills, is one of seven members of the hall's Class of 2027.",
+    "date": "2026-12-18",
+    "loc": "Collegeville",
+    "link": "https://www.newson6.com/sports/former-tulsa-football-great-jerry-ostroski-named-to-oklahoma-sports-hall-of-fame",
+    "img": ""
+  },
+  {
+    "title": "Montgomery County passes a $684.4 million 2027 budget with no tax increase",
+    "category": "News",
+    "summary": "Commissioners held the county tax rate flat for Oaks, Collegeville, Pottstown and the rest of Montco, while putting $5.7 million toward housing and Code Blue shelters, including a new one in Pottstown.",
+    "date": "2026-12-18",
+    "loc": "Montgomery County",
+    "link": "https://northpennnow.com/news/montgomery-county-adopts-684-4-million-2027-budget-with-no-tax-increase/",
+    "img": ""
+  },
+  {
     "title": "Neighbors raise $30,000 for Phoenixville family who lost their home in a Dec. 13 fire",
     "category": "News",
     "summary": "A GoFundMe for the Boylan family had drawn nearly 300 donations by Thursday after an attic electrical fire destroyed their belongings on the night of the Firebird Festival. No one was hurt, and officials believe the fire was accidental.",
     "date": "2026-12-17",
     "loc": "Phoenixville",
     "link": "https://patch.com/pennsylvania/phoenixville/30-000-raised-family-lost-everything-phoenixville-fire",
-    "img": ""
-  },
-  {
-    "title": "Pottstown Salvation Army fears a toy shortfall ahead of Monday's giveaway",
-    "category": "News",
-    "summary": "The Pottstown corps is trying to provide Christmas gifts for 903 children this year, up from 810 last year, and is asking for donations as shortages hit the region.",
-    "date": "2026-12-17",
-    "loc": "Salvation Army, Pottstown",
-    "link": "https://www.dailylocal.com/2026/12/17/shortfall-feared-for-monday-toy-giveaway-in-pottstown/",
     "img": ""
   },
   {
@@ -51,15 +141,6 @@
     "date": "2026-12-14",
     "loc": "Spring-Ford Area School District, Royersford",
     "link": "https://www.pottsmerc.com/2026/12/14/finalist-for-teacher-of-the-year-is-from-spring-ford/",
-    "img": ""
-  },
-  {
-    "title": "Hydrant flushing under way in Phoenixville's east ward",
-    "category": "News",
-    "summary": "The borough's semiannual flushing started in the east ward on Dec. 14 and should take about a week. Expect lower water pressure or cloudy water for a while; running the tap for about 10 minutes clears it.",
-    "date": "2026-12-14",
-    "loc": "East Ward, Phoenixville",
-    "link": "https://patch.com/pennsylvania/phoenixville/hydrant-flushing-set-week-phoenixville",
     "img": ""
   },
   {
@@ -126,24 +207,6 @@
     "img": ""
   },
   {
-    "title": "Holiday comedy nights in Pottstown raise money for lung transplant causes",
-    "category": "News",
-    "summary": "Die Laughing opens with a free kickoff at JJ Ratigan on Thursday, Dec. 17, then stages its ticketed Sleighin' It show at Rivet Canteen & Assembly on Friday, Dec. 18, at 7:30 p.m. Proceeds go to Penn Medicine's lung transplant program and two related foundations.",
-    "date": "2026-12-11",
-    "loc": "238 E. High St., Pottstown",
-    "link": "https://montco.today/2026/12/die-laughing-holiday-comedy-shows/",
-    "img": ""
-  },
-  {
-    "title": "About 40 authors and makers set for Pottstown's Holiday Book Market Dec. 19",
-    "category": "News",
-    "summary": "Uplifting Voices Project is hosting a free indoor market on Saturday, Dec. 19, at the Unitarian Universalist Fellowship of Pottstown, with books for all ages, book-themed vendors and local artisans. It follows the group's Pottstown Writers Market in July.",
-    "date": "2026-12-11",
-    "loc": "Unitarian Universalist Fellowship of Pottstown, Pottstown",
-    "link": "https://www.mychesco.com/a/entertainment/books-entertainment/pottstown-holiday-book-market-brings-readers-and-writers-together/",
-    "img": ""
-  },
-  {
     "title": "Montco community college's Pottstown campus marks 30 years, plans a trades program",
     "category": "News",
     "summary": "Montgomery County Community College is celebrating three decades since its Pottstown campus opened in fall 1996 with 300 students. A pre-apprenticeship program with the building trades nonprofit TradesFutures is planned for spring 2027.",
@@ -168,15 +231,6 @@
     "date": "2026-12-10",
     "loc": "Barkley Elementary School, Phoenixville",
     "link": "https://www.mychesco.com/a/education/chester-county-schools-secure-2-87-million-for-facility-repairs/",
-    "img": ""
-  },
-  {
-    "title": "Pottstown's PART buses may cost a quarter more; hearing is Dec. 14",
-    "category": "News",
-    "summary": "A proposed 10 percent fare increase would lift the regular PART fare from $2.50 to $2.75 and the student and disabled fare from $1.25 to $1.35, the first increase in six years. The public hearing is 7 p.m. Monday, Dec. 14, at borough hall.",
-    "date": "2026-12-10",
-    "loc": "Pottstown Borough Hall, Pottstown",
-    "link": "https://www.pottsmerc.com/2026/12/10/10-part-bus-fare-hike-subject-of-dec-14-hearing/",
     "img": ""
   },
   {

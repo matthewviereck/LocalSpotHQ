@@ -9,6 +9,7 @@ import hashlib
 import html
 from datetime import datetime, timedelta, date
 from pipeline.analytics import GA_SNIPPET
+from pipeline.clusters import cluster_line, town_chips_html
 
 TBA_SENTINEL = 9999999999
 
@@ -111,9 +112,22 @@ def generate_this_weekend_page(events_file, output_dir, area_config, cases_file=
             link = ev.get('link', '')
             title_html = f'<a href="{html.escape(link)}" rel="nofollow">{t}</a>' if link else t
             meta = ' &middot; '.join(x for x in (loc, typ if typ != 'Event' else '') if x)
-            rows.append(f'<li><strong>{title_html}</strong><br><span class="meta">{meta}</span></li>')
+            town = html.escape(ev.get('town') or '')
+            rows.append(f'<li data-town="{town}"><strong>{title_html}</strong><br><span class="meta">{meta}</span></li>')
         day_label = d.strftime('%A, %B %d').replace(' 0', ' ')
-        sections.append(f'<h2>{day_label}</h2>\n<ul>\n' + '\n'.join(rows) + '\n</ul>')
+        sections.append(f'<section class="day">\n<h2>{day_label}</h2>\n<ul>\n' + '\n'.join(rows) + '\n</ul>\n</section>')
+
+    # Town clusters (pipeline/clusters.py): name the towns the area covers
+    # and let a reader narrow the list to theirs. Display only; the title
+    # keeps the hub town, which is what people search.
+    counts = {}
+    for _, ev in picked:
+        t = ev.get('town') or ''
+        if t:
+            counts[t] = counts.get(t, 0) + 1
+    chips = town_chips_html(area_config, counts)
+    around = cluster_line(area_config)
+    around_html = f'<p class="meta">{html.escape(around)}</p>\n' if around else ''
 
     if not sections:
         sections = [f'<p>No events listed for this weekend yet — check the <a href="{base_url}/">full {area_name} events calendar</a>.</p>']
@@ -174,6 +188,10 @@ body{{max-width:680px;margin:0 auto;padding:24px 16px}}
 .crumb{{font-size:13px;color:var(--ink-faint)}}
 .crumb a{{color:var(--ink-faint);text-decoration:none}}
 a{{color:var(--cool)}}
+.town-chips{{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}}
+.town-chips .chip{{font:inherit;font-size:13px;padding:5px 10px;border-radius:999px;
+border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}}
+.town-chips .chip.on{{background:var(--ink);color:var(--paper);border-color:var(--ink)}}
 footer{{margin-top:32px;padding-top:16px;border-top:1px solid var(--rule);
 color:var(--ink-faint);font-size:13px}}
 </style>
@@ -181,6 +199,7 @@ color:var(--ink-faint);font-size:13px}}
 <body>
 <h1>Things to Do in {html.escape(area_name)} This Weekend</h1>
 <p class="sub">{range_label} &middot; {len(picked)} events &middot; updated daily</p>
+{around_html}{chips}
 {os.linesep.join(sections)}
 <a class="cta" href="{base_url}/">See all {html.escape(area_name)} events &rarr;</a>
 {signup_card(area_config, 'this-weekend')}
