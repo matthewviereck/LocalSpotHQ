@@ -47,25 +47,11 @@ class SwitchTests(unittest.TestCase):
             self.assertIsNotNone(sec.area_point(cfg), name)
 
     def test_no_home_page_links_while_off(self):
-        self.assertEqual(sec.nav_links(AREA), '')
         self.assertEqual(sec.footer_links(AREA), '')
-        self.assertEqual(sec.today_links(AREA), '')
 
     def test_home_page_links_when_on(self):
-        self.assertIn('href="weather/"', sec.nav_links(ALL_ON))
-        self.assertIn('href="kids/"', sec.nav_links(ALL_ON))
         for href in ('weather/', 'kids/', 'snow-day/'):
             self.assertIn(f'href="{href}"', sec.footer_links(ALL_ON))
-            self.assertIn(f'href="{href}"', sec.today_links(ALL_ON))
-
-    def test_today_links_are_buttons(self):
-        self.assertEqual(sec.today_links(ALL_ON).count('class="btn btn-sm"'), 3)
-
-    def test_front_page_buttons_point_into_the_town(self):
-        html = sec.section_buttons(ALL_ON, '/phoenixville/')
-        for href in ('weather/', 'kids/', 'snow-day/'):
-            self.assertIn(f'href="/phoenixville/{href}"', html)
-        self.assertEqual(sec.section_buttons(AREA, '/phoenixville/'), '')
 
     def test_front_page_town_section_carries_the_buttons(self):
         from datetime import date
@@ -80,15 +66,9 @@ class SwitchTests(unittest.TestCase):
         for part in ('snow-day/', 'kids/', 'weather/'):
             self.assertNotIn(part, bare)
 
-    def test_hub_tiles_cover_the_site_in_a_fixed_order(self):
-        import re
-        labels = re.findall(r'>([A-Za-z]+)</a>', sec.hub_tiles(ALL_ON))
-        self.assertEqual(labels, ['Events', 'Weekend', 'Kids', 'Weather', 'News', 'Places', 'Guides', 'Board'])
-        off = re.findall(r'>([A-Za-z]+)</a>', sec.hub_tiles(AREA, guides=False))
-        self.assertEqual(off, ['Events', 'Weekend', 'News', 'Places', 'Board'])
-
-    def test_tiles_and_bar_are_words_only(self):
-        for html in (sec.hub_tiles(ALL_ON), sec.tab_bar(ALL_ON), sec.now_tiles(ALL_ON)):
+    def test_bar_and_tiles_are_words_only(self):
+        for html in (sec.tab_bar(ALL_ON), sec.tab_bar(ALL_ON, base='/phoenixville/'),
+                     sec.now_tiles(ALL_ON, today=TODAY)):
             self.assertTrue(html.isascii(), html)
             self.assertNotIn('&#', html)
 
@@ -97,10 +77,31 @@ class SwitchTests(unittest.TestCase):
         self.assertNotIn('kids/', sec.tab_bar(AREA))
         self.assertIn('data-more', sec.tab_bar(AREA))
 
+    def test_tab_bar_on_other_pages_links_back_into_the_town(self):
+        import re
+        bar = sec.tab_bar(ALL_ON, base='/phoenixville/')
+        self.assertEqual(re.findall(r'href="([^"]+)"', bar),
+                         ['/phoenixville/', '/phoenixville/#events', '/phoenixville/kids/',
+                          '/phoenixville/#news', '#more'])
+        self.assertNotIn('data-nav', bar)
+
     def test_now_tiles_follow_the_switches(self):
-        self.assertIn('href="snow-day/"', sec.now_tiles(ALL_ON))
-        self.assertNotIn('snow-day/', sec.now_tiles(AREA))
-        self.assertNotIn('weather/', sec.now_tiles(AREA))
+        self.assertIn('href="snow-day/"', sec.now_tiles(ALL_ON, today=TODAY))
+        self.assertNotIn('snow-day/', sec.now_tiles(AREA, today=TODAY))
+        self.assertNotIn('weather/', sec.now_tiles(AREA, today=TODAY))
+
+    def test_snow_day_box_is_off_over_school_break(self):
+        cfg = dict(ALL_ON, snow_day=dict(ALL_ON['snow_day'],
+                                         no_school_ranges=[['2026-12-24', '2027-01-01']]))
+        self.assertTrue(sec.snow_box_on(cfg, date(2026, 12, 22)))    # school on the 22nd and 23rd
+        self.assertTrue(sec.snow_box_on(cfg, date(2026, 12, 23)))    # last day before the break
+        self.assertFalse(sec.snow_box_on(cfg, date(2026, 12, 24)))
+        self.assertFalse(sec.snow_box_on(cfg, date(2026, 12, 28)))
+        self.assertFalse(sec.snow_box_on(cfg, date(2026, 12, 31)))
+        self.assertTrue(sec.snow_box_on(cfg, date(2027, 1, 1)))      # school is back Monday the 4th
+        self.assertTrue(sec.snow_box_on(cfg, date(2027, 1, 9)))      # an ordinary Saturday
+        self.assertNotIn('snow-day/', sec.now_tiles(cfg, today=date(2026, 12, 28)))
+        self.assertFalse(sec.snow_box_on(AREA, TODAY))
 
     def test_snow_day_summary_is_the_highest_district(self):
         from datetime import date
@@ -118,8 +119,11 @@ class SwitchTests(unittest.TestCase):
         here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         with open(os.path.join(here, 'templates', 'app_template.html'), encoding='utf-8') as f:
             page = f.read()
-        for slot in ('{{NAV_SECTIONS}}', '{{SECTION_LINKS}}', '{{HUB_TILES}}', '{{NOW_TILES}}', '{{TAB_BAR}}'):
+        for slot in ('{{NAV_ROW}}', '{{SECTION_LINKS}}', '{{NOW_TILES}}', '{{TAB_BAR}}', '{{MORE_LIST}}'):
             self.assertEqual(page.count(slot), 1, slot)
+        # One menu: no grid of section buttons and no separate Menu button.
+        for gone in ('{{HUB_TILES}}', '{{SITE_MENU}}', 'hubtile'):
+            self.assertNotIn(gone, page)
 
     def test_sitemap_lists_each_page_only_when_on(self):
         from pipeline import event_pages

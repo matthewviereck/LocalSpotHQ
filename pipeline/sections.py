@@ -17,7 +17,7 @@ from datetime import date, datetime, timedelta, timezone
 
 from pipeline.analytics import GA_SNIPPET
 from pipeline.feeds import _event_date, _event_end
-from pipeline.snowday import _clock, _get_json, _long_date, to_local
+from pipeline.snowday import _clock, _get_json, _long_date, is_school_day, to_local
 
 KIDS_DAYS_AHEAD = 30
 KIDS_EVENT_LIMIT = 40
@@ -372,63 +372,46 @@ def generate_kids_page(events_file, guides_file, output_dir, area_config,
 
 # ---------- links from the home page ----------
 
-def nav_links(area_config):
-    """Desktop menu entries, after Board."""
-    out = []
-    if weather_on(area_config):
-        out.append('<a href="weather/">Weather</a>')
-    if kids_on(area_config):
-        out.append('<a href="kids/">Kids</a>')
-    return '\n                '.join(out)
+def snow_box_on(area_config, today=None):
+    """Whether the snow day box belongs on the home page today. It is left
+    off while schools are on break: when no school day falls in the next
+    few days there is no chance worth showing. The snow day page stays."""
+    if not snow_day_on(area_config):
+        return False
+    today = today or to_local(datetime.now(timezone.utc)).date()
+    ranges = (area_config.get('snow_day') or {}).get('no_school_ranges', ())
+    return any(is_school_day(today + timedelta(days=n), ranges) for n in range(4))
 
 
-def hub_tiles(area_config, guides=True):
-    """The fixed grid at the top of a town's home page: every part of the
-    site, one tap away, always in the same order. Words only, no icons.
-    Sections inside the home page carry data-nav so they switch in place."""
-    tiles = [('Events', '#events', 'events'), ('Weekend', 'this-weekend/', '')]
-    if kids_on(area_config):
-        tiles.append(('Kids', 'kids/', ''))
-    if weather_on(area_config):
-        tiles.append(('Weather', 'weather/', ''))
-    tiles.append(('News', '#news', 'news'))
-    tiles.append(('Places', '#do', 'do'))
-    if guides:
-        tiles.append(('Guides', 'guides/', ''))
-    tiles.append(('Board', '#community', 'community'))
-    out = ''
-    for label, href, nav in tiles:
-        attr = f' data-nav="{nav}"' if nav else ''
-        out += f'<a class="hubtile" href="{href}"{attr}>{label}</a>'
-    return f'<nav class="hubtiles" aria-label="Everything in {html.escape(area_config.get("name", ""))}">{out}</nav>'
-
-
-def now_tiles(area_config):
-    """Weather and snow day, side by side under the town name. The numbers
-    are filled in by the page (weather from the forecast service, snow day
-    from snow-day/summary.json), so each tile reads sensibly before that."""
+def now_tiles(area_config, today=None):
+    """Weather, and the snow day chance when school is in session, under
+    the town name. The numbers are filled in by the page (weather from the
+    forecast service, snow day from the snow day page), so each tile reads
+    sensibly before that."""
     out = ''
     if weather_on(area_config):
         out += ('<a class="nowtile" id="now-wx" href="weather/"><b>Weather</b>'
                 '<span>Full forecast</span></a>')
     else:
         out += '<div class="nowtile" id="now-wx" hidden><b></b><span></span></div>'
-    if snow_day_on(area_config):
+    if snow_box_on(area_config, today):
         out += ('<a class="nowtile nowtile-snow" id="now-snow" href="snow-day/"><b>Snow day</b>'
                 '<span>See the chance</span></a>')
     return f'<div class="nowtiles">{out}</div>'
 
 
-def tab_bar(area_config):
+def tab_bar(area_config, base=''):
     """Phone bar: Home, Events, Kids (when that page is on, else Places),
-    News, More. More opens the shared Menu. Words only."""
-    third = ('<a href="kids/">Kids</a>' if kids_on(area_config)
-             else '<a href="#do" data-nav="do">Places</a>')
-    return ('<a href="#today" data-nav="today">Home</a>'
-            '<a href="#events" data-nav="events">Events</a>'
-            + third +
-            '<a href="#news" data-nav="news">News</a>'
-            '<a href="#more" data-more>More</a>')
+    News, More. More opens the full list. Words only. With no base this is
+    the town home page, where four of the five switch views in place; with
+    base '/<slug>/' it is the same bar for every other page."""
+    def tab(label, view):
+        if base:
+            return f'<a href="{base}{"" if view == "today" else "#" + view}">{label}</a>'
+        return f'<a href="#{view}" data-nav="{view}">{label}</a>'
+    third = f'<a href="{base}kids/">Kids</a>' if kids_on(area_config) else tab('Places', 'do')
+    return (tab('Home', 'today') + tab('Events', 'events') + third + tab('News', 'news')
+            + '<a href="#more" data-more aria-expanded="false">More</a>')
 
 
 def footer_links(area_config):
@@ -440,25 +423,3 @@ def footer_links(area_config):
     if snow_day_on(area_config):
         out.append('<a href="snow-day/">Snow day chance</a>')
     return '\n            '.join(out)
-
-
-def section_buttons(area_config, base=''):
-    """Buttons to the weather, snow day and kids pages that are switched on.
-    base is '' on a town's own home page and '/<slug>/' on the front page."""
-    out = []
-    if weather_on(area_config):
-        out.append(f'<a class="btn btn-sm" href="{base}weather/">Weather</a>')
-    if snow_day_on(area_config):
-        out.append(f'<a class="btn btn-sm" href="{base}snow-day/">Snow day chance</a>')
-    if kids_on(area_config):
-        out.append(f'<a class="btn btn-sm" href="{base}kids/">Kids</a>')
-    if not out:
-        return ''
-    return ('<p class="section-buttons" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;">'
-            + ''.join(out) + '</p>')
-
-
-def today_links(area_config):
-    """Buttons under the weather strip on the Today view; the only way in
-    on a phone, where the bottom bar has no room for more tabs."""
-    return section_buttons(area_config)
