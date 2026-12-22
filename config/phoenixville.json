@@ -2,6 +2,7 @@
   "id": "phoenixville",
   "name": "Phoenixville",
   "slug": "phoenixville",
+  "facebook_page": "https://www.facebook.com/LocalSpotPhoenixville",
   "weather_page": {"enabled": true},
   "kids_page": {"enabled": true},
   "snow_day": {
