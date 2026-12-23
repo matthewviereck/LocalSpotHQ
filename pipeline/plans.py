@@ -66,7 +66,7 @@ def plan_steps(plan):
 
 
 _STYLE = """
-body{max-width:680px;margin:0 auto;padding:24px 16px}
+body{max-width:var(--wrap);margin:0 auto;padding:24px 16px}
 .crumb{font-size:13px;color:var(--ink-faint)}
 .crumb a{color:var(--ink-faint);text-decoration:none}
 .sub{color:var(--ink-soft);margin-top:2px;font-size:15px}

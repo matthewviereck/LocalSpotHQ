@@ -50,7 +50,7 @@
   --body:    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
   --article: "Newsreader", Georgia, "Times New Roman", serif;
 
-  --wrap: 680px;
+  --wrap: 960px;
   --wrap-wide: 1080px;
 }
 
@@ -457,6 +457,7 @@ h3 { font-size: 17px; letter-spacing: -.01em; }
 /* ---------- promoted pins + email signup ---------- */
 .chip-promo { background: var(--now-wash); color: var(--now); }
 .signup { display: flex; gap: 8px; }
+.signup[hidden] { display: none; }
 .signup input {
   flex: 1;
   min-width: 0;
