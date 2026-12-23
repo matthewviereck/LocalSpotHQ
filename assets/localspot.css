@@ -50,7 +50,7 @@
   --body:    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
   --article: "Newsreader", Georgia, "Times New Roman", serif;
 
-  --wrap: 680px;
+  --wrap: 960px;
   --wrap-wide: 1080px;
 }
 

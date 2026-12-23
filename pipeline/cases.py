@@ -128,7 +128,7 @@ def count_solutions(case, limit=2):
 # ---------------------------------------------------------------- rendering
 
 _STYLE = """
-body{max-width:680px;margin:0 auto;padding:24px 16px 48px}
+body{max-width:var(--wrap);margin:0 auto;padding:24px 16px 48px}
 .crumb{font-size:13px;color:var(--ink-faint)}
 .crumb a{color:var(--ink-faint);text-decoration:none}
 h1{font-size:clamp(26px,5vw,36px);margin:.2em 0 .3em}

@@ -313,7 +313,7 @@ def _stub_page(slug, rec, area_config, indexable):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap">
 <link rel="stylesheet" href="../../localspot.css">
 <style>
-body{{max-width:680px;margin:0 auto;padding:24px 16px}}
+body{{max-width:var(--wrap);margin:0 auto;padding:24px 16px}}
 .crumb{{font-size:13px;color:var(--ink-faint)}}
 .crumb a{{color:var(--ink-faint);text-decoration:none}}
 .sub{{color:var(--ink-soft);margin-top:2px;font-size:15px}}
@@ -355,7 +355,7 @@ def _gone_page(area_config):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap">
 <link rel="stylesheet" href="{base_url}/localspot.css">
 <style>
-body{{max-width:680px;margin:0 auto;padding:24px 16px}}
+body{{max-width:var(--wrap);margin:0 auto;padding:24px 16px}}
 .crumb{{font-size:13px;color:var(--ink-faint)}}
 .crumb a{{color:var(--ink-faint);text-decoration:none}}
 .sub{{color:var(--ink-soft);margin-top:2px;font-size:15px}}
