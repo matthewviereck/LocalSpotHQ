@@ -2241,5 +2241,31 @@
       "image": ""
     },
     "action_link": "https://www.brandywine.org/museum/events/try-hockey-free-clinic-philadelphia-flyers-brandywine-museum-art"
+  },
+  {
+    "id": "discovered_brandywine_fiber_arts_circle_20270117",
+    "type": "event",
+    "title": "Creative Escapes: Fiber Arts Circle",
+    "venue_info": {
+      "name": "Brandywine Museum of Art, Chadds Ford",
+      "location": {
+        "lat": 39.8692,
+        "lng": -75.5935
+      }
+    },
+    "raw_date_string": "Jan 17, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Creative",
+        "Indoor"
+      ],
+      "price": "Pay what you wish ($0-$10)",
+      "time": "1:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brandywine.org/museum/events/creative-escapes-fiber-arts-circle"
   }
 ]
