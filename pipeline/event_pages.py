@@ -160,7 +160,7 @@ SIGNUP_HTML = """<div class="card card-pad signup-card">
 <p class="meta" id="signup-done" hidden>You're on the list. First email arrives Thursday.</p>
 </div>
 <script>
-(function(){var f=document.getElementById("signup-form");if(!f)return;f.addEventListener("submit",function(ev){ev.preventDefault();var i=document.getElementById("signup-email"),b=f.querySelector("button"),d=document.getElementById("signup-done");var email=(i.value||"").trim();if(!email)return;b.disabled=true;fetch("/subscribe.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email,source:"__SOURCE__"})}).then(function(r){return r.json()}).then(function(o){if(!o.success)throw new Error(o.error||"failed");f.hidden=true;d.hidden=false;}).catch(function(){b.disabled=false;d.textContent="Couldn't sign you up just now. Try again in a minute.";d.hidden=false;});});})();
+(function(){var f=document.getElementById("signup-form");if(!f)return;f.addEventListener("submit",function(ev){ev.preventDefault();var i=document.getElementById("signup-email"),b=f.querySelector("button"),d=document.getElementById("signup-done");var email=(i.value||"").trim();if(!email)return;b.disabled=true;fetch("/subscribe.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:email,source:"__SOURCE__"})}).then(function(r){return r.json()}).then(function(o){if(!o.success)throw new Error(o.error||"failed");f.hidden=true;f.style.display="none";d.hidden=false;}).catch(function(){b.disabled=false;d.textContent="Couldn't sign you up just now. Try again in a minute.";d.hidden=false;});});})();
 </script>"""
 
 
