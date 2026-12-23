@@ -136,10 +136,30 @@ class AddressTests(unittest.TestCase):
                      'Hold 3 parking spaces on the drive'):
             self.assertEqual(ag.scrub_addresses(keep), keep)
 
+    def test_names_emails_and_phones_removed(self):
+        cases = {
+            'Application of John Smith, 123 Main Street, for a variance': 'Application, Main Street, for a variance',
+            'Authorize Hiring of Joseph Bales for a Laborer Position': 'Authorize Hiring for a Laborer Position',
+            'Contact Stephanie Robinson at someone@example.com to submit all materials': 'Contact to submit all materials',
+            'Lecture by Dr. Watson through the Historical Commission': 'Lecture through the Historical Commission',
+            'Meet with Sen. Kane\'s staff to discuss': 'Meet with staff to discuss',
+            'Lillian L. DeBaptiste, Mayor': 'Mayor',
+            'Call 610-555-0100 for info': 'Call for info',
+            'Committee: 2 Vacancies Andrea Conti - Borough Resident': 'Committee: 2 Vacancies - Borough Resident',
+        }
+        for before, after in cases.items():
+            self.assertEqual(ag.scrub_private(before), after, before)
+
+    def test_business_and_place_names_kept(self):
+        for keep in ('Quote from Charles A. Higgins & Sons, Inc.', 'Designated HR: Joseph Price House',
+                     'General Warren Boulevard', 'Washington Street paving',
+                     'Consider the adoption of, and if approved', 'Minutes from: November 5, 2026'):
+            self.assertEqual(ag.scrub_private(keep), keep)
+
     def test_meeting_lines_scrubbed(self):
         m = ag.tag_meeting({'title': 'Zoning Hearing: 41 Dickson Drive', 'lines': ag.agenda_lines(AGENDA_TEXT)})
         text = ' | '.join([m['title']] + [it['text'] for it in m['items']])
-        for gone in ('400 Taylor', '41 Dickson'):
+        for gone in ('400 Taylor', '41 Dickson', 'Chris Place'):
             self.assertNotIn(gone, text)
         self.assertIn('Taylor Street', text)
 

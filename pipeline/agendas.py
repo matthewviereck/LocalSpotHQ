@@ -301,13 +301,74 @@ def scrub_addresses(text):
     return re.sub(r'\s{2,}', ' ', t).strip(' ,;')
 
 
+# No people's names either (his rule, 2026-12-23): a known given name with
+# the surname after it ("Chris Place", "Bernie Flynn, Vice President") and
+# any name after Mr., Ms., Dr. and the like come off. A name that is part of
+# a business or a place stays ("Charles A. Higgins & Sons", "Joseph Price
+# House", "General Warren Boulevard"). Surnames standing alone in a table
+# can't be told apart from other words and may still show.
+def _first_names():
+    path = os.path.join(os.path.dirname(__file__), 'first_names.txt')
+    with open(path, encoding='utf-8') as f:
+        return [ln.strip() for ln in f if ln.strip() and not ln.startswith('#')]
+
+
+SURNAME = r"(?:Mc|Mac|O'|D'|De|Di|Da|La|Le|Van|Von)?[A-Z][a-z'\u2019]+(?:-[A-Z][a-z]+)?"
+PERSON = re.compile(
+    r"(?:\b(?:by|with|from)\s+)?\b(?:(?:Mr|Mrs|Ms|Miss|Dr|Sen|Rep)\.?\s+(?:[A-Z][a-z]+\s+)?" + SURNAME +
+    r"|(?:" + '|'.join(_first_names()) + r")(?:\s+[A-Z]\.)?\s+" + SURNAME + r"(?:,?\s+(?:Jr|Sr|II|III)\b\.?)?)"
+    r"(?:['\u2019]s\b)?")
+NAMED_PLACE = re.compile(
+    r"\s*(?:&|and\s+Sons|,?\s*(?:Inc|LLC|LLP|LP|Co|Corp)\b)|\s+(?i:house|farm|park|school|elementary|"
+    r"middle|hall|center|centre|church|trail|street|st|road|rd|avenue|ave|lane|ln|drive|dr|boulevard|"
+    r"blvd|pike|way|court|ct|place|pl|company|associates|builders|homes|estates|village|commons|"
+    r"library|field|memorial|foundation|bridge|mill|creek|station|building|square|plaza|construction|"
+    r"electric|engineering|landscaping|contracting|properties|development|group|law|realty|museum|"
+    r"stadium|arena|institute|university|college|academy|hospital|clinic)\b")
+PERSON_OK_BEFORE = re.compile(r"(?i:\bgeneral|\bfort|\bmount|\bmt\.?|\bsaint|\bst\.?|\bport|\blake)\s+$")
+
+
+GONE = '\x00'   # marks where a name came out, so only its own "of" or "by" goes too
+EMAIL = re.compile(r'[\w.+-]+@[\w-]+(?:\.[\w-]+)+')
+PHONE = re.compile(r'(?<!\d)\(?\d{3}\)?[\s.-]?\d{3}[\s.-]\d{4}(?!\d)')
+
+
+def _drop_person(m):
+    tail = m.string[m.end():m.end() + 30]
+    before = m.string[max(0, m.start() - 10):m.start()]
+    if NAMED_PLACE.match(tail) or PERSON_OK_BEFORE.search(before):
+        return m.group(0)
+    prep = re.match(r'(?:by|with|from)\s+', m.group(0))
+    if prep and re.search(r"['\u2019]s$", m.group(0)):    # "with Sen. Kane's staff" -> "with staff"
+        return prep.group(0)
+    return GONE
+
+
+def scrub_names(text):
+    t = PERSON.sub(_drop_person, text or '')
+    t = PHONE.sub(GONE, EMAIL.sub(GONE, t))
+    if GONE not in t:
+        return re.sub(r'\s{2,}', ' ', t).strip()
+    t = re.sub(r'\b(?:of|to|by|from|at)\s+' + GONE, GONE, t)
+    t = re.sub(r'\s*' + GONE + r'(?:\s*(?:,|&|and|/|[-\u2013])?\s*' + GONE + r')*', GONE, t)
+    t = re.sub(r'(?:\s*[-\u2013,]\s*)?' + GONE + r'\s*(?=[,;:.)]|$)', '', t)   # "Chair Lisa Kearns," -> "Chair,"
+    t = re.sub(r'^\s*' + GONE + r'\s*[,:]?\s*', '', t)
+    t = t.replace(GONE, ' ')
+    t = re.sub(r'\s+([,;.:])', r'\1', t)
+    return re.sub(r'\s{2,}', ' ', t).strip(' ,;:-\u2013&/')
+
+
+def scrub_private(text):
+    return scrub_names(scrub_addresses(text))
+
+
 def topics_for(text):
     return [label for label, rx in TOPIC_RES if rx.search(text or '')]
 
 
 def tag_meeting(m):
-    m['title'] = scrub_addresses(m.get('title', ''))
-    m['lines'] = [s for s in (scrub_addresses(ln) for ln in m.get('lines', [])) if len(s) >= 8]
+    m['title'] = scrub_private(m.get('title', ''))
+    m['lines'] = [s for s in (scrub_private(ln) for ln in m.get('lines', [])) if len(s) >= 8]
     m['items'] = [{'text': ln, 'topics': topics_for(ln)} for ln in m['lines']]
     m['topics'] = sorted({t for it in m['items'] for t in it['topics']} | set(topics_for(m['title'])),
                          key=[t for t, _ in TOPICS].index)
@@ -529,7 +590,7 @@ def render_agenda_page(meetings, status, area_config, today=None, now_utc=None):
 {up_html}
 {recent_html}
 <h2>Where this comes from</h2>
-<p class="fine">Each morning LocalSpot reads the agendas these places post on their own websites. Lines are shown as posted, except that house numbers and parcel numbers are left off, and matched to topics by their words, so some will be missed or marked loosely. This is a convenience, not legal notice: always check the posted agenda, which can change up to the meeting.</p>
+<p class="fine">Each morning LocalSpot reads the agendas these places post on their own websites. Lines are shown as posted, except that people's names, house numbers and parcel numbers are left off, and matched to topics by their words, so some will be missed or marked loosely. This is a convenience, not legal notice: always check the posted agenda, which can change up to the meeting.</p>
 <ul class="sources">{''.join(src_rows)}</ul>
 <footer>LocalSpot &middot; <a href="{base_url}/">Everything happening in {e(area_name)} &rarr;</a></footer>
 {FILTER_JS}"""
