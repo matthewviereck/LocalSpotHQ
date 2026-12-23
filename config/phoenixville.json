@@ -5,6 +5,15 @@
   "facebook_page": "https://www.facebook.com/LocalSpotPhoenixville",
   "weather_page": {"enabled": true},
   "kids_page": {"enabled": true},
+  "agenda_page": {
+    "enabled": false,
+    "sources": [
+      {"name": "Phoenixville Borough", "kind": "civicclerk", "tenant": "phoenixvillepa", "site": "https://phoenixvillepa.portal.civicclerk.com/"},
+      {"name": "Phoenixville Regional Planning Commission", "kind": "civicplus", "base": "https://www.phoenixville.org", "site": "https://www.phoenixville.org/AgendaCenter"},
+      {"name": "Schuylkill Township", "kind": "civicplus", "base": "https://www.schuylkilltwp.org", "site": "https://www.schuylkilltwp.org/AgendaCenter"},
+      {"name": "Charlestown Township", "kind": "civicplus", "base": "https://www.charlestowntwp.org", "site": "https://www.charlestowntwp.org/AgendaCenter"}
+    ]
+  },
   "snow_day": {
     "enabled": true,
     "alerts": false,

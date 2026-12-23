@@ -4,6 +4,15 @@
   "slug": "west-chester",
   "weather_page": {"enabled": true},
   "kids_page": {"enabled": true},
+  "agenda_page": {
+    "enabled": false,
+    "sources": [
+      {"name": "West Chester Borough", "kind": "civicclerk", "tenant": "westchesterpa", "site": "https://westchesterpa.portal.civicclerk.com/"},
+      {"name": "West Goshen Township", "kind": "civicplus", "base": "https://www.westgoshen.org", "site": "https://www.westgoshen.org/AgendaCenter"},
+      {"name": "East Bradford Township", "kind": "civicplus", "base": "https://www.eastbradford.org", "site": "https://www.eastbradford.org/AgendaCenter"},
+      {"name": "West Whiteland Township", "kind": "civicplus", "base": "https://www.westwhiteland.org", "site": "https://www.westwhiteland.org/AgendaCenter"}
+    ]
+  },
   "snow_day": {
     "enabled": true,
     "alerts": false,
