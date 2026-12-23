@@ -243,12 +243,72 @@ def agenda_lines(text, skip=()):
     return out
 
 
+# No home addresses on our page (his rule, 2026-12-23): the house number
+# comes off ("123 Main Street" shows as "Main Street", so a street search
+# still works) and parcel numbers come off entirely. The posted agenda,
+# linked from every meeting, still has them.
+STREET_END = (r'(?i:street|st|road|rd|avenue|ave|lane|ln|drive|dr|boulevard|blvd|pike|way|'
+              r'court|ct|circle|cir|place|pl|terrace|ter|highway|hwy|trail|trl|parkway|pkwy|'
+              r'alley|run|square|sq|crossing|xing)\b')
+HOUSE_NO = re.compile(
+    r'(?<![\$\d,.#/-])\b\d{1,6}[A-Za-z]?(?:\s*(?:-|&|and|to)\s*\d{1,6}[A-Za-z]?)?\s+'
+    r'(?=(?:[NSEW]\.?\s+|(?i:north|south|east|west)\s+)?(?:[A-Z0-9][\w\'.]*\s+){1,4}' + STREET_END +
+    r'|(?:[a-z][\w\'.]*\s+){1,3}' + STREET_END + ')')
+# A number right before a place name with no street word ("156 Grenway",
+# "401 Clover Mill"): years, times and counts ("48 Townhomes") are kept.
+COUNT_WORDS = ('units|unit|townhomes|townhouses|homes|houses|apartments|dwellings?|lots?|acres?|feet|'
+               'spaces|parking|seats|members?|vacanc(?:y|ies)|minutes|days|years|hours|weeks|months|'
+               'percent|trees|students|residents|single|twin|cars?|vehicles|miles|stories|story|beds|'
+               'bedrooms|rooms|ward|passcode|people|employees|jobs|signatures|properties|parcels|'
+               'january|february|march|april|may|june|july|august|september|october|november|december')
+BARE_HOUSE_NO = re.compile(
+    r'(?<![\$\d,.#/:-])(?<!\d\s)\b(?!(?:19|20)\d\d\b)\d{2,5}[A-Za-z]?\s+'
+    r'(?=[A-Z][a-z]+\b)(?!(?i:' + COUNT_WORDS + r')\b)')
+MAIL_TAIL = re.compile(r'\b(?i:suite|ste\.?|unit|apt\.?)\s*#?\s*\d+\w*|'
+                       r'(?<=[A-Za-z])\s+\d{5}(?:-\d{4})?\b(?!\s*(?i:' + COUNT_WORDS + r'))')
+PARCEL = re.compile(
+    r'\(?\b(?i:UPI|tax\s+map\s+parcel|tax\s+parcel|parcel|TPN)s?\s*(?i:nos?\.?|numbers?|#)?\s*:?\s*'
+    r'[\d][\d\-.]*(?:\s*(?:,|&|and)\s*[\d][\d\-.]*)*\)?')
+UPI_NO = re.compile(r'\b\d{1,2}-\d{1,2}[A-Z]?-\d{1,4}(?:\.\d{1,4}[A-Z]?)?\b')   # Chester County style
+
+
+NOT_A_HOUSE = re.compile(r'(?i:chapter|section|title|route|rt\.?|sr|ordinance|resolution|phase|item|'
+                         r'no\.?|number|district|ward|article|page|bill|act|lot|unit|exhibit|appendix)\s*$')
+
+
+def _drop_number(m):
+    before = m.string[max(0, m.start() - 14):m.start()]
+    if NOT_A_HOUSE.search(before) or re.match(r'20(?:2[5-9]|30)\s', m.group(0)):   # "2027 Trail Blazer Run"
+        return m.group(0)
+    return ''
+
+
+def _drop_bare_number(m):
+    before = m.string[max(0, m.start() - 20):m.start()]
+    if re.search(r'[A-Z][\w.]*\s+$', before):      # part of a name: "America 250 Committee"
+        return m.group(0)
+    return _drop_number(m)
+
+
+def scrub_addresses(text):
+    t = HOUSE_NO.sub(_drop_number, text or '')
+    t = MAIL_TAIL.sub('', BARE_HOUSE_NO.sub(_drop_bare_number, t))
+    t = UPI_NO.sub('', PARCEL.sub('', t))
+    t = re.sub(r'\(\s*[,;]?\s*\)', '', t)
+    t = re.sub(r'\s*[-\u2013]\s*(?=[:;,])', '', t)
+    t = re.sub(r'\s+([,;.])', r'\1', t)
+    t = re.sub(r'([,;])\s*(?=[,;])', '', t)
+    return re.sub(r'\s{2,}', ' ', t).strip(' ,;')
+
+
 def topics_for(text):
     return [label for label, rx in TOPIC_RES if rx.search(text or '')]
 
 
 def tag_meeting(m):
-    m['items'] = [{'text': ln, 'topics': topics_for(ln)} for ln in m.get('lines', [])]
+    m['title'] = scrub_addresses(m.get('title', ''))
+    m['lines'] = [s for s in (scrub_addresses(ln) for ln in m.get('lines', [])) if len(s) >= 8]
+    m['items'] = [{'text': ln, 'topics': topics_for(ln)} for ln in m['lines']]
     m['topics'] = sorted({t for it in m['items'] for t in it['topics']} | set(topics_for(m['title'])),
                          key=[t for t, _ in TOPICS].index)
     return m
@@ -469,7 +529,7 @@ def render_agenda_page(meetings, status, area_config, today=None, now_utc=None):
 {up_html}
 {recent_html}
 <h2>Where this comes from</h2>
-<p class="fine">Each morning LocalSpot reads the agendas these places post on their own websites. Lines are shown as posted and matched to topics by their words, so some will be missed or marked loosely. This is a convenience, not legal notice: always check the posted agenda, which can change up to the meeting.</p>
+<p class="fine">Each morning LocalSpot reads the agendas these places post on their own websites. Lines are shown as posted, except that house numbers and parcel numbers are left off, and matched to topics by their words, so some will be missed or marked loosely. This is a convenience, not legal notice: always check the posted agenda, which can change up to the meeting.</p>
 <ul class="sources">{''.join(src_rows)}</ul>
 <footer>LocalSpot &middot; <a href="{base_url}/">Everything happening in {e(area_name)} &rarr;</a></footer>
 {FILTER_JS}"""

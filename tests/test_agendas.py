@@ -110,6 +110,40 @@ class LineTests(unittest.TestCase):
         self.assertIn('Parks and open space', ag.topics_for('Reeves Park trail repairs'))
 
 
+class AddressTests(unittest.TestCase):
+    """No home addresses on the page: house and parcel numbers come off,
+    street names stay so a street search still works."""
+
+    def test_house_and_parcel_numbers_removed(self):
+        cases = {
+            'Zoning Hearing Board Application: 80 Jug Hollow Road': 'Zoning Hearing Board Application: Jug Hollow Road',
+            '400 Taylor Street - 15-4-37.1: The application': 'Taylor Street: The application',
+            'Conditional Use for 810 Downingtown Pike': 'Conditional Use for Downingtown Pike',
+            '615-617 S Walnut Street': 'S Walnut Street',
+            'Address: 60 W. Boot Rd.': 'Address: W. Boot Rd.',
+            'Designated HR: 156 Grenway': 'Designated HR: Grenway',
+            'Variance, Tax Parcel No. 15-9-123, rear yard': 'Variance, rear yard',
+            '11 General Warren Boulevard, Suite 1': 'General Warren Boulevard',
+            'Charlestown, PA 19355': 'Charlestown, PA',
+        }
+        for before, after in cases.items():
+            self.assertEqual(ag.scrub_addresses(before), after, before)
+
+    def test_years_counts_and_codes_kept(self):
+        for keep in ('2027 Trail Blazer Run', 'America 250 Committee', 'Plan for 48 Townhomes on 12 Acres',
+                     'Historical Commission: 2 Vacancies', 'Chapter 73 Noise', 'Phase 1 Construction',
+                     'Approve $2,500 Main Street grant', 'Approval of October 22, 2026 Minutes',
+                     'Hold 3 parking spaces on the drive'):
+            self.assertEqual(ag.scrub_addresses(keep), keep)
+
+    def test_meeting_lines_scrubbed(self):
+        m = ag.tag_meeting({'title': 'Zoning Hearing: 41 Dickson Drive', 'lines': ag.agenda_lines(AGENDA_TEXT)})
+        text = ' | '.join([m['title']] + [it['text'] for it in m['items']])
+        for gone in ('400 Taylor', '41 Dickson'):
+            self.assertNotIn(gone, text)
+        self.assertIn('Taylor Street', text)
+
+
 class ReadTests(unittest.TestCase):
     def test_reads_both_kinds(self):
         meetings, status = ag.read_sources(ON, today=TODAY, session=FakeSession())
