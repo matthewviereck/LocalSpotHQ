@@ -429,7 +429,7 @@ def read_sources(area_config, today=None, session=None, cache=None):
 # ---------- the page ----------
 
 AGENDA_CSS = """
-body{max-width:720px}
+body{max-width:var(--wrap)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 6px}
 .chip{border:1px solid var(--rule);background:var(--paper,#fff);color:var(--ink);border-radius:999px;
 padding:6px 12px;font:600 14px/1.2 var(--display);letter-spacing:0;text-transform:none;cursor:pointer}
