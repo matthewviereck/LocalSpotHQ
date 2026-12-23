@@ -145,6 +145,8 @@ class AddressTests(unittest.TestCase):
             'Meet with Sen. Kane\'s staff to discuss': 'Meet with staff to discuss',
             'Lillian L. DeBaptiste, Mayor': 'Mayor',
             'Call 610-555-0100 for info': 'Call for info',
+            'Accept Resignation of Earl Cram from the Council': 'Accept Resignation from the Council',
+            'Appoint Zelda Quark to the Board': 'Appoint to the Board',
             'Committee: 2 Vacancies Andrea Conti - Borough Resident': 'Committee: 2 Vacancies - Borough Resident',
         }
         for before, after in cases.items():
@@ -152,7 +154,7 @@ class AddressTests(unittest.TestCase):
 
     def test_business_and_place_names_kept(self):
         for keep in ('Quote from Charles A. Higgins & Sons, Inc.', 'Designated HR: Joseph Price House',
-                     'General Warren Boulevard', 'Washington Street paving',
+                     'General Warren Boulevard', 'Washington Street paving', 'Appoint Borough Solicitor for 2027',
                      'Consider the adoption of, and if approved', 'Minutes from: November 5, 2026'):
             self.assertEqual(ag.scrub_private(keep), keep)
 

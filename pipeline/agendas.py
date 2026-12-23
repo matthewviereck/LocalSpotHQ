@@ -318,6 +318,11 @@ PERSON = re.compile(
     r"(?:\b(?:by|with|from)\s+)?\b(?:(?:Mr|Mrs|Ms|Miss|Dr|Sen|Rep)\.?\s+(?:[A-Z][a-z]+\s+)?" + SURNAME +
     r"|(?:" + '|'.join(_first_names()) + r")(?:\s+[A-Z]\.)?\s+" + SURNAME + r"(?:,?\s+(?:Jr|Sr|II|III)\b\.?)?)"
     r"(?:['\u2019]s\b)?")
+# Any two-word name right after these words, given name known or not.
+ROLE_NAME = re.compile(r"\b((?i:(?:resignation|appointment|hiring|retirement|promotion) of|re-?appoint|appoint|hire))\s+"
+                       r"(?!(?i:borough|township|county|planning|zoning|the|a|an|new|interim|acting)\b)[A-Z][a-z]+(?:\s+[A-Z]\.)?\s+"
+                       r"(?!(?i:solicitor|engineer|auditors?|manager|secretary|treasurer|commission|board|committee|"
+                       r"council|officer|chief|director|members?|consultant|firm)\b)" + SURNAME + r"\b")
 NAMED_PLACE = re.compile(
     r"\s*(?:&|and\s+Sons|,?\s*(?:Inc|LLC|LLP|LP|Co|Corp)\b)|\s+(?i:house|farm|park|school|elementary|"
     r"middle|hall|center|centre|church|trail|street|st|road|rd|avenue|ave|lane|ln|drive|dr|boulevard|"
@@ -345,11 +350,13 @@ def _drop_person(m):
 
 
 def scrub_names(text):
-    t = PERSON.sub(_drop_person, text or '')
+    t = ROLE_NAME.sub(lambda m: m.group(1) + ' ' + GONE, text or '')
+    t = PERSON.sub(_drop_person, t)
     t = PHONE.sub(GONE, EMAIL.sub(GONE, t))
     if GONE not in t:
         return re.sub(r'\s{2,}', ' ', t).strip()
     t = re.sub(r'\b(?:of|to|by|from|at)\s+' + GONE, GONE, t)
+    t = re.sub(r'\b((?i:resignation|appointment|hiring|retirement|promotion))' + GONE, r'\1 ', t)
     t = re.sub(r'\s*' + GONE + r'(?:\s*(?:,|&|and|/|[-\u2013])?\s*' + GONE + r')*', GONE, t)
     t = re.sub(r'(?:\s*[-\u2013,]\s*)?' + GONE + r'\s*(?=[,;:.)]|$)', '', t)   # "Chair Lisa Kearns," -> "Chair,"
     t = re.sub(r'^\s*' + GONE + r'\s*[,:]?\s*', '', t)
