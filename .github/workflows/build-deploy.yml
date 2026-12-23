@@ -63,6 +63,11 @@ jobs:
       - name: Build hub page
         run: python pipeline/hub.py
 
+      # The host caches localspot.css for a week under its plain address, so
+      # every page links it with a version that changes when the styles do.
+      - name: Stamp stylesheet links
+        run: python pipeline/cssversion.py
+
       - name: Verify build output
         run: |
           test -s output/phoenixville/index.html
@@ -74,6 +79,8 @@ jobs:
           test -s output/west_chester/index.html
           test -s output/index.html
           test -s output/localspot.css
+          grep -q 'localspot.css?v=' output/index.html
+          grep -q 'localspot.css?v=' output/phoenixville/this-weekend/index.html
           python -m unittest tests.test_hub tests.test_brand
           grep -q 'id="signup-form"' output/index.html
           test -s output/sitemap.xml
