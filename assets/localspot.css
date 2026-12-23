@@ -457,6 +457,7 @@ h3 { font-size: 17px; letter-spacing: -.01em; }
 /* ---------- promoted pins + email signup ---------- */
 .chip-promo { background: var(--now-wash); color: var(--now); }
 .signup { display: flex; gap: 8px; }
+.signup[hidden] { display: none; }
 .signup input {
   flex: 1;
   min-width: 0;
