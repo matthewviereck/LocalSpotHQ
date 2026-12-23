@@ -401,7 +401,7 @@ def render_page(prediction, area_config, signup_html=''):
 <link rel="apple-touch-icon" href="../icon-180.png">
 <link rel="stylesheet" href="../localspot.css">
 <style>
-body{{max-width:680px;margin:0 auto;padding:24px 16px}}
+body{{max-width:var(--wrap);margin:0 auto;padding:24px 16px}}
 .crumb{{font-size:13px;color:var(--ink-faint)}}
 .crumb a{{color:var(--ink-faint);text-decoration:none}}
 h1{{font-size:clamp(26px,5vw,36px);margin-bottom:4px}}
