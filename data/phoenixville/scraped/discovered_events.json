@@ -1,35 +1,5 @@
 [
   {
-    "id": "discovered_die_hard_film_colonial_20261223",
-    "type": "event",
-    "title": "Die Hard – Holiday Film Series Finale at Colonial Theatre",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "Dec 23, 2026",
-    "attributes": {
-      "category": "Festival",
-      "vibes": [
-        "Holiday Film",
-        "Bruce Willis",
-        "Action",
-        "Christmas Movie Debate",
-        "Cult Classic",
-        "Indoor",
-        "Phoenixville"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/films/cult-cinema/die-hard/"
-  },
-  {
     "id": "discovered_start_making_sense_colonial_20261226",
     "type": "event",
     "title": "Start Making Sense – Talking Heads Tribute at Colonial Theatre",
