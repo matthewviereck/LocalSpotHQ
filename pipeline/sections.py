@@ -422,4 +422,7 @@ def footer_links(area_config):
         out.append('<a href="kids/">Kids</a>')
     if snow_day_on(area_config):
         out.append('<a href="snow-day/">Snow day chance</a>')
+    from pipeline.agendas import agenda_on
+    if agenda_on(area_config):
+        out.append('<a href="agenda/">Agendas</a>')
     return '\n            '.join(out)
