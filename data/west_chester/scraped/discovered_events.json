@@ -2240,5 +2240,31 @@
       "image": ""
     },
     "action_link": "https://www.brandywine.org/museum/events/creative-escapes-fiber-arts-circle"
+  },
+  {
+    "id": "discovered_cchc_discovery_in_the_dark_20270123",
+    "type": "event",
+    "title": "Discovery in the Dark (A Children's Event)",
+    "venue_info": {
+      "name": "Chester County History Center, West Chester",
+      "location": {
+        "lat": 39.9622,
+        "lng": -75.6055
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family",
+        "Indoor"
+      ],
+      "price": "$10",
+      "time": "5:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://tickettailor.com/events/chestercountyhistorycenter/2593960"
   }
 ]
