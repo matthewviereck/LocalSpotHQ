@@ -7,6 +7,7 @@ until the data says live.
 
 import copy
 import json
+import re
 import os
 import shutil
 import subprocess
@@ -168,9 +169,35 @@ class Page(unittest.TestCase):
     def test_picks_never_leave_the_browser_and_the_page_says_so(self):
         _, page = self.build(DATA)
         self.assertNotIn('camp_pick', page)
-        self.assertEqual(page.count('track('), 2)   # the definition and camp_click
-        self.assertIn('Your picks are saved in this browser and are not sent to us.', page)
+        # The definition, camp_click, and a bare count of builds with nothing about the family.
+        self.assertEqual(page.count('track('), 3)
+        self.assertIn('track("summer_build", {});', page)
+        self.assertIn('Your picks, and anything you enter in the builder, are saved in this browser and are not sent to us.', page)
         self.assertNotIn('nowhere else', page)
+
+    def test_builder_form_and_what_it_leaves_out(self):
+        undated = dict(CAMP, id='undated', name='Undated Camp', weeks_year=None, weeks=[], day=None)
+        no_ages = dict(CAMP, id='no-ages', name='No Ages Camp', age_min=None, age_max=None)
+        _, page = self.build(dict(DATA, camps=[CAMP, undated, no_ages]))
+        builder = page.split('id="builder"', 1)[1].split('<section class="plan"', 1)[0]
+        for control in ('id="b-kids"', 'id="b-weeks"', 'id="b-day"', 'id="b-budget"', 'id="b-miles"',
+                        'id="b-towns"', 'id="b-together"', 'id="b-cap"', 'id="b-go"', 'id="b-undo"'):
+            self.assertIn(control, builder)
+        self.assertIn('Build my summer', builder)
+        self.assertIn('The builder uses the 1 camps on the grid that post their weeks and ages.', builder)
+        self.assertIn('the 1 camp below the grid (no dates posted)', builder)
+        self.assertIn('the 1 on the grid with no ages posted', builder)
+        self.assertEqual(builder.count('aria-pressed="true"'), 11)   # every week starts as needing camp
+
+    def test_copy_has_no_dashes(self):
+        _, page = self.build(DATA)
+        text = page.split('<body>', 1)[1].split('<script>', 1)[0]
+        script = page.rsplit('<script>', 1)[1].split('</script>', 1)[0]
+        strings = re.findall(r'"((?:[^"\\\n]|\\.)*)"', script)
+        for chunk in [text] + strings:
+            self.assertNotIn('\u2014', chunk)
+            self.assertNotIn('\u2013', chunk)
+            self.assertNotIn(' - ', chunk)
 
     def test_page_script_parses(self):
         node = shutil.which('node')
@@ -267,6 +294,31 @@ eq(matches(by.both, {day: "full", max: "300"}), false, "full day price over the 
 eq(matches(by.both, {max: "300"}), true, "either day uses the lower price");
 eq(matches(by.free, {max: "200"}), true, "no price posted stays visible");
 eq(matches(by.half, {week: 2}), false, "week filter");
+
+// Builder state from storage: junk is dropped, a child placed on a week no longer picked is
+// dropped, and the form keeps only values it could have set.
+var b0 = sanitize({picks: {full: [W[0]]},
+  b: {kids: [7, 9], built: [{k: 1, id: "full", iso: W[0], day: "full"}, {k: 5, id: "full", iso: W[0], day: "full"},
+                            {k: 0, id: "half", iso: W[1], day: "half"}], added: {full: [W[0]], half: [W[1]]}},
+  form: {kids: [7, "x", 99], weeks: [0, 0, 9, 2], day: "nope", budget: -5, miles: 7, towns: ["A", "Z"], together: "yes", cap: 0}}, D);
+eq(b0.b, {kids: [7, 9], built: [{k: 1, id: "full", iso: W[0], day: "full"}], added: {full: [W[0]]}}, "build state");
+eq(b0.form, {kids: [7], weeks: [0, 2], day: "full", budget: null, miles: null, towns: ["A"], together: false, cap: null}, "form state");
+eq(sanitize({picks: {}, b: {kids: [2]}}, D).b, undefined, "an age the form can't set drops the build");
+
+// Totals with two children: the parent's own pick is one child at the week price, each child the
+// build placed is a seat at the price for the day it chose.
+var sb = summarize({full: [W[0]], both: [W[2]]}, D, {kids: [6, 8],
+  built: [{k: 1, id: "full", iso: W[0], day: "full"}, {k: 0, id: "both", iso: W[2], day: "half"}, {k: 1, id: "both", iso: W[2], day: "half"}],
+  added: {both: [W[2]]}});
+eq([sb.total, sb.covered, sb.part, sb.cover[0].n, sb.cover[2].n, sb.overlap], [1100, 2, [], 2, 2, []], "two children");
+eq(summarize({full: [W[1]]}, D, {kids: [6, 8], built: [], added: {}}).part, [1], "one of two children covered");
+
+// Ages by day type, and the day a child goes when either will do.
+var dg = camp("dg", "both", [0], {amin: 4, amax: 12, full: [6, 12], half: [4, 6], price: 300});
+eq([takesAge(dg, "full", 5), takesAge(dg, "half", 5), dayFor(dg, "either", 5), dayFor(dg, "either", 8), dayFor(dg, "full", 5)],
+   [false, true, "half", "full", null], "day ages");
+eq(matches(dg, {age: "5", day: "full"}), false, "filter uses the full day ages");
+eq(matches(dg, {age: "5"}), true, "any day type that takes the age");
 console.log("OK");
 """
 

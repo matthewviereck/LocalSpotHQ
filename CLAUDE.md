@@ -251,6 +251,21 @@ A town may set `dining_group` to share a neighbor's restaurant pool
   in `tests/test_camp_pages.py`; keep DOM code out of it. Saved picks are ISO
   Mondays and are re-checked against the camp's weeks on every load, so a
   camp that changes its schedule can't leave a ghost week behind.
+- **Build my summer** (`buildSummer` and `explain` in `LOGIC_JS`) fills the
+  grid for a family in the browser: children's ages, weeks, day type,
+  budget, towns or distance, siblings together, most weeks at one camp. Order
+  of what counts: most child weeks filled, then weeks together (if asked),
+  then fewest unpriced weeks, then cost. It is exact: each week's choices for
+  all children, then a table over the weeks under the budget (or a small flow
+  per child when there is a per camp limit); whole sessions and blocks of
+  weeks are mended by splitting and solving again. The parent's own picks
+  never move. It uses only camps with weeks on the grid and posted ages;
+  optional `full_age_min` / `half_age_max` style fields give ages by day type.
+  Every open week says why, naming a limit only when taking it away fills
+  that week, and every change it offers is a solve it has already run.
+  `tests/camp_build_check.py` is an independent checker (Python, no shared
+  code) that every test plan goes through, with a small exact oracle; keep it
+  independent. GA4 gets only `summer_build` with no parameters.
 
 ## Vault: log meaningful work without being asked
 
