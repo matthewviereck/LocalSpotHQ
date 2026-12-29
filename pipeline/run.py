@@ -212,9 +212,12 @@ def run_area(area_id):
     weather_live = generate_weather_page(output_dir, config)
     kids_live = generate_kids_page(formatted_output, os.path.join(data_dir, 'guides.json'),
                                    output_dir, config, camps_live=camps_live)
+    # Township and borough agendas: off unless agenda_page.enabled.
+    from pipeline.agendas import generate_agenda_page
+    agenda_live = generate_agenda_page(output_dir, config)
     generate_area_sitemap(output_dir, config, event_slugs, guide_slugs, plan_slugs, case_slugs,
                           camps_live=camps_live, snow_day_live=snow_day_live,
-                          weather_live=weather_live, kids_live=kids_live)
+                          weather_live=weather_live, kids_live=kids_live, agenda_live=agenda_live)
 
     # Step 9a: Every slug that was ever published but isn't in this build
     # gets a 301, a stub or a 410 (output/<area>/.htaccess + stub pages).

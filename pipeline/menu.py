@@ -27,6 +27,7 @@ import os
 import re
 
 from pipeline import sections
+from pipeline.agendas import agenda_on
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MARK = 'data-site-menu'
@@ -125,6 +126,8 @@ def town_items(area_config, guides=True, camps=False):
         items.append(('Snow day chance', base + 'snow-day/', False))
     if camps:
         items.append(('Summer camps', base + 'camps/', False))
+    if agenda_on(area_config):
+        items.append(('Agendas', base + 'agenda/', False))
     items.append(('News', base + '#news', False))
     items.append(('Places', base + '#do', False))
     if guides:
@@ -133,7 +136,7 @@ def town_items(area_config, guides=True, camps=False):
     return items
 
 
-ROW = ('Home', 'Events', 'Weekend', 'Kids', 'Weather', 'News', 'Places', 'Guides', 'Board')
+ROW = ('Home', 'Events', 'Weekend', 'Kids', 'Weather', 'News', 'Places', 'Guides', 'Agendas', 'Board')
 IN_PAGE = {'Home': 'today', 'Events': 'events', 'News': 'news', 'Places': 'do', 'Board': 'community'}
 
 
