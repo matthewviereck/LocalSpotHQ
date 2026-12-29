@@ -26,16 +26,9 @@
       "hidden_test": "Hidden Delaware area set up 2026-12-29, on a local branch only. Never built by the deploy workflow, not in the sitemap, linked from nowhere. Going public is its own pull request; see the launch bar in the vault note LocalSpot Delaware Areas 2026-12-29."
     },
     {
-      "id": "newark",
-      "name": "Newark",
-      "slug": "newark-de",
-      "enabled": false,
-      "hidden_test": "Hidden Delaware area set up 2026-12-29, on a local branch only. Never built by the deploy workflow, not in the sitemap, linked from nowhere. Going public is its own pull request; see the launch bar in the vault note LocalSpot Delaware Areas 2026-12-29."
-    },
-    {
-      "id": "wilmington",
-      "name": "Wilmington",
-      "slug": "wilmington-de",
+      "id": "wilmington_newark",
+      "name": "Wilmington and Newark",
+      "slug": "wilmington-newark",
       "enabled": false,
       "hidden_test": "Hidden Delaware area set up 2026-12-29, on a local branch only. Never built by the deploy workflow, not in the sitemap, linked from nowhere. Going public is its own pull request; see the launch bar in the vault note LocalSpot Delaware Areas 2026-12-29."
     }

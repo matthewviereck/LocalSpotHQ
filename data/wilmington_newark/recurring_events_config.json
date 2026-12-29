@@ -33,6 +33,38 @@
         11
       ],
       "link": "https://www.newcastlehistory.org/fourthfridays"
+    },
+    {
+      "type": "weekly",
+      "id_prefix": "newark_coop_market",
+      "title": "Newark Co-op Farmers Market",
+      "venue": "Newark Shopping Center, 230 E Main St, Newark",
+      "location": {
+        "lat": 39.6837,
+        "lng": -75.7448
+      },
+      "category": "Farmers Market",
+      "vibes": [
+        "Outdoor",
+        "Local"
+      ],
+      "weekday": "sunday",
+      "time": "9:30am-2pm",
+      "active_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "link": "https://www.newark.coop/events-and-calendar",
+      "price": "Free Entry",
+      "skip_dates": [
+        "2027-07-04",
+        "2027-11-28"
+      ]
     }
   ]
 }

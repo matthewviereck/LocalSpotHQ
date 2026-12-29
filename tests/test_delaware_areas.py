@@ -16,7 +16,7 @@ from scrapers import delaware_venues as dv
 from scripts.check_feed_robots import parse_robots, verdict
 
 REPO = geo.REPO
-AREAS = ('delaware_beaches', 'newark', 'wilmington')
+AREAS = ('delaware_beaches', 'wilmington_newark')
 
 GRAND = '''<div class="match-height"><a href="/productions/7"><img src="x.jpg"></a>
 <div class="production-name">BROADWAY IN WILMINGTON PRESENTS: A BEAUTIFUL NOISE</div>
@@ -170,7 +170,7 @@ class FeedSettings(unittest.TestCase):
                           for e in events], [('Lady Day', 'Feb 5 - 28, 2027', 'Select dates')])
 
     def test_weather_reads_the_area_not_its_namesake(self):
-        for area in ('delaware_beaches', 'newark', 'wilmington'):
+        for area in AREAS:
             script = weather_place(load_area_config(area))
             lat = float(re.search(r'latitude: ([\d.]+)', script).group(1))
             self.assertTrue(38.4 < lat < 39.85, area)
@@ -218,13 +218,14 @@ class HiddenAreas(unittest.TestCase):
     def test_live_areas_never_mention_them(self):
         for area in ('phoenixville', 'west_chester', 'main_line'):
             text = json.dumps(load(f'config/{area}.json'))
-            for word in AREAS + ('newark-de', 'wilmington-de', 'delaware-beaches'):
+            for word in AREAS + ('wilmington-newark', 'delaware-beaches'):
                 self.assertNotIn(word, text)
 
     def test_configs_are_sound(self):
         for area in AREAS:
             cfg = load(f'config/{area}.json')
             self.assertEqual((cfg['id'], cfg['state']), (area, 'DE'))
+            self.assertTrue(cfg['name_is_region'])   # neither name is a town's
             self.assertEqual(cfg['slug'], self.areas[area]['slug'])
             names = [t['name'] for t in cfg['towns']]
             self.assertEqual(len(names), len(set(names)))
@@ -240,8 +241,8 @@ class HiddenAreas(unittest.TestCase):
                                            ensure_ascii=False), r' - |[–—]')
 
     def test_no_event_can_be_in_two_areas(self):
-        towns = {a: load(f'config/{a}.json') for a in ('newark', 'wilmington')}
-        for area, other in (('newark', 'wilmington'), ('wilmington', 'newark')):
+        towns = {a: load(f'config/{a}.json') for a in AREAS}
+        for area, other in (AREAS, AREAS[::-1]):
             for t in towns[area]['towns']:
                 ev = {'title': 'x', 'venue_info': {'location': {'lat': t['lat'], 'lng': t['lng']}}}
                 self.assertEqual(len(geo.route_events([dict(ev)], towns[area])[0]), 1, t)
