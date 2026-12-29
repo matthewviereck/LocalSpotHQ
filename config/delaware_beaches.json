@@ -115,6 +115,13 @@
     "lat": 38.7209,
     "lng": -75.076
   },
+  "weather_page": {
+    "enabled": true
+  },
+  "kids_page": {
+    "enabled": true
+  },
+  "map_edge": true,
   "hide_sections": [
     "news",
     "places"
@@ -153,6 +160,7 @@
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -206,6 +214,7 @@
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -250,6 +259,7 @@
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -294,6 +304,7 @@
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -338,6 +349,7 @@
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -382,6 +394,7 @@
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -426,6 +439,7 @@
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -470,6 +484,7 @@
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"

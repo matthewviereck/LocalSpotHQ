@@ -198,28 +198,17 @@ class Robots(unittest.TestCase):
             self.assertEqual(verdict(groups['*'], path)[0], ok, path)
 
 
-class HiddenAreas(unittest.TestCase):
-    """Nothing about these areas may reach a reader until they are switched on."""
+class LiveAreas(unittest.TestCase):
+    areas = {a['id']: a for a in load('config/areas.json')['areas']}
 
-    def setUp(self):
-        listed = load('config/areas.json')
-        self.areas = {a.get('id'): a for a in listed.get('areas', listed)}
-
-    def test_hidden_and_not_in_the_deploy_or_sitemap(self):
-        for area in AREAS:
-            self.assertIs(self.areas[area]['enabled'], False, area)
-        for folder, _, files in os.walk(os.path.join(REPO, '.github')):
-            for name in files:
-                with open(os.path.join(folder, name), encoding='utf-8') as f:
-                    text = f.read()
-                for area in AREAS:
-                    self.assertNotRegex(text, re.escape(area), name)
-
-    def test_live_areas_never_mention_them(self):
-        for area in ('phoenixville', 'west_chester', 'main_line'):
-            text = json.dumps(load(f'config/{area}.json'))
-            for word in AREAS + ('wilmington-newark', 'delaware-beaches'):
-                self.assertNotIn(word, text)
+    def test_every_job_knows_them(self):
+        for name in ('.github/workflows/build-deploy.yml', '.github/workflows/link-check.yml',
+                     '.github/workflows/thursday-digest.yml', 'deploy/send_digest.php'):
+            with open(os.path.join(REPO, name), encoding='utf-8') as f:
+                text = f.read()
+            for area in AREAS:
+                self.assertTrue(self.areas[area]['enabled'])
+                self.assertIn(self.areas[area]['slug'] if 'digest' in name else area, text, name)
 
     def test_configs_are_sound(self):
         for area in AREAS:
@@ -241,8 +230,9 @@ class HiddenAreas(unittest.TestCase):
                                            ensure_ascii=False), r' - |[–—]')
 
     def test_no_event_can_be_in_two_areas(self):
-        towns = {a: load(f'config/{a}.json') for a in AREAS}
-        for area, other in (AREAS, AREAS[::-1]):
+        towns = {a: load(f'config/{a}.json') for a in AREAS + ('west_chester',)}
+        for area, other in (AREAS, AREAS[::-1], ('wilmington_newark', 'west_chester'),
+                            ('west_chester', 'wilmington_newark')):
             for t in towns[area]['towns']:
                 ev = {'title': 'x', 'venue_info': {'location': {'lat': t['lat'], 'lng': t['lng']}}}
                 self.assertEqual(len(geo.route_events([dict(ev)], towns[area])[0]), 1, t)

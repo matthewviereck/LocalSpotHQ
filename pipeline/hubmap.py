@@ -64,21 +64,21 @@ def map_events(events, today):
 
 def map_data(blocks, today):
     """None when no area has a town roster (tests, or a broken config)."""
-    areas, every = [], []
+    areas, every, edge = [], [], []
     for b in blocks:
         towns = [{'n': t['name'], 'lat': t['lat'], 'lng': t['lng'],
                   'p': [round(v, 1) for v in project(t['lat'], t['lng'])]} for t in b.get('towns') or []]
         if not towns:
             continue
         pts = [tuple(t['p']) for t in towns]
-        every += pts
-        areas.append({'slug': b['slug'], 'name': b['name'], 'towns': towns, 'view': view(pts, 24, 130),
+        (edge if b.get('map_edge') else every).extend(pts)
+        areas.append({'slug': b['slug'], 'name': b['name'], 'edge': bool(b.get('map_edge')), 'towns': towns, 'view': view(pts, 50 if b.get('map_edge') else 24, 130),
                       'hull': 'M' + 'L'.join(f'{x:g} {y:g}' for x, y in hull(pts)) + 'Z',
                       'at': [round(sum(p[i] for p in pts) / len(pts), 1) for i in (0, 1)],
                       'events': map_events(b['events'], today)})
     if not areas:
         return None
-    return {'view': view(every, 34), 'areas': areas}
+    return {'view': view(every or edge, 34), 'areas': areas}
 
 
 def background():

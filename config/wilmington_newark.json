@@ -162,6 +162,12 @@
     "lat": 39.7391,
     "lng": -75.5398
   },
+  "weather_page": {
+    "enabled": true
+  },
+  "kids_page": {
+    "enabled": true
+  },
   "hide_sections": [
     "news",
     "places"
@@ -207,6 +213,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
@@ -249,6 +256,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -295,6 +303,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -341,6 +350,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -394,6 +404,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
@@ -436,6 +447,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -482,6 +494,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -1101,6 +1114,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -1142,6 +1156,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -1183,6 +1198,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -1224,6 +1240,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
@@ -1265,6 +1282,7 @@
           "late_shows": true,
           "crawl_delay": 10,
           "recase": true,
+          "may_be_empty": true,
           "title_category": {
             "embrace|graceful": "Community Event",
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"

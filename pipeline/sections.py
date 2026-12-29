@@ -306,8 +306,9 @@ def render_kids_page(events, guides, area_config, camps_live=False, today=None, 
     base_url = area_config['meta']['canonical_url'].rstrip('/')
     canonical = f"{base_url}/kids/"
     title = f"Things to Do With Kids Around {area_name}"
-    description = (f"Family and kids events around {in_state(area_name, area_config, ' ')} for the next month, "
-                   f"with school snow day chances, summer camps and family guides. Updated daily.")
+    description = (f"Family and kids events around {in_state(area_name, area_config, ' ')} for the next month"
+                   + (", with school snow day chances, summer camps and family guides" if snow_day_on(area_config) else "")
+                   + ". Updated daily.")
 
     picked = kid_events(events, today=today)
     if picked:
