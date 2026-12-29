@@ -236,7 +236,7 @@
         <section id="view-today" class="view active" aria-label="Home">
             <div class="masthead">
                 <p class="dateline" id="today-dateline">&nbsp;</p>
-                <h1>What&rsquo;s on near {{AREA_NAME}}</h1>
+                <h1>What&rsquo;s on {{NEAR_AREA}}</h1>
                 {{CLUSTER_LINE}}
                 {{NOW_TILES}}
             </div>
@@ -261,7 +261,7 @@
                     <p class="hubchips" id="hub-kids-chips"></p>
                 </section>
 
-                <section>
+                <section id="hub-news">
                     <div class="section-head">
                         <h2>News</h2>
                         <a class="more" href="#news" data-nav="news">All</a>
@@ -269,7 +269,7 @@
                     <div id="today-news"></div>
                 </section>
 
-                <section>
+                <section id="hub-placesec">
                     <div class="section-head">
                         <h2>Places and guides</h2>
                         <a class="more" href="#do" data-nav="do">All</a>
@@ -292,13 +292,13 @@
                 <section id="today-signup">
                     <div class="card card-pad">
                         <p class="eyebrow">The Thursday email</p>
-                        <p class="meta" style="margin:6px 0 10px;">What's on in {{AREA_NAME}} this week, every Thursday morning. One click to leave.</p>
+                        <p class="meta" style="margin:6px 0 10px;">What's on {{WHATS_ON}} this week, every Thursday morning. One click to leave.</p>
                         <form class="signup" id="signup-form"><input type="email" id="signup-email" placeholder="you@example.com" required autocomplete="email" aria-label="Email address"><button type="submit" class="btn btn-primary">Sign up</button></form>
                         <p class="meta" id="signup-done" hidden>You're on the list. First email arrives Thursday.</p>
                     </div>
                 </section>
 
-                <section>
+                <section id="hub-facts">
                     <div class="section-head"><h2>Good to know</h2></div>
                     <dl class="facts" id="today-facts"></dl>
                 </section>
@@ -427,6 +427,7 @@
     "use strict";
 
     const AREA = "{{AREA_NAME}}";
+    const HIDE = {{HIDE_SECTIONS}};
     const HAS_KIDS = !!document.querySelector('.tabbar a[href="kids/"]');
     const $  = (s, r) => (r || document).querySelector(s);
     const $$ = (s, r) => Array.prototype.slice.call((r || document).querySelectorAll(s));
@@ -540,6 +541,7 @@
 
         // news: headlines only here; the News view has the summaries
         const tn = $("#today-news");
+        if (HIDE.indexOf("news") >= 0) $("#hub-news").hidden = true;
         if (tn) {
             tn.innerHTML = newsData.length
                 ? newsData.slice(0, 3).map(n => '<a class="hubnews" href="' + (n.link ? esc(n.link) : "#news") + '"'
@@ -604,6 +606,7 @@
         if (outingsData.length) chips.push('<a href="#do" data-nav="do">Outdoors</a>');
         if (plansData.length)   chips.push('<a href="plans/">Plans</a>');
         el.innerHTML = chips.join("");
+        if (!chips.length) $("#hub-placesec").hidden = true;
     }
 
     function renderFacts() {
@@ -627,7 +630,7 @@
                 + (schools.mascot ? '<br><span class="meta">' + esc(schools.mascot) + "</span>" : "")));
         }
         el.innerHTML = out.join("") || "";
-        if (!out.length) el.style.display = "none";
+        if (!out.length) $("#hub-facts").hidden = true;
     }
     const fact = (dt, dd) => "<div class=\"fact\"><dt>" + dt + "</dt><dd>" + dd + "</dd></div>";
 

@@ -22,6 +22,7 @@
   "cluster": {"label": "Phoenixville area", "towns": ["Phoenixville", "Collegeville", "Royersford", "Oaks"]},
   "geo": {
     "radius_miles": 6,
+    "neighbors": ["main_line"],
     "tagline_towns": 5
   },
   "towns": [

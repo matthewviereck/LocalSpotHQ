@@ -8,6 +8,7 @@ import os
 from PIL import Image, ImageDraw, ImageFont
 
 from pipeline.feeds import weekend_events
+from pipeline.geo import in_area
 
 W, H = 1200, 630
 BLUE = (37, 99, 235)
@@ -70,7 +71,7 @@ def generate_weekend_card(events_file, output_dir, area_config):
 
     x = 70
     d.text((x, 56), 'THIS WEEKEND · ' + range_label.upper(), font=f_eyebrow, fill=BLUE_PALE)
-    d.text((x, 100), f'in {area_name}', font=f_title, fill=WHITE)
+    d.text((x, 100), in_area(area_config), font=f_title, fill=WHITE)
 
     # Round-robin across the weekend days so a busy Friday doesn't crowd
     # Saturday and Sunday off the card

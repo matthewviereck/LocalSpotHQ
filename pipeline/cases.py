@@ -208,7 +208,7 @@ def _head(title, description, canonical, area_name, depth, robots='index, follow
 
 def _signup(area_config):
     area_slug = area_config.get('slug') or area_config.get('id', '')
-    return (SIGNUP_HTML.replace('__AREA__', html.escape(area_config.get('name', '')))
+    return (SIGNUP_HTML.replace('__AREA__', 'in ' + html.escape(area_config.get('name', '')))
                        .replace('__SOURCE__', f"weekend-case:{area_slug}"))
 
 

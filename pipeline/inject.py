@@ -4,7 +4,7 @@ import os
 from datetime import datetime, timezone
 
 from pipeline.brand import SITE_NAME, SITE_URL
-from pipeline.geo import derive_tagline
+from pipeline.geo import derive_tagline, in_area, locality, state_code, whats_on
 from pipeline.clusters import cluster_label, cluster_line_html
 from pipeline.feeds import start_iso as event_start_iso
 from pipeline.livedates import DATES_JS
@@ -82,7 +82,7 @@ def _build_structured_data(area_config, events):
             "name": area_name,
             "address": {
                 "@type": "PostalAddress",
-                "addressRegion": "PA",
+                "addressRegion": state_code(area_config),
                 "addressCountry": "US"
             }
         }
@@ -127,8 +127,8 @@ def _build_structured_data(area_config, events):
                 "name": location_name,
                 "address": {
                     "@type": "PostalAddress",
-                    "addressLocality": area_name or location_name,
-                    "addressRegion": "PA",
+                    "addressLocality": locality(ev, area_config) or location_name,
+                    "addressRegion": state_code(area_config),
                     "addressCountry": "US"
                 }
             }
@@ -187,6 +187,9 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
         structured_data = _build_structured_data(area_config, events)
         replacements = {
             '{{AREA_NAME}}': area_config.get('name', ''),
+            '{{NEAR_AREA}}': in_area(area_config, 'near'),
+            '{{HIDE_SECTIONS}}': json.dumps(area_config.get('hide_sections', [])),
+            '{{WHATS_ON}}': whats_on(area_config),
             '{{AREA_LABEL}}': cluster_label(area_config),
             '{{CLUSTER_LINE}}': cluster_line_html(area_config),
             '{{AREA_TAGLINE}}': derive_tagline(events, area_config),

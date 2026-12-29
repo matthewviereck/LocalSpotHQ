@@ -8,6 +8,7 @@ import os
 import shutil
 from datetime import date
 from pipeline.analytics import GA_SNIPPET
+from pipeline.geo import in_state
 from pipeline.event_pages import signup_card
 
 
@@ -325,13 +326,13 @@ def _guides_index(guides, area_config, today=None):
 {GA_SNIPPET}
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{html.escape(area_name)} Local Guides: Festivals, Food &amp; Things to Do | LocalSpot</title>
-<meta name="description" content="In-depth guides to {html.escape(area_name)}, PA: festival how-tos, ranked restaurant lists and seasonal things to do, written locally and kept current.">
+<meta name="description" content="In-depth guides to {html.escape(in_state(area_name, area_config))}: festival how-tos, ranked restaurant lists and seasonal things to do, written locally and kept current.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{canonical}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{canonical}">
 <meta property="og:title" content="{html.escape(area_name)} Local Guides | LocalSpot">
-<meta property="og:description" content="Festival how-tos, ranked restaurant lists and seasonal things to do in {html.escape(area_name)}, PA.">
+<meta property="og:description" content="Festival how-tos, ranked restaurant lists and seasonal things to do in {html.escape(in_state(area_name, area_config))}.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap">

@@ -51,6 +51,7 @@ require_once $DOCROOT . '/mailer.php';
 $AREAS = [
     ['slug' => 'phoenixville', 'name' => 'Phoenixville', 'aliases' => ['phoenixville']],
     ['slug' => 'west-chester', 'name' => 'West Chester', 'aliases' => ['west-chester', 'west_chester', 'west chester']],
+    ['slug' => 'main-line', 'name' => 'Main Line', 'aliases' => ['main-line', 'main_line', 'main line']],
 ];
 
 $opts = ['dry-run' => false, 'to' => '', 'area' => ''];

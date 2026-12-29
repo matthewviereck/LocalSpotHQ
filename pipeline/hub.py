@@ -32,7 +32,7 @@ from pipeline.livedates import DATES_JS
 from pipeline.sections import area_point, kids_on, snow_box_on, weather_on
 
 SITE_URL = 'https://www.localspothq.com/'
-REGION = 'Chester County'
+REGION = 'Chester County and the Main Line'
 CONTACT = 'contact@localspothq.com'
 EVENTS_PER_TOWN = 3
 UNDATED = 9e9

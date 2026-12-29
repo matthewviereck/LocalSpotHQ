@@ -29,6 +29,7 @@ jobs:
         run: |
           python pipeline/run.py --area phoenixville
           python pipeline/run.py --area west_chester
+          python pipeline/run.py --area main_line
 
       - name: Check links
         run: python scripts/check_links.py | tee -a "$GITHUB_STEP_SUMMARY"

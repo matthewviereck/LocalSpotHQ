@@ -16,6 +16,7 @@ import re
 from datetime import date, datetime, timedelta, timezone
 
 from pipeline.analytics import GA_SNIPPET
+from pipeline.geo import in_area, in_state
 from pipeline.feeds import _event_date, _event_end
 from pipeline.livedates import DATES_JS, day_groups_script
 from pipeline.snowday import _clock, _get_json, _long_date, is_school_day, to_local
@@ -181,7 +182,7 @@ def render_weather_page(periods, area_config, now_utc=None):
     base_url = area_config['meta']['canonical_url'].rstrip('/')
     canonical = f"{base_url}/weather/"
     title = f"{area_name} Weather: Forecast for the Week"
-    description = (f"The National Weather Service forecast for {area_name} PA and the towns around it, "
+    description = (f"The National Weather Service forecast for {in_state(area_name, area_config, ' ')} and the towns around it, "
                    f"day by day, with any weather alerts in effect. Updated every morning.")
     lat, lng = area_point(area_config) or (None, None)
     nws_link = (f"https://forecast.weather.gov/MapClick.php?lat={lat:.4f}&lon={lng:.4f}"
@@ -204,7 +205,7 @@ def render_weather_page(periods, area_config, now_utc=None):
         links.append(_box(f"{base_url}/kids/", "Kids and school",
                           "What is on for kids, camps and family guides."))
     links.append(_box(f"{base_url}/this-weekend/", "This weekend",
-                      f"Things to do in {area_name} this weekend."))
+                      f"Things to do {in_area(area_config)} this weekend."))
 
     alerts_script = ''
     if lat is not None:
@@ -233,7 +234,7 @@ fetch("https://api.weather.gov/alerts/active?point={lat:.4f},{lng:.4f}", {{heade
 <p class="fine">The forecast is from the National Weather Service and is read once each morning, so it can be several hours old. <a href="{nws_link}" rel="nofollow">See the latest at the National Weather Service</a>. Alerts above are read live when this page opens.</p>
 <h2>More for today</h2>
 {os.linesep.join(links)}
-<footer>LocalSpot &middot; <a href="{base_url}/">Everything happening in {html.escape(area_name)} &rarr;</a></footer>
+<footer>LocalSpot &middot; <a href="{base_url}/">Everything happening {html.escape(in_area(area_config))} &rarr;</a></footer>
 {alerts_script}"""
     return _shell(title, description, canonical,
                   _json_ld(title, description, canonical, base_url, area_name, "Weather", updated),
@@ -305,7 +306,7 @@ def render_kids_page(events, guides, area_config, camps_live=False, today=None, 
     base_url = area_config['meta']['canonical_url'].rstrip('/')
     canonical = f"{base_url}/kids/"
     title = f"Things to Do With Kids Around {area_name}"
-    description = (f"Family and kids events around {area_name} PA for the next month, "
+    description = (f"Family and kids events around {in_state(area_name, area_config, ' ')} for the next month, "
                    f"with school snow day chances, summer camps and family guides. Updated daily.")
 
     picked = kid_events(events, today=today)
@@ -332,7 +333,7 @@ def render_kids_page(events, guides, area_config, camps_live=False, today=None, 
         events_html = '\n'.join(parts) + '\n' + day_groups_script()
     else:
         events_html = (f'<p class="fine">Nothing marked for kids is listed for the next month yet. '
-                       f'<a href="{base_url}/#events">See every event in {html.escape(area_name)}</a>.</p>')
+                       f'<a href="{base_url}/#events">See every event {html.escape(in_area(area_config))}</a>.</p>')
 
     school = []
     if snow_day_on(area_config):
@@ -354,14 +355,14 @@ def render_kids_page(events, guides, area_config, camps_live=False, today=None, 
         guides_html = f'<h2>Family guides</h2>\n<ul>\n{rows}\n</ul>'
 
     body = f"""<p class="crumb"><a href="{base_url}/">LocalSpot {html.escape(area_name)}</a></p>
-<h1>Things to do with kids around {html.escape(area_name)}</h1>
+<h1>Things to do with kids {html.escape(in_area(area_config, 'around'))}</h1>
 <p class="sub">The next {KIDS_DAYS_AHEAD} days &middot; updated {html.escape(_long_date(updated.date()))}</p>
 <h2>Kids and family events</h2>
 {events_html}
 <p class="fine">Events land here when the listing is marked for kids or families, so some family friendly events will be missing. Check the event's own page for ages and prices.</p>
 {school_html}
 {guides_html}
-<footer>LocalSpot &middot; <a href="{base_url}/">Everything happening in {html.escape(area_name)} &rarr;</a></footer>"""
+<footer>LocalSpot &middot; <a href="{base_url}/">Everything happening {html.escape(in_area(area_config))} &rarr;</a></footer>"""
     return _shell(title, description, canonical,
                   _json_ld(title, description, canonical, base_url, area_name, "Kids", updated),
                   body, KIDS_CSS)
@@ -433,7 +434,10 @@ def tab_bar(area_config, base=''):
             return f'<a href="{base}{"" if view == "today" else "#" + view}">{label}</a>'
         return f'<a href="#{view}" data-nav="{view}">{label}</a>'
     third = f'<a href="{base}kids/">Kids</a>' if kids_on(area_config) else tab('Places', 'do')
-    return (tab('Home', 'today') + tab('Events', 'events') + third + tab('News', 'news')
+    # A town with no news feed yet gets the weekend page in that slot.
+    fourth = (tab('News', 'news') if 'news' not in (area_config or {}).get('hide_sections', [])
+              else f'<a href="{base}this-weekend/">Weekend</a>')
+    return (tab('Home', 'today') + tab('Events', 'events') + third + fourth
             + '<a href="#more" data-more aria-expanded="false">More</a>')
 
 

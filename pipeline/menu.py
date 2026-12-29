@@ -125,8 +125,13 @@ def town_items(area_config, guides=True, camps=False):
         items.append(('Snow day chance', base + 'snow-day/', False))
     if camps:
         items.append(('Summer camps', base + 'camps/', False))
-    items.append(('News', base + '#news', False))
-    items.append(('Places', base + '#do', False))
+    # A new town starts without a news feed or a list of places; the config
+    # names what to leave out until it has them ("hide_sections").
+    hidden = (area_config or {}).get('hide_sections', [])
+    if 'news' not in hidden:
+        items.append(('News', base + '#news', False))
+    if 'places' not in hidden:
+        items.append(('Places', base + '#do', False))
     if guides:
         items.append(('Guides', base + 'guides/', False))
     items.append(('Board', base + '#community', False))

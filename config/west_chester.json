@@ -22,6 +22,7 @@
   "region": "Route 30 & the Brandywine",
   "geo": {
     "radius_miles": 6,
+    "neighbors": ["main_line"],
     "tagline_towns": 5
   },
   "towns": [

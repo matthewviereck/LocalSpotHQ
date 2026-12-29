@@ -64,7 +64,7 @@ class TownMenuTests(unittest.TestCase):
     def test_shipped_towns_load(self):
         slugs = [a['slug'] for a in menu.enabled_areas()]
         self.assertIn('phoenixville', slugs)
-        self.assertNotIn('main-line', slugs)
+        self.assertIn('main-line', slugs)
 
 
 class AddToPagesTests(unittest.TestCase):
