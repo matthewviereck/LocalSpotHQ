@@ -9,6 +9,7 @@ import os
 import sys
 import unittest
 from datetime import datetime, timedelta
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -244,6 +245,12 @@ class OtherFormats(unittest.TestCase):
         self.assertTrue(saturday['all_day'])
         self.assertEqual(old['start'], datetime(2022, 12, 10, 17, 0))  # epoch form, EST
         self.assertEqual(cf.parse_elfsight({}, 'w1'), [])
+
+    def test_fooevents_asks_for_a_fresh_page(self):
+        reply = mock.Mock(status_code=200, text='<html></html>')
+        with mock.patch.object(cf.requests, 'get', return_value=reply) as get:
+            cf.fetch_items({'id': 'sj', 'format': 'fooevents', 'url': 'https://example.test/calendar/'})
+        self.assertRegex(get.call_args.kwargs['params']['fresh'], r'^\d{12}$')
 
     def test_fooevents(self):
         page = (r'''<div id='fooevents_calendar'></div><script>

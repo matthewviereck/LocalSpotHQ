@@ -724,6 +724,11 @@ def fetch_items(feed):
         url += ('&' if '?' in url else '?') + 'format=json'
     elif fmt == 'tribe':
         return _fetch_tribe(feed, headers)
+    elif fmt == 'fooevents':
+        # The page is cached by the site, and an old copy lacks the newest
+        # shows (SoulJoel's, 2026-12-29: 16 missing). A new address each run
+        # gets the current page.
+        params = {'fresh': datetime.now(timezone.utc).strftime('%Y%m%d%H%M')}
 
     response = requests.get(url, params=params, headers=headers, timeout=TIMEOUT)
     if response.status_code != 200:
