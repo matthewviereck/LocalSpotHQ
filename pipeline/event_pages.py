@@ -15,7 +15,7 @@ import re
 import shutil
 from datetime import datetime, date
 
-from pipeline.feeds import _event_date, _event_end
+from pipeline.feeds import _event_date, _event_end, start_iso
 from pipeline.analytics import GA_SNIPPET
 from pipeline.slugs import venue_key
 
@@ -258,7 +258,7 @@ def _event_page(ev, d, area_config, related=()):
         "@context": "https://schema.org",
         "@type": "Event",
         "name": title,
-        "startDate": d.isoformat(),
+        "startDate": start_iso(ev),
         **({"endDate": end.isoformat()} if run else {}),
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "eventStatus": "https://schema.org/EventScheduled",
@@ -355,7 +355,7 @@ color:var(--ink-faint);font-size:13px}}
 <body>
 <p class="crumb"><a href="{base_url}/">LocalSpot {html.escape(area_name)}</a> &rsaquo; <a href="{base_url}/#events">Events</a></p>
 <h1>{html.escape(title)}</h1>
-<p class="sub">{date_label} &middot; {html.escape(loc)}{' &middot; ' + html.escape(typ) if typ and typ != 'Event' else ''}</p>
+<p class="sub">{date_label}{' &middot; ' + html.escape(when) if when else ''} &middot; {html.escape(loc)}{' &middot; ' + html.escape(typ) if typ and typ != 'Event' else ''}</p>
 {img_html}
 {out_link}
 <p><a href="{base_url}/#event={slug}">See this event in the {html.escape(area_name)} app &rarr;</a></p>

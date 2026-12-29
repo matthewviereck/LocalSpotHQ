@@ -421,6 +421,7 @@
     const townData = {};
 </script>
 
+<script>{{DATES_JS}}</script>
 <script>
 (function () {
     "use strict";
@@ -476,12 +477,27 @@
         return '<div class="empty"><strong>' + esc(title) + '</strong>' + esc(sub || "") + '</div>';
     }
 
+    /* ---------- WHAT DAY IT IS ---------- */
+
+    // date_category, date and ongoing are written by the build, which runs
+    // hours after midnight. They are redone here for the day it is now in
+    // Eastern time, and events that are over are dropped (pipeline/livedates.py).
+    let todayIso = "";
+    function refileEvents() {
+        const now = LSDates.iso(new Date());
+        if (now === todayIso) return false;
+        todayIso = now;
+        const kept = LSDates.refile(eventsData, now);
+        eventsData.length = 0;
+        kept.forEach(e => eventsData.push(e));
+        return true;
+    }
+
     /* ---------- TODAY ---------- */
 
     function renderToday() {
-        const now = new Date();
         const dl = $("#today-dateline");
-        if (dl) dl.textContent = now.toLocaleDateString("en-US",
+        if (dl) dl.textContent = LSDates.label(todayIso,
             { weekday: "long", month: "long", day: "numeric" });
 
         // Marquee cascades so a quiet Tuesday never renders an empty page:
@@ -539,29 +555,18 @@
         renderCommunityPreview();
     }
 
-    // Friday to Sunday of this week; from Monday to Thursday that is the
-    // weekend ahead, on the weekend itself it is what is left of it.
-    function weekendBounds() {
-        const d = new Date(); d.setHours(0, 0, 0, 0);
-        const dow = d.getDay();                              // 0 Sunday
-        const start = new Date(d), end = new Date(d);
-        if (dow === 0) { /* Sunday: today only */ }
-        else if (dow >= 5) end.setDate(d.getDate() + (7 - dow));
-        else { start.setDate(d.getDate() + (5 - dow)); end.setDate(d.getDate() + (7 - dow)); }
-        end.setHours(23, 59, 59, 0);
-        return [start.getTime() / 1000, end.getTime() / 1000];
-    }
-
     // Up to three weekend picks that are not already in the Today block.
     function renderWeekend(shownToday) {
         const wrap = $("#hub-weekend"), el = $("#hub-weekend-list");
         if (!wrap || !el) return;
         // On Sunday the weekend that is left is today, already shown above.
-        if (new Date().getDay() === 0) { wrap.hidden = true; return; }
-        const b = weekendBounds();
+        if (LSDates.dow(todayIso) === 0) { wrap.hidden = true; return; }
+        // Friday to Sunday of this week; from Monday to Thursday that is the
+        // weekend ahead, on the weekend itself it is what is left of it.
+        const b = LSDates.weekend(todayIso);
         const skip = {};
         (shownToday || []).slice(0, 3).forEach(e => { skip[e.slug || e.title] = true; });
-        const all = eventsData.filter(e => dated(e) && !e.ongoing && e._sort_date >= b[0] && e._sort_date <= b[1]);
+        const all = eventsData.filter(e => dated(e) && !e.ongoing && e.day >= b[0] && e.day <= b[1]);
         const picks = promotedFirst(all.filter(e => !skip[e.slug || e.title])).slice(0, 3);
         wrap.hidden = !picks.length;
         if (!picks.length) return;
@@ -911,9 +916,7 @@
         return fetch("/promoted.json", { cache: "no-store" })
             .then(r => r.ok ? r.json() : [])
             .then(rows => {
-                const d = new Date();
-                const iso = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0")
-                          + "-" + String(d.getDate()).padStart(2, "0");
+                const iso = LSDates.iso(new Date());
                 const live = {};
                 (rows || []).forEach(p => {
                     if (p.area === AREA_SLUG && (!p.until || p.until >= iso) && (!p.from || p.from <= iso)) live[p.slug] = true;
@@ -954,6 +957,7 @@
     /* ---------- ENTRY POINT ---------- */
     // postprocess.py injects a DOMContentLoaded handler that calls renderContent().
     window.renderContent = function renderContent() {
+        refileEvents();
         renderToday();
         openFromHash();
         loadWeather();
@@ -984,6 +988,13 @@
     });
 
     window.addEventListener("hashchange", openFromHash);
+
+    // A tab left open overnight wakes up on the wrong day.
+    document.addEventListener("visibilitychange", function () {
+        if (document.hidden || !todayIso || !refileEvents()) return;
+        renderToday();
+        if ($("#events-list") && $("#events-list").innerHTML) renderEvents();
+    });
 
     if ("serviceWorker" in navigator && location.protocol === "https:") {
         navigator.serviceWorker.register("sw.js").catch(() => {});

@@ -130,6 +130,16 @@ A town may set `dining_group` to share a neighbor's restaurant pool
 - Events carry `time` and `price` when a source supplies them. Colonial, Oaks
   and Uptown publish neither (times live in AgileTicketing/OvationTix widgets),
   so those come from recurring config and discovery only.
+- **A recurring event needs its season** (2026-12-28): a rolling rule in
+  `recurring_events_config.json` runs all year unless it has
+  `"active_months": [5, ..., 12]`. Read the organizer's page for the season
+  before adding one; First Friday was listed for January to April for months.
+- **"Today" is decided in the browser, in Eastern time** (`pipeline/livedates.py`),
+  because the build runs hours after midnight. Never write "today", "tomorrow"
+  or a count of today's events into a page at build time without a `data-day`
+  the script can correct.
+- `feeds.start_iso()` is the one place a listing's time becomes a structured
+  start time; it leaves anything that isn't a plain clock time as a bare date.
 - Root-level JSON files (all_events.json, etc.) are deprecated; pipeline uses `data/` subdirectories
 - **Event URLs are pinned, not derived.** `pipeline/slugs.py` assigns each
   event's slug from the committed `data/<area>/slug_registry.json` (same
