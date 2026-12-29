@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+{{GA}}
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What LocalSpot is for | LocalSpot</title>
+<meta name="description" content="LocalSpot puts what is happening around {{PLACES}} in one place, gathered from the venues' own calendars every morning. What it does and how to add an event.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{{SITE_URL}}about.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="stylesheet" href="/localspot.css">
+<style>
+.topbar { background: var(--chrome); border-bottom: 1px solid var(--rule); }
+.topbar-in { max-width: 760px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; }
+.brand { font-family: var(--display); font-weight: 700; font-size: 18px; letter-spacing: -.02em; text-decoration: none; color: var(--ink); display: flex; align-items: center; gap: 7px; }
+.brand svg { width: 22px; height: 22px; border-radius: 5px; background: #1d4ed8; padding: 3px; box-sizing: border-box; }
+main { max-width: 760px; margin: 0 auto; padding: 26px 16px 40px; font-size: 17px; line-height: 1.6; }
+h1 { font-size: clamp(28px, 7vw, 40px); margin: 0 0 12px; }
+h2 { font-size: 21px; margin: 30px 0 6px; }
+p { margin: 0 0 12px; }
+main ul { margin: 0; padding-left: 20px; }
+main li { margin-bottom: 7px; }
+.go { display: flex; flex-wrap: wrap; gap: 9px; margin: 18px 0 0; }
+footer { max-width: 760px; margin: 0 auto; padding: 20px 16px 32px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--ink-faint); }
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+    <a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>LocalSpot</a>
+    <a class="btn btn-sm" href="/?towns">See the map</a>
+</div></header>
+<main>
+    <h1>What LocalSpot is for</h1>
+    <p>LocalSpot answers one question: what is there to do around here? It covers {{PLACES}}.</p>
+    <p>Local events are usually spread over dozens of places: the theater's site, the library's calendar, a brewery's Facebook page, a flyer in a window. LocalSpot puts them in one list, so you can see tonight or this weekend at a glance.</p>
+
+    <h2>What you can do here</h2>
+    <ul>
+        <li>Find events by town and by day: concerts, markets, theater, library programs, festivals and more.</li>
+        <li>See this weekend on one page, or just the events for kids.</li>
+        <li>Check the local weather before you go.</li>
+        <li>Get one email on Thursday with what is on in your town that week.</li>
+    </ul>
+
+    <h2>Where the events come from</h2>
+    <p>Most come from the venues' own calendars, and the site is rebuilt every morning. Events link back to where they were listed. Plans do change, so check with the venue before you make a special trip.</p>
+
+    <h2>Running something?</h2>
+    <p>Listing an event is free. <a href="/submit.html">Submit an event</a> with the date, the place and a link. Paid spots are marked Promoted.</p>
+
+    <h2>Something wrong or missing?</h2>
+    <p>Write to <a href="mailto:{{CONTACT}}">{{CONTACT}}</a>. If your town isn't here yet, tell us that too.</p>
+
+    <p class="go">{{TOWN_LINKS}}</p>
+</main>
+<footer>LocalSpot &middot; <a href="/">Home</a> &middot; <a href="/submit.html">Submit an event</a></footer>
+</body>
+</html>

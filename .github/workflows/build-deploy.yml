@@ -202,6 +202,7 @@ jobs:
           # sitemap. Individual files, no --delete: everything else at the
           # docroot (images, .htaccess) is managed by hand.
           rsync -tz -e "$RSH" output/index.html "$DEPLOY_USER@$HOST:$DOCROOT/index.html"
+          rsync -tz -e "$RSH" output/about.html "$DEPLOY_USER@$HOST:$DOCROOT/about.html"
           # The root page links /localspot.css (each area only ships its own copy)
           rsync -tz -e "$RSH" output/localspot.css "$DEPLOY_USER@$HOST:$DOCROOT/localspot.css"
           rsync -tz -e "$RSH" output/sitemap.xml "$DEPLOY_USER@$HOST:$DOCROOT/sitemap.xml"

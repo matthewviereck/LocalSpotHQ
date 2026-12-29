@@ -46,6 +46,12 @@ class HubMap(unittest.TestCase):
         self.assertIn('around the Main Line.', html)
         self.assertNotIn('#news', html)
 
+    def test_about_page_is_filled_in_and_linked(self):
+        page = hub.render_about([block([])])
+        self.assertNotIn('{{', page)
+        self.assertIn('It covers the Main Line.', page)
+        self.assertIn('href="/about.html"', hub.render_hub([block([])], TODAY))
+
     def test_no_map_without_towns(self):
         self.assertNotIn('map-data', hub.render_hub([block([]) | {'towns': []}], TODAY))
 

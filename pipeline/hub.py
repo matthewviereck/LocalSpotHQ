@@ -168,6 +168,22 @@ def _template(name):
         return f.read()
 
 
+def _places(blocks):
+    """Town areas as said in a sentence: "Phoenixville and the Main Line"."""
+    names = [b.get('said') or b['name'] for b in blocks]
+    return ' and '.join(names) if len(names) <= 2 else ', '.join(names[:-1]) + ' and ' + names[-1]
+
+
+def render_about(blocks):
+    """What LocalSpot is for, on one short page at /about.html."""
+    links = ''.join(f'<a class="btn" href="/{_html.escape(b["slug"])}/">{_html.escape(b["name"])}</a>' for b in blocks)
+    page = _template('about.html')
+    for key, value in (('GA', GA_SNIPPET), ('PLACES', _html.escape(_places(blocks))), ('SITE_URL', SITE_URL),
+                       ('CONTACT', CONTACT), ('TOWN_LINKS', links)):
+        page = page.replace('{{' + key + '}}', value)
+    return page
+
+
 def _map_section(data):
     """The map, the day buttons and the list beside it. The page script fills
     the pins and the list; the area shapes and roads are plain SVG."""
@@ -198,8 +214,7 @@ def _map_section(data):
 def render_hub(blocks, today=None):
     """Pure renderer: a list of area blocks in, the root page out."""
     today = today or date.today()
-    names = [b.get('said') or b['name'] for b in blocks]
-    joined = ' and '.join(names) if len(names) <= 2 else ', '.join(names[:-1]) + ' and ' + names[-1]
+    joined = _places(blocks)
     title = f"What's on in {REGION} this week | LocalSpot"
     description = (f"Events in {joined}, PA, gathered from the venues every morning: "
                    f"concerts, markets, festivals, shows, and things to do this weekend.")
@@ -285,7 +300,7 @@ footer a {{ color: var(--ink-soft); }}
     <div class="masthead">
         <p class="dateline" id="dateline">{_html.escape(dateline)}</p>
         <h1>What&rsquo;s on near you</h1>
-        <p class="lede">Concerts, markets, family events and more around {_html.escape(joined)}. Tap the map to find something close.</p>
+        <p class="lede">Concerts, markets, family events and more around {_html.escape(joined)}. Tap the map to find something close. <a href="/about.html">What LocalSpot is for</a></p>
     </div>
     {finder}
 
@@ -317,6 +332,7 @@ footer a {{ color: var(--ink-soft); }}
 <footer class="wrap">
     <div class="footlinks">
         {towns_strip}
+        <a href="/about.html">About</a>
         <a href="/submit.html">Submit an event</a>
         <a href="mailto:{CONTACT}">{CONTACT}</a>
     </div>
@@ -423,6 +439,8 @@ def build_hub(output_file=None):
     os.makedirs(os.path.dirname(output_file), exist_ok=True)
     with open(output_file, 'w', encoding='utf-8') as f:
         f.write(html)
+    with open(os.path.join(os.path.dirname(output_file), 'about.html'), 'w', encoding='utf-8') as f:
+        f.write(render_about(blocks))
     for b in blocks:
         print(f"   {b['name']}: {len(b['events'])} events, {len(upcoming(b['events']))} on the front page")
     print(f">> Hub page: {output_file} ({len(blocks)} towns)")
