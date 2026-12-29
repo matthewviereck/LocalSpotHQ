@@ -1,0 +1,305 @@
+[
+  {
+    "id": "discovered_ud_6wire_20270221",
+    "type": "event",
+    "title": "Master Players: 6-WIRE and Friends",
+    "venue_info": {
+      "name": "Gore Recital Hall, Roselle Center for the Arts, 110 Orchard Rd, Newark",
+      "location": {
+        "lat": 39.6789,
+        "lng": -75.7567
+      }
+    },
+    "raw_date_string": "Feb 21, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "College"
+      ],
+      "time": "3 PM",
+      "price": "$35"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.udel.edu/udaily/2026/september/master-players-season-opens-october-3/"
+  },
+  {
+    "id": "discovered_ud_bravo_delaware_20270321",
+    "type": "event",
+    "title": "Master Players: Bravo! Delaware",
+    "venue_info": {
+      "name": "Gore Recital Hall, Roselle Center for the Arts, 110 Orchard Rd, Newark",
+      "location": {
+        "lat": 39.6789,
+        "lng": -75.7567
+      }
+    },
+    "raw_date_string": "Mar 21, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "College"
+      ],
+      "time": "3 PM",
+      "price": "$35"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.udel.edu/udaily/2026/september/master-players-season-opens-october-3/"
+  },
+  {
+    "id": "discovered_ud_strings_serenity_20270424",
+    "type": "event",
+    "title": "Master Players: Strings of Serenity, solo harp recital by Emily Levin",
+    "venue_info": {
+      "name": "Gore Recital Hall, Roselle Center for the Arts, 110 Orchard Rd, Newark",
+      "location": {
+        "lat": 39.6789,
+        "lng": -75.7567
+      }
+    },
+    "raw_date_string": "Apr 24, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "College"
+      ],
+      "time": "3 PM",
+      "price": "$35"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.udel.edu/udaily/2026/september/master-players-season-opens-october-3/"
+  },
+  {
+    "id": "discovered_ud_ag_day_20270424",
+    "type": "event",
+    "title": "University of Delaware Ag Day",
+    "venue_info": {
+      "name": "College of Agriculture and Natural Resources, 531 S College Ave, Newark",
+      "location": {
+        "lat": 39.6666,
+        "lng": -75.7527
+      }
+    },
+    "raw_date_string": "Apr 24, 2027",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Family"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.udel.edu/academics/colleges/canr/about/agday/"
+  },
+  {
+    "id": "discovered_nso_chamber_20270213",
+    "type": "event",
+    "title": "Newark Symphony Orchestra: Chamber Concert",
+    "venue_info": {
+      "name": "Newark United Methodist Church, 69 E Main St, Newark",
+      "location": {
+        "lat": 39.6832,
+        "lng": -75.7506
+      }
+    },
+    "raw_date_string": "Feb 13, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": []
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.newarksymphony.org/"
+  },
+  {
+    "id": "discovered_nso_march_20270307",
+    "type": "event",
+    "title": "Newark Symphony Orchestra: Symphony Concert",
+    "venue_info": {
+      "name": "The Independence School, 1300 Paper Mill Rd, Newark",
+      "location": {
+        "lat": 39.7498,
+        "lng": -75.7086
+      }
+    },
+    "raw_date_string": "Mar 7, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": []
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.newarksymphony.org/"
+  },
+  {
+    "id": "discovered_nso_family_20270418",
+    "type": "event",
+    "title": "Newark Symphony Orchestra: FREE Family Concert",
+    "venue_info": {
+      "name": "Newark Charter Senior High School, Newark",
+      "location": {
+        "lat": 39.6539,
+        "lng": -75.7868
+      }
+    },
+    "raw_date_string": "Apr 18, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Free",
+        "Family"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.newarksymphony.org/"
+  },
+  {
+    "id": "discovered_nso_may_20270523",
+    "type": "event",
+    "title": "Newark Symphony Orchestra: Symphony Concert",
+    "venue_info": {
+      "name": "The Independence School, 1300 Paper Mill Rd, Newark",
+      "location": {
+        "lat": 39.7498,
+        "lng": -75.7086
+      }
+    },
+    "raw_date_string": "May 23, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": []
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.newarksymphony.org/"
+  },
+  {
+    "id": "discovered_first_state_half_20270320",
+    "type": "event",
+    "title": "First State Half Marathon & 10K",
+    "venue_info": {
+      "name": "Deer Park Tavern, 108 W Main St, Newark",
+      "location": {
+        "lat": 39.6833,
+        "lng": -75.7568
+      }
+    },
+    "raw_date_string": "Mar 20, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "time": "8 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://runsignup.com/Race/DE/Newark/FirstStateHalfMarathon"
+  },
+  {
+    "id": "discovered_hoppy_new_year_5k_20270101",
+    "type": "event",
+    "title": "Hoppy New Year 5K",
+    "venue_info": {
+      "name": "2548 Glasgow Ave, Glasgow",
+      "location": {
+        "lat": 39.6007,
+        "lng": -75.7436
+      }
+    },
+    "raw_date_string": "Jan 1, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "time": "10 AM",
+      "price": "$35"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://runsignup.com/Race/DE/Newark/HangoverHelper5K"
+  },
+  {
+    "id": "discovered_ddc_coppelia_20270508",
+    "type": "event",
+    "title": "Delaware Dance Company: Coppelia",
+    "venue_info": {
+      "name": "Mitchell Hall, University of Delaware, Newark",
+      "location": {
+        "lat": 39.6805,
+        "lng": -75.7527
+      }
+    },
+    "raw_date_string": "May 8, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Dance"
+      ],
+      "time": "2 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.delawaredancecompany.org/ddc-performnace-season"
+  },
+  {
+    "id": "discovered_noon_years_eve_20261231",
+    "type": "event",
+    "title": "Noon Years Eve at Autumn Arch",
+    "venue_info": {
+      "name": "Autumn Arch Beer Project, 810 Pencader Dr, Newark",
+      "location": {
+        "lat": 39.6115,
+        "lng": -75.7697
+      }
+    },
+    "raw_date_string": "Dec 31, 2026",
+    "attributes": {
+      "category": "Food & Drink",
+      "vibes": [
+        "Brewery"
+      ],
+      "time": "10 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.autumnarch.com/"
+  },
+  {
+    "id": "discovered_everett_grinch_20271210",
+    "type": "event",
+    "title": "Dr. Seuss's How the Grinch Stole Christmas! The Musical",
+    "venue_info": {
+      "name": "Everett Theatre, 47 W Main St, Middletown",
+      "location": {
+        "lat": 39.4497,
+        "lng": -75.7179
+      }
+    },
+    "raw_date_string": "Dec 10 - 19, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Local Theater"
+      ],
+      "price": "$20"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://theeverett.org/live-theatre"
+  }
+]

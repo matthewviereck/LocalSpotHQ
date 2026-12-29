@@ -9,6 +9,10 @@ reading, and a fifth (Wix) came on 2026-11-16, all handled here:
   ics          iCalendar subscribe feeds. LibCal (the county library system)
                and LiveWhale (Ursinus) expand every occurrence themselves.
   squarespace  A Squarespace events page with ?format=json appended.
+  squarespace_page  The same events page read as the ordinary web page. Prefer
+               this for a new Squarespace site: their stock robots.txt
+               disallows ?format=json but not the page itself (seen
+               2026-12-29, Newark Arts Alliance).
   jsonld       Events a page writes into itself as schema.org JSON-LD
                (<script type="application/ld+json">, "@type": "Event"), as
                ticketing platforms do for venue sites (Ardmore Music Hall,
@@ -28,6 +32,9 @@ reading, and a fifth (Wix) came on 2026-11-16, all handled here:
                the plugin's own ?ical=1 export returned 17 to 38 of its 149
                events, the API returns them all, venue address included.
 
+  reader       A venue page with its own layout, parsed by the function that
+               "reader" names in scrapers/delaware_venues.py.
+
 Each feed is one entry in an area config's `scrapers` list, with its settings
 under `options.feed`, so every feed gets its own output file, its own
 last-good fallback and its own line in scripts/check_scraper_health.py:
@@ -46,6 +53,15 @@ Feed settings (all but id, format and url are optional):
                     does not say, and the coordinates geo routing uses
   venue_template    "{room}, Ursinus College, Collegeville": build the venue
                     name from the feed's LOCATION
+  state             two letter state of the feed's area (default PA). Only
+                    roster towns of that state are matched in an address, so
+                    a Newark or Milton in the other state can't catch it
+  places            [{"match": regex, "name", "lat", "lng"}]: known
+                    venues of a feed that covers many (a county library
+                    system, a college campus). The first whose regex matches
+                    LOCATION gives the venue name and exact coordinates;
+                    "name" may be left out to keep the feed's own wording
+  places_only       drop an event whose location matches none of `places`
   strip_location    regex removed from LOCATION before it fills {room}
   include_categories / exclude_categories   ICS CATEGORIES filters
   exclude_title     regex; matching titles are dropped
@@ -58,12 +74,19 @@ Feed settings (all but id, format and url are optional):
                     filtered the same way for West Chester
   horizon_days      how far ahead to read (default 90)
   category          fixed category; otherwise category_map, then the title
+  title_category    {regex: category} matched against the title, before
+                    category_map; for a venue whose titles name no genre
+  default_category  used when neither category_map nor the title settles it
+                    (a theater's "HAIR" is Theater, not Community Event)
   category_map      {regex: category} matched against the feed's own
                     CATEGORIES ("preschool|family": "Kids & Family")
   vibes             tags added to every event
   title_fixes       {"Phoenixivlle": "Phoenixville"}: literal fixes for a
                     typo in the source, which would otherwise win over a
                     correctly spelled discovery copy of the same event
+  crawl_delay       seconds to leave between requests to the feed's host, for
+                    a site whose robots.txt asks for it (LibCal asks for 10).
+                    Two feeds on one address share a single download
   may_be_empty      the health check reports this feed but does not fail
                     the run when it has nothing upcoming (a seasonal
                     calendar between seasons)
@@ -77,7 +100,9 @@ import html
 import json
 import os
 import re
+import time
 from datetime import date, datetime, timedelta, timezone
+from urllib.parse import unquote_plus, urlsplit
 
 import requests
 
@@ -247,6 +272,58 @@ def parse_squarespace(data, base_url=''):
     return items
 
 
+def _page_clock(day, text):
+    """(datetime, has_time) from a '2027-02-05' day and a '6:00 PM' label."""
+    day = datetime.strptime(day[:10], '%Y-%m-%d')
+    m = re.search(r'(\d{1,2}):(\d{2})\s*([AP])M', _clean(text), re.I)
+    if not m:
+        return day, False
+    hour = int(m.group(1)) % 12 + (12 if m.group(3).upper() == 'P' else 0)
+    return day.replace(hour=hour, minute=int(m.group(2))), True
+
+
+def parse_squarespace_page(page, base_url=''):
+    """Upcoming events of a Squarespace events page, from its HTML. Dates
+    come from <time datetime="2027-02-05">, which always carries the year."""
+    from bs4 import BeautifulSoup
+    items = []
+    for art in BeautifulSoup(page, 'html.parser').select('article.eventlist-event--upcoming'):
+        title = art.select_one('.eventlist-title')
+        days = art.select('time.event-date[datetime]')
+        if not title or not days:
+            continue
+        # The 24 hour copy of each time sits beside the 12 hour one.
+        clocks = [t.get_text() for t in art.select('.eventlist-meta time:not(.event-date)')
+                  if re.search(r'[AP]M', t.get_text(), re.I)]
+        start, timed = _page_clock(days[0]['datetime'], clocks[0] if clocks else '')
+        end = None
+        if len(days) > 1 or len(clocks) > 1:
+            end, _ = _page_clock(days[-1]['datetime'], clocks[-1] if len(clocks) > 1 else '')
+        place = ''
+        address = art.select_one('.eventlist-meta-address')
+        if address:
+            pin = address.select_one('a.eventlist-meta-address-maplink')
+            street = (pin.get('href') or '').partition('?q=')[2] if pin else ''
+            if pin:
+                pin.extract()
+            street = re.sub(r',?\s*United States$', '', _clean(unquote_plus(street)))
+            street = re.sub(r'\b([A-Z]{2}), (\d{5})', r'\1 \2', street)
+            place = ', '.join(p for p in (_clean(address.get_text(' ')), street) if p)
+        anchor = title.select_one('a[href]')
+        link = anchor['href'] if anchor else ''
+        image = art.select_one('img[data-src]')
+        items.append({
+            'title': _clean(title.get_text(' ')),
+            'start': start, 'end': end, 'all_day': not timed,
+            'location': place,
+            'categories': [_clean(a.get_text()) for a in art.select('.eventlist-cats a')],
+            'link': base_url.rstrip('/') + link if link.startswith('/') else link,
+            'image': image['data-src'] if image else '',
+            'status': '',
+        })
+    return items
+
+
 def _tribe_local(value):
     """'2027-01-09 10:00:00' (the site's local time, US Eastern here)."""
     return datetime.strptime(value, '%Y-%m-%d %H:%M:%S')
@@ -275,7 +352,8 @@ def parse_tribe(pages):
                 coords = None
             image = it.get('image') or {}
             items.append({
-                'title': _clean(html.unescape(it.get('title') or '')),
+                # Some museums italicize a title: "<i>Emma</i>".
+                'title': _clean(re.sub(r'</?[a-z]+[^<>]*>', '', html.unescape(it.get('title') or ''))),
                 'start': _tribe_local(it['start_date']),
                 'end': _tribe_local(it['end_date']) if it.get('end_date') else None,
                 'all_day': bool(it.get('all_day')),
@@ -550,8 +628,9 @@ def parse_jsonld(page):
     return items
 
 
-def _town_coords():
-    """Roster towns of every area config: name (lowercase) -> (lat, lng)."""
+def _town_coords(state='PA'):
+    """Roster towns of every area config in a state: name (lowercase) ->
+    (lat, lng). A config that names no state is in Pennsylvania."""
     towns = {}
     config_dir = os.path.join(REPO, 'config')
     for name in os.listdir(config_dir):
@@ -562,7 +641,7 @@ def _town_coords():
                 cfg = json.load(f)
         except (OSError, ValueError):
             continue
-        if not isinstance(cfg, dict):
+        if not isinstance(cfg, dict) or (cfg.get('state') or 'PA') != state:
             continue
         for town in cfg.get('towns') or []:
             towns[town['name'].lower()] = (town['lat'], town['lng'])
@@ -583,21 +662,34 @@ def _venue(item, feed, towns):
     name = default.get('name', '')
     coords = (default.get('lat'), default.get('lng'))
     location = item.get('location', '')
+    state = feed.get('state') or 'PA'
+
+    for place in feed.get('places') or []:
+        if re.search(place['match'], location, re.I):
+            return (place.get('name') or location or name,
+                    {'lat': place['lat'], 'lng': place['lng']})
+    if feed.get('places_only'):
+        return None
 
     if feed.get('venue_template') and location:
         room = re.sub(feed.get('strip_location') or r'^$', '', location).strip(' ,')
         if room:
             name = feed['venue_template'].format(room=room)
-    elif (feed['format'] in ('squarespace', 'elfsight', 'wix', 'tribe') and location
+    elif (feed['format'] in ('squarespace', 'squarespace_page', 'elfsight', 'wix', 'tribe') and location
           and not _VAGUE_PLACE.search(location)):
         # These feeds name a place per event; a street address that names a
         # roster town gives its coordinates, and one naming another town
         # means the event is outside the area. The town is the LAST roster
         # name in the address: "Valley Forge Rd, Phoenixville" is Phoenixville.
-        name = re.sub(r',?\s*PA\s*\d{5}$', '', location).strip(' ,')
+        name = re.sub(r',?\s*' + state + r'\s*\d{5}$', '', location).strip(' ,')
         found = [(m.start(), t) for t in towns
                  for m in re.finditer(r'\b' + re.escape(t) + r'\b', location.lower())]
         town = max(found)[1] if found else None
+        # An address that ends in another state is there, whatever its town
+        # is called. (Pennsylvania feeds have always gone by the town alone.)
+        elsewhere = re.search(r',\s*(PA|NJ|DE|MD|NY|VA|NC|DC)\b[\s\d-]*$', location)
+        if state != 'PA' and elsewhere and elsewhere.group(1) != state:
+            return None
         if town:
             coords = towns[town]
         elif re.search(r',\s*[A-Z][a-z]+(?: [A-Z][a-z]+)*,?\s*(?:PA|NJ|DE|MD|NY)\b', location):
@@ -652,7 +744,9 @@ def to_event(item, feed, towns):
     # A same-day end is a time range, not a run; only a later date makes one.
     run_end = end if end and end.date() > start.date() else None
 
-    category = feed.get('category')
+    category = feed.get('category') or next(
+        (c for pattern, c in (feed.get('title_category') or {}).items()
+         if re.search(pattern, item['title'], re.I)), None)
     if not category:
         # The feed's own categories first ("Preschool" is Kids & Family
         # whatever the title says), then the title rules West Chester uses.
@@ -662,6 +756,8 @@ def to_event(item, feed, towns):
     if not category:
         category = next((c for pattern, c in _TITLE_RULES if pattern.search(item['title'])),
                         None) or _category(item['title'])
+        if category == 'Community Event' and feed.get('default_category'):
+            category = feed['default_category']
     attributes = {
         'category': category,
         'vibes': list(feed.get('vibes') or []),
@@ -690,7 +786,7 @@ def build_events(items, feed, today=None):
         for it in items:
             it['title'] = it['title'].replace(old, new)
     kept, dropped = select_items(items, feed, today=today)
-    towns = _town_coords()
+    towns = _town_coords(feed.get('state') or 'PA')
     events, seen, outside = [], set(), 0
     for it in kept:
         ev = to_event(it, feed, towns)
@@ -708,6 +804,28 @@ def build_events(items, feed, today=None):
 # --------------------------------------------------------------------------
 # Fetch and write
 # --------------------------------------------------------------------------
+
+_last_request = {}   # host -> when it was last asked, for crawl_delay
+_downloads = {}      # url -> response, for feeds that ask to be spaced out
+
+
+def _get(feed, url, params, headers):
+    """GET, spaced out per host when the feed sets crawl_delay."""
+    delay = float(feed.get('crawl_delay') or 0)
+    if not delay:
+        return requests.get(url, params=params, headers=headers, timeout=TIMEOUT)
+    key = (url, repr(params))
+    if key not in _downloads:
+        host = urlsplit(url).netloc
+        wait = _last_request.get(host, float('-inf')) + delay - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            _downloads[key] = requests.get(url, params=params, headers=headers, timeout=TIMEOUT)
+        finally:
+            _last_request[host] = time.monotonic()
+    return _downloads[key]
+
 
 def fetch_items(feed):
     """Download a feed and parse it. Raises on HTTP or format trouble."""
@@ -730,7 +848,10 @@ def fetch_items(feed):
         # gets the current page.
         params = {'fresh': datetime.now(timezone.utc).strftime('%Y%m%d%H%M')}
 
-    response = requests.get(url, params=params, headers=headers, timeout=TIMEOUT)
+    elif fmt == 'reader':
+        return _read_page(feed, headers)
+
+    response = _get(feed, url, params, headers)
     if response.status_code != 200:
         raise ValueError(f"HTTP {response.status_code}")
 
@@ -741,6 +862,9 @@ def fetch_items(feed):
     if fmt == 'squarespace':
         base = re.match(r'https?://[^/]+', feed['url']).group(0)
         return parse_squarespace(response.json(), base)
+    if fmt == 'squarespace_page':
+        base = re.match(r'https?://[^/]+', feed['url']).group(0)
+        return parse_squarespace_page(response.text, base)
     if fmt == 'elfsight':
         return parse_elfsight(response.json(), feed['widget'])
     if fmt == 'fooevents':
@@ -753,6 +877,18 @@ def fetch_items(feed):
     raise ValueError(f"unknown feed format {fmt!r}")
 
 
+def _read_page(feed, headers):
+    """A venue's own page, through its reader in scrapers/delaware_venues.py."""
+    from scrapers.delaware_venues import READERS
+
+    def get(url):
+        response = _get(feed, url, None, headers)
+        if response.status_code != 200:
+            raise ValueError(f"HTTP {response.status_code}")
+        return response.text
+    return READERS[feed['reader']](feed, get)
+
+
 def _fetch_tribe(feed, headers, max_pages=5):
     """Page through The Events Calendar REST API from today on."""
     api = feed['url'].rstrip('/') + '/wp-json/tribe/events/v1/events'
@@ -760,7 +896,7 @@ def _fetch_tribe(feed, headers, max_pages=5):
     headers = dict(headers, Accept='application/json')
     pages = []
     while params['page'] <= max_pages:
-        response = requests.get(api, params=params, headers=headers, timeout=TIMEOUT)
+        response = _get(feed, api, dict(params), headers)
         if response.status_code != 200:
             if pages:
                 break

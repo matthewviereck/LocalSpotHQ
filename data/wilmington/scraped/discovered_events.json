@@ -1,0 +1,389 @@
+[
+  {
+    "id": "discovered_other_world_20270217",
+    "type": "event",
+    "title": "Other World",
+    "venue_info": {
+      "name": "Delaware Theatre Company, 200 Water St, Wilmington",
+      "location": {
+        "lat": 39.7379,
+        "lng": -75.5549
+      }
+    },
+    "raw_date_string": "Feb 17 - Mar 7, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Theater"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.delawaretheatre.org/26-27season"
+  },
+  {
+    "id": "discovered_clyde_s_20270414",
+    "type": "event",
+    "title": "Clyde's",
+    "venue_info": {
+      "name": "Delaware Theatre Company, 200 Water St, Wilmington",
+      "location": {
+        "lat": 39.7379,
+        "lng": -75.5549
+      }
+    },
+    "raw_date_string": "Apr 14 - May 2, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Theater"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.delawaretheatre.org/26-27season"
+  },
+  {
+    "id": "discovered_nunsense_20270122",
+    "type": "event",
+    "title": "Nunsense",
+    "venue_info": {
+      "name": "Wilmington Drama League, 10 W Lea Blvd, Wilmington",
+      "location": {
+        "lat": 39.7617,
+        "lng": -75.5213
+      }
+    },
+    "raw_date_string": "Jan 22 - 31, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Theater"
+      ],
+      "price": "$25"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.wilmingtondramaleague.org/tickets"
+  },
+  {
+    "id": "discovered_umphrey_s_mcgee_fresh_cut_2027_20270211",
+    "type": "event",
+    "title": "Umphrey's McGee: Fresh Cut 2027",
+    "venue_info": {
+      "name": "The Queen, 500 N Market St, Wilmington",
+      "location": {
+        "lat": 39.7411,
+        "lng": -75.5503
+      }
+    },
+    "raw_date_string": "Feb 11, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music"
+      ],
+      "time": "8:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thequeenwilmington.com/events/umphreys-mcgee-fresh-cut-2027/"
+  },
+  {
+    "id": "discovered_kid_inventors_weekend_2027_20270213",
+    "type": "event",
+    "title": "Kid Inventors' Weekend 2027",
+    "venue_info": {
+      "name": "Hagley Museum and Library, 200 Hagley Creek Rd, Wilmington",
+      "location": {
+        "lat": 39.7749,
+        "lng": -75.5778
+      }
+    },
+    "raw_date_string": "Feb 13 - 15, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family Friendly"
+      ],
+      "time": "10:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.hagley.org/calendar/kid-inventors-weekend-2027"
+  },
+  {
+    "id": "discovered_hagley_s_5k_along_the_brandywine_20270424",
+    "type": "event",
+    "title": "Hagley's 5k Along The Brandywine",
+    "venue_info": {
+      "name": "Hagley Museum and Library, 200 Hagley Creek Rd, Wilmington",
+      "location": {
+        "lat": 39.7749,
+        "lng": -75.5778
+      }
+    },
+    "raw_date_string": "Apr 24, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Outdoor"
+      ],
+      "time": "8:30 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.hagley.org/calendar/hagleys-5k-along-brandywine-1"
+  },
+  {
+    "id": "discovered_delaware_running_festival_20270418",
+    "type": "event",
+    "title": "Delaware Running Festival",
+    "venue_info": {
+      "name": "Tubman Garrett Riverfront Park, Wilmington",
+      "location": {
+        "lat": 39.7366,
+        "lng": -75.5525
+      }
+    },
+    "raw_date_string": "Apr 18, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Outdoor"
+      ],
+      "time": "7:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.delawaremarathon.org/"
+  },
+  {
+    "id": "discovered_new_castle_easter_parade_20270328",
+    "type": "event",
+    "title": "New Castle Easter Parade",
+    "venue_info": {
+      "name": "The Green, New Castle",
+      "location": {
+        "lat": 39.6598,
+        "lng": -75.5636
+      }
+    },
+    "raw_date_string": "Mar 28, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Community"
+      ],
+      "time": "1:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://newcastlecity.delaware.gov/events-happenings/"
+  },
+  {
+    "id": "discovered_separation_day_kickoff_party_20270611",
+    "type": "event",
+    "title": "Separation Day Kickoff Party",
+    "venue_info": {
+      "name": "The Green, New Castle",
+      "location": {
+        "lat": 39.6598,
+        "lng": -75.5636
+      }
+    },
+    "raw_date_string": "Jun 11, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Community",
+        "Free"
+      ],
+      "time": "6:00 PM",
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://newcastlecity.delaware.gov/events-happenings/"
+  },
+  {
+    "id": "discovered_separation_day_festival_parade_and_fireworks_20270612",
+    "type": "event",
+    "title": "Separation Day Festival, Parade and Fireworks",
+    "venue_info": {
+      "name": "Battery Park, New Castle",
+      "location": {
+        "lat": 39.6578,
+        "lng": -75.5646
+      }
+    },
+    "raw_date_string": "Jun 12, 2027",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Outdoor",
+        "Free"
+      ],
+      "time": "12:00 PM",
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://newcastlecity.delaware.gov/events-happenings/"
+  },
+  {
+    "id": "discovered_fourth_of_july_bell_ringing_ceremony_immanuel_episcopal_church_20270704",
+    "type": "event",
+    "title": "Fourth of July Bell Ringing Ceremony, Immanuel Episcopal Church",
+    "venue_info": {
+      "name": "The Green, New Castle",
+      "location": {
+        "lat": 39.6598,
+        "lng": -75.5636
+      }
+    },
+    "raw_date_string": "Jul 4, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Community"
+      ],
+      "time": "1:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://newcastlecity.delaware.gov/events-happenings/"
+  },
+  {
+    "id": "discovered_art_on_the_green_20270925",
+    "type": "event",
+    "title": "Art on the Green",
+    "venue_info": {
+      "name": "Battery Park, New Castle",
+      "location": {
+        "lat": 39.6578,
+        "lng": -75.5646
+      }
+    },
+    "raw_date_string": "Sep 25, 2027",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Outdoor"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://newcastlecity.delaware.gov/events-happenings/"
+  },
+  {
+    "id": "discovered_brandywine_spring_festival_of_the_arts_20270522",
+    "type": "event",
+    "title": "Brandywine Spring Festival of the Arts",
+    "venue_info": {
+      "name": "Siegel JCC, 101 Garden of Eden Rd, Wilmington",
+      "location": {
+        "lat": 39.8096,
+        "lng": -75.5541
+      }
+    },
+    "raw_date_string": "May 22 - 23, 2027",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Outdoor"
+      ],
+      "time": "10:00 AM",
+      "price": "$5"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brandywinearts.com/festival/spring"
+  },
+  {
+    "id": "discovered_brandywine_festival_of_the_arts_20270911",
+    "type": "event",
+    "title": "Brandywine Festival of the Arts",
+    "venue_info": {
+      "name": "Brandywine Park, Wilmington",
+      "location": {
+        "lat": 39.7561,
+        "lng": -75.5496
+      }
+    },
+    "raw_date_string": "Sep 11 - 12, 2027",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Outdoor"
+      ],
+      "time": "10:00 AM",
+      "price": "$5"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brandywinearts.com/festival/fall"
+  },
+  {
+    "id": "discovered_mario_kart_tournament_20261230",
+    "type": "event",
+    "title": "Mario Kart Tournament",
+    "venue_info": {
+      "name": "Siegel JCC, 101 Garden of Eden Rd, Wilmington",
+      "location": {
+        "lat": 39.8096,
+        "lng": -75.5541
+      }
+    },
+    "raw_date_string": "Dec 30, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family Friendly"
+      ],
+      "time": "6:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.siegeljcc.org/events/2026/12/30/events/mario-kart-tournament/"
+  },
+  {
+    "id": "discovered_tu_b_shvat_festival_20270124",
+    "type": "event",
+    "title": "Tu B'Shvat Festival",
+    "venue_info": {
+      "name": "Siegel JCC, 101 Garden of Eden Rd, Wilmington",
+      "location": {
+        "lat": 39.8096,
+        "lng": -75.5541
+      }
+    },
+    "raw_date_string": "Jan 24, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family Friendly"
+      ],
+      "time": "2:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.siegeljcc.org/events/"
+  }
+]

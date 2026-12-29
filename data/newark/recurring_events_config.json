@@ -1,0 +1,98 @@
+{
+  "events": [
+    {
+      "type": "weekly",
+      "id_prefix": "newark_coop_market",
+      "title": "Newark Co-op Farmers Market",
+      "venue": "Newark Shopping Center, 230 E Main St, Newark",
+      "location": {
+        "lat": 39.6837,
+        "lng": -75.7448
+      },
+      "category": "Farmers Market",
+      "vibes": [
+        "Outdoor",
+        "Local"
+      ],
+      "weekday": "sunday",
+      "time": "9:30am-2pm",
+      "active_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "link": "https://www.newark.coop/events-and-calendar",
+      "price": "Free Entry"
+    },
+    {
+      "type": "monthly",
+      "id_prefix": "naa_open_mic",
+      "title": "Open Mic Night at Newark Arts Alliance",
+      "venue": "Newark Arts Alliance, 207 Louviers Dr, Newark",
+      "location": {
+        "lat": 39.7118,
+        "lng": -75.7426
+      },
+      "category": "Live Music",
+      "vibes": [
+        "Open Mic",
+        "Art"
+      ],
+      "price": "",
+      "nth": 4,
+      "weekday": "saturday",
+      "time": "5pm-7pm",
+      "active_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "link": "https://www.newarkartsalliance.org/recurring-programs"
+    },
+    {
+      "type": "monthly",
+      "id_prefix": "naa_drum_circle",
+      "title": "Drum Circle at Newark Arts Alliance",
+      "venue": "Newark Arts Alliance, 207 Louviers Dr, Newark",
+      "location": {
+        "lat": 39.7118,
+        "lng": -75.7426
+      },
+      "category": "Live Music",
+      "vibes": [
+        "Music",
+        "Art"
+      ],
+      "price": "",
+      "nth": 4,
+      "weekday": "friday",
+      "time": "7pm-8:30pm",
+      "active_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "link": "https://www.newarkartsalliance.org/recurring-programs"
+    }
+  ]
+}

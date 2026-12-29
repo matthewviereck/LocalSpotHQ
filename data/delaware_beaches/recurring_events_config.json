@@ -1,0 +1,94 @@
+{
+  "events": [
+    {
+      "type": "weekly",
+      "id_prefix": "lewes_sat_market",
+      "title": "Historic Lewes Farmers Market",
+      "venue": "George H.P. Smith Park, Johnson and Dupont Aves, Lewes",
+      "location": {
+        "lat": 38.772,
+        "lng": -75.1466
+      },
+      "category": "Farmers Market",
+      "vibes": [
+        "Outdoor",
+        "Local",
+        "Farm Fresh"
+      ],
+      "price": "Free Entry",
+      "start_date": "2027-05-01",
+      "end_date": "2027-09-25",
+      "time": "8am-12pm",
+      "link": "https://www.historiclewesfarmersmarket.org/market-hours-and-locations/"
+    },
+    {
+      "type": "weekly",
+      "id_prefix": "lewes_wed_market",
+      "title": "Historic Lewes Farmers Market, Wednesday",
+      "venue": "Crooked Hammock Way and Kings Hwy, Lewes",
+      "location": {
+        "lat": 38.7462,
+        "lng": -75.1508
+      },
+      "category": "Farmers Market",
+      "vibes": [
+        "Outdoor",
+        "Local",
+        "Farm Fresh"
+      ],
+      "price": "Free Entry",
+      "start_date": "2027-06-02",
+      "end_date": "2027-09-01",
+      "time": "8am-11:30am",
+      "link": "https://www.historiclewesfarmersmarket.org/market-hours-and-locations/"
+    },
+    {
+      "type": "weekly",
+      "id_prefix": "lewes_fall_market",
+      "title": "Historic Lewes Farmers Market, Fall",
+      "venue": "Lewes Elementary School, 820 Savannah Rd, Lewes",
+      "location": {
+        "lat": 38.7683,
+        "lng": -75.1457
+      },
+      "category": "Farmers Market",
+      "vibes": [
+        "Outdoor",
+        "Local",
+        "Farm Fresh"
+      ],
+      "price": "Free Entry",
+      "start_date": "2027-10-02",
+      "end_date": "2027-12-04",
+      "time": "9am-12pm",
+      "link": "https://www.historiclewesfarmersmarket.org/market-hours-and-locations/"
+    },
+    {
+      "type": "weekly",
+      "id_prefix": "rehoboth_market",
+      "title": "Rehoboth Beach Farmers Market",
+      "venue": "Grove Park, 501 Rehoboth Ave, Rehoboth Beach",
+      "location": {
+        "lat": 38.7154,
+        "lng": -75.0918
+      },
+      "category": "Farmers Market",
+      "vibes": [
+        "Outdoor",
+        "Local"
+      ],
+      "weekday": "tuesday",
+      "time": "10am-2pm",
+      "active_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "link": "https://www.rbfarmersmarket.com/",
+      "price": "Free Entry"
+    }
+  ]
+}

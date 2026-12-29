@@ -1,0 +1,913 @@
+{
+  "id": "wilmington",
+  "name": "Wilmington",
+  "slug": "wilmington-de",
+  "state": "DE",
+  "tagline": "Wilmington • Greenville • Hockessin • New Castle • Claymont",
+  "region": "Wilmington and the Brandywine Valley",
+  "cluster": {
+    "label": "Wilmington area",
+    "towns": [
+      "Wilmington",
+      "Hockessin",
+      "New Castle"
+    ]
+  },
+  "geo": {
+    "radius_miles": 3,
+    "tagline_towns": 5,
+    "neighbors": [
+      "newark",
+      "west_chester"
+    ]
+  },
+  "towns": [
+    {
+      "name": "Wilmington",
+      "lat": 39.7447,
+      "lng": -75.5484,
+      "also": [
+        [
+          39.7611,
+          -75.5227
+        ],
+        [
+          39.7956,
+          -75.5245
+        ],
+        [
+          39.8096,
+          -75.5541
+        ],
+        [
+          39.7749,
+          -75.5778
+        ]
+      ]
+    },
+    {
+      "name": "Greenville",
+      "lat": 39.7773,
+      "lng": -75.6059
+    },
+    {
+      "name": "Hockessin",
+      "lat": 39.7874,
+      "lng": -75.688
+    },
+    {
+      "name": "New Castle",
+      "lat": 39.6621,
+      "lng": -75.5663
+    },
+    {
+      "name": "Claymont",
+      "lat": 39.8046,
+      "lng": -75.4555
+    },
+    {
+      "name": "Arden",
+      "lat": 39.8093,
+      "lng": -75.4866
+    },
+    {
+      "name": "Newport",
+      "lat": 39.7137,
+      "lng": -75.6091
+    },
+    {
+      "name": "Elsmere",
+      "lat": 39.7381,
+      "lng": -75.5959
+    },
+    {
+      "name": "Winterthur",
+      "lat": 39.8078,
+      "lng": -75.6006
+    },
+    {
+      "name": "Montchanin",
+      "lat": 39.7898,
+      "lng": -75.5891
+    },
+    {
+      "name": "Bellefonte",
+      "lat": 39.7676,
+      "lng": -75.4986
+    }
+  ],
+  "meta": {
+    "title": "Wilmington DE Events This Week & Things to Do | LocalSpot",
+    "description": "Your guide to events and things to do in Wilmington, Greenville, Hockessin, New Castle, Arden and Claymont, Delaware.",
+    "keywords": "Wilmington DE events, things to do Wilmington Delaware, Hockessin events, New Castle DE events, Claymont events, Arden events, Greenville DE events",
+    "og_image": "https://www.localspothq.com/images/og-image.png",
+    "canonical_url": "https://www.localspothq.com/wilmington-de/"
+  },
+  "scrapers": [
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_ncc_brandywine_hundred.json",
+      "options": {
+        "feed": {
+          "id": "ncc_brandywine_hundred",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9395",
+          "link": "https://delawarelibraries.libcal.com/calendar?cid=9395",
+          "exclude_categories": [
+            "Story Time",
+            "Library Closed",
+            "Social Services",
+            "Jobs"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "max_repeats": 2,
+          "category_map": {
+            "story time": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Brandywine Hundred Library, 1300 Foulk Rd, Wilmington",
+            "lat": 39.7956,
+            "lng": -75.5245
+          },
+          "state": "DE",
+          "crawl_delay": 10,
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_ncc_claymont.json",
+      "options": {
+        "feed": {
+          "id": "ncc_claymont",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9396",
+          "link": "https://delawarelibraries.libcal.com/calendar?cid=9396",
+          "exclude_categories": [
+            "Story Time",
+            "Library Closed",
+            "Social Services",
+            "Jobs"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "max_repeats": 2,
+          "category_map": {
+            "story time": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Claymont Library, 400 Lenape Way, Claymont",
+            "lat": 39.8074,
+            "lng": -75.4577
+          },
+          "state": "DE",
+          "crawl_delay": 10,
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_ncc_elsmere.json",
+      "options": {
+        "feed": {
+          "id": "ncc_elsmere",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9399",
+          "link": "https://delawarelibraries.libcal.com/calendar?cid=9399",
+          "exclude_categories": [
+            "Story Time",
+            "Library Closed",
+            "Social Services",
+            "Jobs"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "max_repeats": 2,
+          "category_map": {
+            "story time": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Elsmere Library, 30 Spruce Ave, Elsmere",
+            "lat": 39.741,
+            "lng": -75.6029
+          },
+          "state": "DE",
+          "crawl_delay": 10,
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_ncc_hockessin.json",
+      "options": {
+        "feed": {
+          "id": "ncc_hockessin",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9400",
+          "link": "https://delawarelibraries.libcal.com/calendar?cid=9400",
+          "exclude_categories": [
+            "Story Time",
+            "Library Closed",
+            "Social Services",
+            "Jobs"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "max_repeats": 2,
+          "category_map": {
+            "story time": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Hockessin Library, 1023 Valley Rd, Hockessin",
+            "lat": 39.7883,
+            "lng": -75.7013
+          },
+          "state": "DE",
+          "crawl_delay": 10,
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_new_castle_library.json",
+      "options": {
+        "feed": {
+          "id": "new_castle_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9402",
+          "link": "https://delawarelibraries.libcal.com/calendar?cid=9402",
+          "exclude_categories": [
+            "Story Time",
+            "Library Closed",
+            "Social Services",
+            "Jobs"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "max_repeats": 2,
+          "category_map": {
+            "story time": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "New Castle Public Library, 424 Delaware St, New Castle",
+            "lat": 39.6609,
+            "lng": -75.5659
+          },
+          "venue_template": "{room}, New Castle",
+          "strip_location": "^(?!Town Hall).*?(?=New Castle Public Library$)| - 201 Delaware St\\. New Castle, DE 19720, New Castle Public Library$|^Community Room$",
+          "state": "DE",
+          "crawl_delay": 10,
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_ncc_route9.json",
+      "options": {
+        "feed": {
+          "id": "ncc_route9",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9404",
+          "link": "https://delawarelibraries.libcal.com/calendar?cid=9404",
+          "exclude_categories": [
+            "Story Time",
+            "Library Closed",
+            "Social Services",
+            "Jobs"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "max_repeats": 2,
+          "category_map": {
+            "story time": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Route 9 Library & Innovation Center, 3022 New Castle Ave, New Castle",
+            "lat": 39.7018,
+            "lng": -75.5511
+          },
+          "state": "DE",
+          "crawl_delay": 10,
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_ncc_woodlawn.json",
+      "options": {
+        "feed": {
+          "id": "ncc_woodlawn",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9406",
+          "link": "https://delawarelibraries.libcal.com/calendar?cid=9406",
+          "exclude_categories": [
+            "Story Time",
+            "Library Closed",
+            "Social Services",
+            "Jobs"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "max_repeats": 2,
+          "category_map": {
+            "story time": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Woodlawn Library, 2020 W 9th St, Wilmington",
+            "lat": 39.7535,
+            "lng": -75.5704
+          },
+          "state": "DE",
+          "crawl_delay": 10,
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_wilmington_library.json",
+      "options": {
+        "feed": {
+          "id": "wilmington_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=8205",
+          "link": "https://delawarelibraries.libcal.com/calendar?cid=8205",
+          "exclude_categories": [
+            "Story Time",
+            "Library Closed",
+            "Social Services",
+            "Jobs"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "max_repeats": 2,
+          "category_map": {
+            "story time": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Wilmington Public Library, 10 E 10th St, Wilmington",
+            "lat": 39.7452,
+            "lng": -75.5475
+          },
+          "may_be_empty": true,
+          "state": "DE",
+          "crawl_delay": 10,
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_wilmington_noma_library.json",
+      "options": {
+        "feed": {
+          "id": "wilmington_noma_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=18243",
+          "link": "https://delawarelibraries.libcal.com/calendar?cid=18243",
+          "exclude_categories": [
+            "Story Time",
+            "Library Closed",
+            "Social Services",
+            "Jobs"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "max_repeats": 2,
+          "category_map": {
+            "story time": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "NoMa Library, 3905 N Market St, Wilmington",
+            "lat": 39.7605,
+            "lng": -75.524
+          },
+          "may_be_empty": true,
+          "state": "DE",
+          "crawl_delay": 10,
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_wilmington_north_library.json",
+      "options": {
+        "feed": {
+          "id": "wilmington_north_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9405",
+          "link": "https://delawarelibraries.libcal.com/calendar?cid=9405",
+          "exclude_categories": [
+            "Story Time",
+            "Library Closed",
+            "Social Services",
+            "Jobs"
+          ],
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "max_repeats": 2,
+          "category_map": {
+            "story time": "Kids & Family"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "North Wilmington Branch Library, 3400 N Market St, Wilmington",
+            "lat": 39.7581,
+            "lng": -75.5271
+          },
+          "may_be_empty": true,
+          "state": "DE",
+          "crawl_delay": 10,
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_delaware_art_museum.json",
+      "options": {
+        "feed": {
+          "id": "delaware_art_museum",
+          "format": "tribe",
+          "url": "https://delart.org",
+          "link": "https://delart.org/",
+          "venue": {
+            "name": "Delaware Art Museum, 2301 Kentmere Pkwy, Wilmington",
+            "lat": 39.7656,
+            "lng": -75.5646
+          },
+          "horizon_days": 150,
+          "exclude_categories": [
+            "Exhibitions"
+          ],
+          "exclude_title": "little listeners|slow art|members? only|private",
+          "max_repeats": 3,
+          "category_map": {
+            "family": "Kids & Family",
+            "talks|literary": "Art & Culture"
+          },
+          "vibes": [
+            "Museum",
+            "Art"
+          ],
+          "state": "DE"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_winterthur.json",
+      "options": {
+        "feed": {
+          "id": "winterthur",
+          "format": "tribe",
+          "url": "https://www.winterthur.org",
+          "link": "https://www.winterthur.org/calendar/",
+          "venue": {
+            "name": "Winterthur Museum, Garden & Library, 5105 Kennett Pike, Winterthur",
+            "lat": 39.8078,
+            "lng": -75.6006
+          },
+          "horizon_days": 240,
+          "exclude_title": "yoga|t'ai chi|story time|virtual|member[- ](?:exclusive|appreciation|garden)|conservation clinic|institute$",
+          "max_repeats": 6,
+          "category_map": {
+            "kids & families": "Kids & Family",
+            "entertainment": "Live Music"
+          },
+          "vibes": [
+            "Museum",
+            "Garden"
+          ],
+          "state": "DE"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_delaware_historical_society.json",
+      "options": {
+        "feed": {
+          "id": "delaware_historical_society",
+          "format": "tribe",
+          "url": "https://dehistory.org",
+          "link": "https://dehistory.org/",
+          "venue": {
+            "name": "Delaware History Museum, 504 N Market St, Wilmington",
+            "lat": 39.7412,
+            "lng": -75.5503
+          },
+          "horizon_days": 150,
+          "require_location": "new castle|wilmington",
+          "max_repeats": 4,
+          "category": "Art & Culture",
+          "vibes": [
+            "History"
+          ],
+          "may_be_empty": true,
+          "state": "DE",
+          "crawl_delay": 10
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_new_castle_court_house.json",
+      "options": {
+        "feed": {
+          "id": "new_castle_court_house",
+          "format": "tribe",
+          "url": "https://history.delaware.gov",
+          "link": "https://history.delaware.gov/calendar/",
+          "venue": {
+            "name": "New Castle Court House Museum, 211 Delaware St, New Castle",
+            "lat": 39.6598,
+            "lng": -75.5636
+          },
+          "horizon_days": 240,
+          "require_location": "new castle|wilmington",
+          "max_repeats": 4,
+          "category": "Art & Culture",
+          "vibes": [
+            "History"
+          ],
+          "may_be_empty": true,
+          "state": "DE"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_riverfront_wilmington.json",
+      "options": {
+        "feed": {
+          "id": "riverfront_wilmington",
+          "format": "tribe",
+          "url": "https://riverfrontwilm.com",
+          "link": "https://riverfrontwilm.com/events/",
+          "venue": {
+            "name": "Riverfront Wilmington, Wilmington",
+            "lat": 39.7346,
+            "lng": -75.5604
+          },
+          "horizon_days": 240,
+          "max_repeats": 3,
+          "category_map": {
+            "holiday": "Community Event"
+          },
+          "vibes": [
+            "Riverfront"
+          ],
+          "may_be_empty": true,
+          "state": "DE"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_delaware_nature_society.json",
+      "options": {
+        "feed": {
+          "id": "delaware_nature_society",
+          "format": "tribe",
+          "url": "https://delawarenaturesociety.org",
+          "link": "https://delawarenaturesociety.org/events/",
+          "venue": {
+            "name": "Ashland Nature Center, 3511 Barley Mill Rd, Hockessin",
+            "lat": 39.7981,
+            "lng": -75.6581
+          },
+          "horizon_days": 240,
+          "require_location": "hockessin|wilmington|greenville",
+          "exclude_categories": [
+            "Preschoolers",
+            "Summer Camp",
+            "Preschool Summer Fun"
+          ],
+          "title_fixes": {
+            " ~ Ashland Nature Center": "",
+            " ~ Coverdale Farm Preserve": "",
+            " ~ DuPont Environmental Education Center": ""
+          },
+          "exclude_title": "knee high|storytime|meet marsh animals|lunch time with|school day off|member only|before camp|after camp|grade completed|^ages \\d|, \\d+:\\d+ am entry|virtual",
+          "max_repeats": 3,
+          "category_map": {
+            "children|families|teens": "Kids & Family",
+            "adults|all ages": "Community Event"
+          },
+          "vibes": [
+            "Outdoor",
+            "Nature"
+          ],
+          "state": "DE"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_wilmington_brew_works.json",
+      "options": {
+        "feed": {
+          "id": "wilmington_brew_works",
+          "format": "tribe",
+          "url": "https://wilmingtonbrewworks.com",
+          "link": "https://wilmingtonbrewworks.com/",
+          "venue": {
+            "name": "Wilmington Brew Works, 3129 Miller Rd, Wilmington",
+            "lat": 39.7664,
+            "lng": -75.5371
+          },
+          "exclude_title": "turntable|cornhole|trivia|run club|golf|mahjong|yoga|foosball|private|closed",
+          "max_repeats": 10,
+          "vibes": [
+            "Brewery"
+          ],
+          "state": "DE"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_city_theater_company.json",
+      "options": {
+        "feed": {
+          "id": "city_theater_company",
+          "format": "wix",
+          "url": "https://www.city-theater.org/",
+          "link": "https://www.city-theater.org/",
+          "venue": {
+            "name": "City Theater Company at The Delaware Contemporary, 200 S Madison St, Wilmington",
+            "lat": 39.7384,
+            "lng": -75.5602
+          },
+          "horizon_days": 240,
+          "category": "Theater",
+          "vibes": [
+            "Theater"
+          ],
+          "state": "DE"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_brandywine_zoo.json",
+      "options": {
+        "feed": {
+          "id": "brandywine_zoo",
+          "format": "jsonld",
+          "url": "https://brandywinezoo.org/events/",
+          "link": "https://brandywinezoo.org/events/",
+          "venue": {
+            "name": "Brandywine Zoo, 1001 N Park Dr, Wilmington",
+            "lat": 39.7555,
+            "lng": -75.5487
+          },
+          "exclude_title": "zoo tours?$|private|closed",
+          "max_repeats": 4,
+          "category": "Kids & Family",
+          "vibes": [
+            "Family Friendly",
+            "Outdoor"
+          ],
+          "may_be_empty": true,
+          "state": "DE",
+          "crawl_delay": 10
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_grand_wilmington.json",
+      "options": {
+        "feed": {
+          "id": "grand_wilmington",
+          "format": "reader",
+          "url": "https://www.thegrandwilmington.org/tickets/",
+          "link": "https://www.thegrandwilmington.org/tickets/",
+          "venue": {
+            "name": "The Grand Opera House, 818 N Market St, Wilmington",
+            "lat": 39.7437,
+            "lng": -75.5485
+          },
+          "reader": "grand_wilmington",
+          "crawl_delay": 1,
+          "horizon_days": 240,
+          "exclude_title": "dancing @ the grand",
+          "max_repeats": 4,
+          "default_category": "Art & Culture",
+          "title_category": {
+            "clue|beetlejuice|bodyguard|musical": "Theater",
+            "comedy|colin and brad|henry cho|tom papa|akaash": "Comedy"
+          },
+          "vibes": [
+            "Theater"
+          ],
+          "places": [
+            {
+              "match": "playhouse",
+              "name": "The Playhouse on Rodney Square, 1007 N Market St, Wilmington",
+              "lat": 39.7465,
+              "lng": -75.5468
+            },
+            {
+              "match": "baby grand",
+              "name": "The Baby Grand, 818 N Market St, Wilmington",
+              "lat": 39.7437,
+              "lng": -75.5485
+            },
+            {
+              "match": "copeland|studio 1",
+              "name": "The Grand Opera House, 818 N Market St, Wilmington",
+              "lat": 39.7437,
+              "lng": -75.5485
+            }
+          ],
+          "state": "DE"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_operadelaware.json",
+      "options": {
+        "feed": {
+          "id": "operadelaware",
+          "format": "reader",
+          "url": "https://operade.org/performances/calendar/",
+          "link": "https://operade.org/performances/calendar/",
+          "venue": {
+            "name": "OperaDelaware Studios, 4 S Poplar St, Wilmington",
+            "lat": 39.7361,
+            "lng": -75.549
+          },
+          "reader": "operadelaware",
+          "horizon_days": 240,
+          "category": "Live Music",
+          "vibes": [
+            "Opera"
+          ],
+          "places": [
+            {
+              "match": "poplar",
+              "name": "OperaDelaware Studios, 4 S Poplar St, Wilmington",
+              "lat": 39.7361,
+              "lng": -75.549
+            },
+            {
+              "match": "818 n",
+              "name": "The Grand Opera House, 818 N Market St, Wilmington",
+              "lat": 39.7437,
+              "lng": -75.5485
+            }
+          ],
+          "places_only": true,
+          "may_be_empty": true,
+          "state": "DE"
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_market_street_music.json",
+      "options": {
+        "feed": {
+          "id": "market_street_music",
+          "format": "reader",
+          "url": "https://marketstreetmusicde.org/concerts",
+          "link": "https://marketstreetmusicde.org/concerts",
+          "venue": {
+            "name": "First & Central Presbyterian Church, 1101 N Market St, Wilmington",
+            "lat": 39.7468,
+            "lng": -75.5475
+          },
+          "reader": "market_street_music",
+          "horizon_days": 240,
+          "category": "Live Music",
+          "vibes": [
+            "Concert"
+          ],
+          "may_be_empty": true,
+          "state": "DE"
+        }
+      }
+    }
+  ],
+  "recurring_events": {
+    "config_file": "recurring_events_config.json",
+    "output_file": "recurring_events.json"
+  },
+  "static_data": {
+    "dining": "dining.json",
+    "outings": "outings.json",
+    "plans": "plans.json"
+  },
+  "merge_sources": [
+    "scraped/feed_ncc_brandywine_hundred.json",
+    "scraped/feed_ncc_claymont.json",
+    "scraped/feed_ncc_elsmere.json",
+    "scraped/feed_ncc_hockessin.json",
+    "scraped/feed_new_castle_library.json",
+    "scraped/feed_ncc_route9.json",
+    "scraped/feed_ncc_woodlawn.json",
+    "scraped/feed_wilmington_library.json",
+    "scraped/feed_wilmington_noma_library.json",
+    "scraped/feed_wilmington_north_library.json",
+    "scraped/feed_delaware_art_museum.json",
+    "scraped/feed_winterthur.json",
+    "scraped/feed_delaware_historical_society.json",
+    "scraped/feed_new_castle_court_house.json",
+    "scraped/feed_riverfront_wilmington.json",
+    "scraped/feed_delaware_nature_society.json",
+    "scraped/feed_wilmington_brew_works.json",
+    "scraped/feed_city_theater_company.json",
+    "scraped/feed_brandywine_zoo.json",
+    "scraped/feed_grand_wilmington.json",
+    "scraped/feed_operadelaware.json",
+    "scraped/feed_market_street_music.json",
+    "scraped/discovered_events.json",
+    "recurring_events.json"
+  ],
+  "deploy": {
+    "remote_path": "wilmington-de/index.html"
+  }
+}

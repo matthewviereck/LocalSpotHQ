@@ -1,0 +1,760 @@
+{
+  "id": "delaware_beaches",
+  "name": "Delaware Beaches",
+  "name_is_region": true,
+  "slug": "delaware-beaches",
+  "state": "DE",
+  "tagline": "Rehoboth Beach • Lewes • Dewey Beach • Bethany Beach • Millsboro • Long Neck",
+  "region": "The Delaware beaches",
+  "cluster": {
+    "label": "Delaware Beaches",
+    "towns": [
+      "Rehoboth Beach",
+      "Lewes",
+      "Dewey Beach",
+      "Bethany Beach",
+      "Millsboro",
+      "Long Neck"
+    ]
+  },
+  "geo": {
+    "radius_miles": 5,
+    "tagline_towns": 6
+  },
+  "towns": [
+    {
+      "name": "Rehoboth Beach",
+      "lat": 38.7165,
+      "lng": -75.0835
+    },
+    {
+      "name": "Lewes",
+      "lat": 38.7734,
+      "lng": -75.138
+    },
+    {
+      "name": "Dewey Beach",
+      "lat": 38.6912,
+      "lng": -75.0753
+    },
+    {
+      "name": "Bethany Beach",
+      "lat": 38.538,
+      "lng": -75.0589
+    },
+    {
+      "name": "Millsboro",
+      "lat": 38.5915,
+      "lng": -75.2913
+    },
+    {
+      "name": "Long Neck",
+      "lat": 38.6203,
+      "lng": -75.148
+    },
+    {
+      "name": "Milton",
+      "lat": 38.777,
+      "lng": -75.3104
+    },
+    {
+      "name": "Georgetown",
+      "lat": 38.6904,
+      "lng": -75.386
+    },
+    {
+      "name": "Fenwick Island",
+      "lat": 38.4623,
+      "lng": -75.0513
+    },
+    {
+      "name": "Ocean View",
+      "lat": 38.5386,
+      "lng": -75.1058
+    },
+    {
+      "name": "Millville",
+      "lat": 38.548,
+      "lng": -75.1141
+    },
+    {
+      "name": "South Bethany",
+      "lat": 38.5216,
+      "lng": -75.064
+    },
+    {
+      "name": "Selbyville",
+      "lat": 38.4604,
+      "lng": -75.2213
+    },
+    {
+      "name": "Dagsboro",
+      "lat": 38.5488,
+      "lng": -75.2452
+    },
+    {
+      "name": "Frankford",
+      "lat": 38.5173,
+      "lng": -75.2344
+    },
+    {
+      "name": "Harbeson",
+      "lat": 38.7239,
+      "lng": -75.2855
+    }
+  ],
+  "meta": {
+    "title": "Delaware Beaches Events This Week & Things to Do | LocalSpot",
+    "description": "Your guide to events and things to do in Rehoboth Beach, Lewes, Dewey Beach, Bethany Beach, Millsboro and Long Neck, Delaware.",
+    "keywords": "Rehoboth Beach events, Lewes events, Dewey Beach events, Bethany Beach events, Millsboro events, Long Neck events, things to do Delaware beaches",
+    "og_image": "https://www.localspothq.com/images/og-image.png",
+    "canonical_url": "https://www.localspothq.com/delaware-beaches/"
+  },
+  "scrapers": [
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_millsboro_library.json",
+      "options": {
+        "feed": {
+          "id": "millsboro_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9416",
+          "link": "https://delawarelibraries.libcal.com/calendar/millsboro",
+          "state": "DE",
+          "crawl_delay": 10,
+          "horizon_days": 240,
+          "max_repeats": 2,
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|dart coun|dar chapter|daughters of the american revolution|jewelry$|papa'?s corner|prose & cons|java with jill|seabrook",
+          "category_map": {
+            "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
+            "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
+            "art |artificial|watercolor|quilling|card making|jewelry making": "Art & Culture",
+            "5k": "Sports"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Millsboro Public Library, 217 W State St, Millsboro",
+            "lat": 38.5932,
+            "lng": -75.296
+          },
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_lewes_library.json",
+      "options": {
+        "feed": {
+          "id": "lewes_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9415",
+          "link": "https://delawarelibraries.libcal.com/calendar/lewes",
+          "state": "DE",
+          "crawl_delay": 10,
+          "horizon_days": 240,
+          "max_repeats": 2,
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|procraftinators|baby friday|roots & shoots|topical seminars|tools for tots|childhood lead|when to claim",
+          "category_map": {
+            "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
+            "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
+            "art |artificial|watercolor|quilling|card making|jewelry making": "Art & Culture",
+            "5k": "Sports"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Lewes Public Library, 111 Adams Ave, Lewes",
+            "lat": 38.768,
+            "lng": -75.142
+          },
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_rehoboth_library.json",
+      "options": {
+        "feed": {
+          "id": "rehoboth_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9418",
+          "link": "https://delawarelibraries.libcal.com/calendar/rehoboth",
+          "state": "DE",
+          "crawl_delay": 10,
+          "horizon_days": 240,
+          "max_repeats": 2,
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|movie discussion|flick clique",
+          "category_map": {
+            "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
+            "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
+            "art |artificial|watercolor|quilling|card making|jewelry making": "Art & Culture",
+            "5k": "Sports"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Rehoboth Beach Public Library, 226 Rehoboth Ave, Rehoboth Beach",
+            "lat": 38.7158,
+            "lng": -75.0828
+          },
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_south_coastal_library.json",
+      "options": {
+        "feed": {
+          "id": "south_coastal_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9421",
+          "link": "https://delawarelibraries.libcal.com/calendar/southcoastal",
+          "state": "DE",
+          "crawl_delay": 10,
+          "horizon_days": 240,
+          "max_repeats": 2,
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|feelings rock|puzzle swap|serving those who served|hidden costs of aging|winter reading bingo",
+          "category_map": {
+            "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
+            "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
+            "art |artificial|watercolor|quilling|card making|jewelry making": "Art & Culture",
+            "5k": "Sports"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "South Coastal Library, 43 Kent Ave, Bethany Beach",
+            "lat": 38.5355,
+            "lng": -75.0624
+          },
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_milton_library.json",
+      "options": {
+        "feed": {
+          "id": "milton_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9417",
+          "link": "https://delawarelibraries.libcal.com/calendar/milton",
+          "state": "DE",
+          "crawl_delay": 10,
+          "horizon_days": 240,
+          "max_repeats": 2,
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|wagamons|town of milton|dnrec|natural resources|justice league|property|prop\\. mgmt|iep basics|girls who read|budgeting|milton theatre class|disaster assistance|cpr",
+          "category_map": {
+            "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
+            "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
+            "art |artificial|watercolor|quilling|card making|jewelry making": "Art & Culture",
+            "5k": "Sports"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Milton Public Library, 121 Union St, Milton",
+            "lat": 38.7787,
+            "lng": -75.311
+          },
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_georgetown_library.json",
+      "options": {
+        "feed": {
+          "id": "georgetown_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9369",
+          "link": "https://delawarelibraries.libcal.com/calendar/georgetown",
+          "state": "DE",
+          "crawl_delay": 10,
+          "horizon_days": 240,
+          "max_repeats": 2,
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|dsamh|ksi program",
+          "category_map": {
+            "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
+            "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
+            "art |artificial|watercolor|quilling|card making|jewelry making": "Art & Culture",
+            "5k": "Sports"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Georgetown Public Library, 123 W Pine St, Georgetown",
+            "lat": 38.6874,
+            "lng": -75.387
+          },
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_frankford_library.json",
+      "options": {
+        "feed": {
+          "id": "frankford_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9412",
+          "link": "https://delawarelibraries.libcal.com/calendar/frankford",
+          "state": "DE",
+          "crawl_delay": 10,
+          "horizon_days": 240,
+          "max_repeats": 2,
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.",
+          "category_map": {
+            "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
+            "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
+            "art |artificial|watercolor|quilling|card making|jewelry making": "Art & Culture",
+            "5k": "Sports"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Frankford Public Library, 8 Main St, Frankford",
+            "lat": 38.5173,
+            "lng": -75.2346
+          },
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_selbyville_library.json",
+      "options": {
+        "feed": {
+          "id": "selbyville_library",
+          "format": "ics",
+          "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9420",
+          "link": "https://delawarelibraries.libcal.com/calendar/selbyville",
+          "state": "DE",
+          "crawl_delay": 10,
+          "horizon_days": 240,
+          "max_repeats": 2,
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|readers club|cookbook club|medicare",
+          "category_map": {
+            "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
+            "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
+            "art |artificial|watercolor|quilling|card making|jewelry making": "Art & Culture",
+            "5k": "Sports"
+          },
+          "vibes": [
+            "Library",
+            "Free"
+          ],
+          "venue": {
+            "name": "Selbyville Public Library, 11 Main St, Selbyville",
+            "lat": 38.4592,
+            "lng": -75.2206
+          },
+          "title_category": {
+            "embrace|graceful": "Community Event"
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_clear_space_theatre.json",
+      "options": {
+        "feed": {
+          "id": "clear_space_theatre",
+          "format": "squarespace_page",
+          "url": "https://www.clearspacetheatre.org/upcomingshows",
+          "link": "https://www.clearspacetheatre.org/upcomingshows",
+          "state": "DE",
+          "horizon_days": 240,
+          "category": "Theater",
+          "vibes": [
+            "Live Theater"
+          ],
+          "venue": {
+            "name": "Clear Space Theatre, 20 Baltimore Ave, Rehoboth Beach",
+            "lat": 38.7173,
+            "lng": -75.0783
+          },
+          "places": [
+            {
+              "match": "black box",
+              "name": "Clear Space Black Box, 37 Baltimore Ave, Rehoboth Beach",
+              "lat": 38.7173,
+              "lng": -75.0783
+            },
+            {
+              "match": "mainstage",
+              "name": "Clear Space Theatre, 20 Baltimore Ave, Rehoboth Beach",
+              "lat": 38.7173,
+              "lng": -75.0783
+            }
+          ]
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_historic_lewes.json",
+      "options": {
+        "feed": {
+          "id": "historic_lewes",
+          "format": "tribe",
+          "url": "https://www.historiclewes.org",
+          "link": "https://www.historiclewes.org/events/",
+          "state": "DE",
+          "horizon_days": 240,
+          "exclude_title": "closed|private|board|volunteer|genealogist in residence",
+          "vibes": [
+            "History"
+          ],
+          "venue": {
+            "name": "Historic Lewes, 110 Shipcarpenter St, Lewes",
+            "lat": 38.7766,
+            "lng": -75.1426
+          },
+          "places": [
+            {
+              "match": "maritime museum",
+              "name": "Historic Lewes Maritime Museum, 101 Adams Ave, Lewes",
+              "lat": 38.768,
+              "lng": -75.142
+            },
+            {
+              "match": "shipcarpenter",
+              "name": "Historic Lewes, 110 Shipcarpenter St, Lewes",
+              "lat": 38.7766,
+              "lng": -75.1426
+            }
+          ]
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_bottle_and_cork.json",
+      "options": {
+        "feed": {
+          "id": "bottle_and_cork",
+          "format": "tribe",
+          "url": "https://www.bottleandcork.com",
+          "link": "https://www.bottleandcork.com/concerts/",
+          "state": "DE",
+          "horizon_days": 240,
+          "category": "Live Music",
+          "vibes": [
+            "Nightlife"
+          ],
+          "may_be_empty": true,
+          "venue": {
+            "name": "Bottle & Cork, 1807 Coastal Hwy, Dewey Beach",
+            "lat": 38.6943,
+            "lng": -75.0754
+          },
+          "places": [
+            {
+              "match": "bottle",
+              "name": "Bottle & Cork, 1807 Coastal Hwy, Dewey Beach",
+              "lat": 38.6943,
+              "lng": -75.0754
+            }
+          ]
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_millville_evans_park.json",
+      "options": {
+        "feed": {
+          "id": "millville_evans_park",
+          "format": "tribe",
+          "url": "https://millville.delaware.gov",
+          "link": "https://millville.delaware.gov/events/",
+          "state": "DE",
+          "horizon_days": 280,
+          "include_categories": [
+            "Community Events"
+          ],
+          "vibes": [
+            "Free",
+            "Outdoors"
+          ],
+          "exclude_title": "meeting|closed",
+          "venue": {
+            "name": "Evans Park, 32517 Dukes Dr, Millville",
+            "lat": 38.5444,
+            "lng": -75.1124
+          },
+          "places": [
+            {
+              "match": "town hall",
+              "name": "Evans Park, Millville",
+              "lat": 38.5444,
+              "lng": -75.1124
+            }
+          ]
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_lightship_overfalls.json",
+      "options": {
+        "feed": {
+          "id": "lightship_overfalls",
+          "format": "tribe",
+          "url": "https://overfalls.org",
+          "link": "https://overfalls.org/events/",
+          "state": "DE",
+          "horizon_days": 240,
+          "vibes": [
+            "History"
+          ],
+          "exclude_title": "volunteer|board|meeting|private",
+          "may_be_empty": true,
+          "venue": {
+            "name": "Lightship Overfalls, 219 Pilottown Rd, Lewes",
+            "lat": 38.778,
+            "lng": -75.1413
+          },
+          "places": [
+            {
+              "match": "overfalls",
+              "name": "Lightship Overfalls, 219 Pilottown Rd, Lewes",
+              "lat": 38.778,
+              "lng": -75.1413
+            }
+          ]
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_millsboro_chamber.json",
+      "options": {
+        "feed": {
+          "id": "millsboro_chamber",
+          "format": "ics",
+          "url": "https://www.millsborochamber.com/calendar.ics",
+          "link": "https://www.millsborochamber.com/events",
+          "state": "DE",
+          "horizon_days": 240,
+          "exclude_title": "coffee connect|after hours|luncheon|breakfast|ribbon|board|meeting|networking|webinar|calendar$",
+          "vibes": [],
+          "may_be_empty": true,
+          "venue": {
+            "name": "Millsboro (see event page)",
+            "lat": 38.5915,
+            "lng": -75.2913
+          },
+          "places": [
+            {
+              "match": "indian river senior",
+              "name": "Indian River Senior Center, 214 Irons Ave, Millsboro",
+              "lat": 38.5832,
+              "lng": -75.2988
+            },
+            {
+              "match": "cupola",
+              "name": "Cupola Park, Millsboro",
+              "lat": 38.5915,
+              "lng": -75.2913
+            }
+          ]
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_paradise_pub.json",
+      "options": {
+        "feed": {
+          "id": "paradise_pub",
+          "format": "jsonld",
+          "url": "https://paradisegrillde.com/paradise-pub/",
+          "link": "https://paradisegrillde.com/paradise-pub/",
+          "state": "DE",
+          "horizon_days": 240,
+          "exclude_title": "mingo|karaoke|trivia|\\bdj\\b|frazzle|cocktails|\\bvs\\b",
+          "category": "Live Music",
+          "vibes": [
+            "Nightlife"
+          ],
+          "may_be_empty": true,
+          "venue": {
+            "name": "Paradise Pub, 34814 Long Neck Rd, Long Neck",
+            "lat": 38.6223,
+            "lng": -75.1342
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_paradise_grill.json",
+      "options": {
+        "feed": {
+          "id": "paradise_grill",
+          "format": "jsonld",
+          "url": "https://paradisegrillde.com/entertainment/",
+          "link": "https://paradisegrillde.com/entertainment/",
+          "state": "DE",
+          "horizon_days": 240,
+          "exclude_title": "mingo|karaoke|trivia",
+          "category": "Live Music",
+          "vibes": [
+            "Waterfront"
+          ],
+          "may_be_empty": true,
+          "venue": {
+            "name": "Paradise Grill, 27344 Bay Rd, Long Neck",
+            "lat": 38.6112,
+            "lng": -75.1492
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_hudson_fields.json",
+      "options": {
+        "feed": {
+          "id": "hudson_fields",
+          "format": "tribe",
+          "url": "https://www.hudsonfields.com",
+          "link": "https://www.hudsonfields.com/all-events/",
+          "state": "DE",
+          "horizon_days": 240,
+          "category": "Live Music",
+          "vibes": [
+            "Outdoors"
+          ],
+          "may_be_empty": true,
+          "venue": {
+            "name": "Hudson Fields, Milton",
+            "lat": 38.777,
+            "lng": -75.3104
+          }
+        }
+      }
+    },
+    {
+      "module": "scrapers.calendar_feeds",
+      "function": "scrape_feed",
+      "output_file": "scraped/feed_milton_theatre.json",
+      "options": {
+        "feed": {
+          "id": "milton_theatre",
+          "format": "reader",
+          "url": "https://www.miltontheatre.com/events/",
+          "link": "https://www.miltontheatre.com/events/",
+          "venue": {
+            "name": "Milton Theatre, 110 Union St, Milton",
+            "lat": 38.7777,
+            "lng": -75.3104
+          },
+          "reader": "milton_theatre",
+          "horizon_days": 240,
+          "exclude_title": "\\bclass(?:es)?\\b|\\bcamp\\b|session|pre-?sale|on[- ]sale|workshop|lesson|audition|private|closed|cancel|quayside|member",
+          "default_category": "Live Music",
+          "title_category": {
+            "mis[eé]rables|^hair$|fiddler|rock of ages|disney|drag |magic|murder|psychic|cabaret|broadway|bunny|aunt mary|devil|showstoppers|funsters show": "Theater",
+            "film festival": "Art & Culture",
+            "comedy": "Comedy"
+          },
+          "vibes": [
+            "Theater"
+          ],
+          "state": "DE"
+        }
+      }
+    }
+  ],
+  "recurring_events": {
+    "config_file": "recurring_events_config.json",
+    "output_file": "recurring_events.json"
+  },
+  "static_data": {
+    "dining": "dining.json",
+    "outings": "outings.json",
+    "plans": "plans.json"
+  },
+  "merge_sources": [
+    "scraped/feed_millsboro_library.json",
+    "scraped/feed_lewes_library.json",
+    "scraped/feed_rehoboth_library.json",
+    "scraped/feed_south_coastal_library.json",
+    "scraped/feed_milton_library.json",
+    "scraped/feed_georgetown_library.json",
+    "scraped/feed_frankford_library.json",
+    "scraped/feed_selbyville_library.json",
+    "scraped/feed_clear_space_theatre.json",
+    "scraped/feed_historic_lewes.json",
+    "scraped/feed_bottle_and_cork.json",
+    "scraped/feed_millville_evans_park.json",
+    "scraped/feed_lightship_overfalls.json",
+    "scraped/feed_millsboro_chamber.json",
+    "scraped/feed_paradise_pub.json",
+    "scraped/feed_paradise_grill.json",
+    "scraped/feed_hudson_fields.json",
+    "scraped/feed_milton_theatre.json",
+    "scraped/discovered_events.json",
+    "recurring_events.json"
+  ],
+  "deploy": {
+    "remote_path": "delaware-beaches/index.html"
+  }
+}

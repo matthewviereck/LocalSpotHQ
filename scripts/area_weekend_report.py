@@ -9,6 +9,13 @@ town, then says whether the gate passes:
     python scripts/area_weekend_report.py --area main_line
     python scripts/area_weekend_report.py --area main_line --json out.json
 
+An area that is quiet in winter is judged on its season instead:
+
+    python scripts/area_weekend_report.py --area delaware_beaches --start 2027-04-09
+
+counts the weekends from the one holding that date (events already published
+for it), rather than from this weekend.
+
 Gate (2026-12-18 plan, vault: LocalSpot Town Clusters Plan): every weekend
 counted has at least --min-total events, and at least --min-town in each town
 named in the area's "cluster" block. The area goes public only after three
@@ -76,9 +83,11 @@ def main():
     ap.add_argument('--weekends', type=int, default=4)
     ap.add_argument('--min-total', type=int, default=20)
     ap.add_argument('--min-town', type=int, default=5)
+    ap.add_argument('--start', type=date.fromisoformat,
+                    help='count weekends from this date (YYYY-MM-DD), not from today')
     ap.add_argument('--json', help='also write the report here')
     args = ap.parse_args()
-    out = report(args.area, args.weekends, args.min_total, args.min_town)
+    out = report(args.area, args.weekends, args.min_total, args.min_town, today=args.start)
     print(f"{args.area}: last build {out['built']}")
     for r in out['weekends']:
         towns = ', '.join(f'{t} {n}' for t, n in r['by_town'].items()) or 'none'
