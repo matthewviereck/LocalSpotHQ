@@ -28,6 +28,7 @@ from pipeline.analytics import GA_SNIPPET
 from pipeline.brand import SITE_NAME, website
 from pipeline.feeds import _event_date, _event_end
 from pipeline.geo import derive_tagline
+from pipeline.hubmap import background, map_data
 from pipeline.livedates import DATES_JS
 from pipeline.sections import area_point, kids_on, snow_box_on, weather_on
 
@@ -56,7 +57,9 @@ def area_block(area_id):
         'slug': config.get('slug', area_id),
         'name': config.get('name', area_id),
         'tagline': derive_tagline(events, config) or config.get('tagline', ''),
+        'said': (config.get('in_phrase') or '').partition(' ')[2],
         'events': events,
+        'towns': config.get('towns') or [], 'hidden': config.get('hide_sections') or [],
         'kids': kids_on(config), 'weather': weather_on(config), 'snow': snow_box_on(config),
         'point': area_point(config),
         'guides': [{'slug': g.get('slug', ''), 'title': g.get('title', '')} for g in guides if g.get('slug')],
@@ -143,7 +146,8 @@ def _town_section(block, today):
         chips.append(f'<a href="/{slug}/kids/">Kids</a>')
     if block.get('weather'):
         chips.append(f'<a href="/{slug}/weather/">Weather</a>')
-    chips.append(f'<a href="/{slug}/#news">News</a>')
+    if 'news' not in (block.get('hidden') or []):
+        chips.append(f'<a href="/{slug}/#news">News</a>')
     if block['guides']:
         chips.append(f'<a href="/{slug}/guides/">Guides</a>')
     tagline = _html.escape(block['tagline']) if block['tagline'] else ''
@@ -159,11 +163,58 @@ def _town_section(block, today):
         </section>"""
 
 
+def _template(name):
+    with open(os.path.join(PROJECT_ROOT, 'templates', name), encoding='utf-8') as f:
+        return f.read()
+
+
+def _places(blocks):
+    """Town areas as said in a sentence: "Phoenixville and the Main Line"."""
+    names = [b.get('said') or b['name'] for b in blocks]
+    return ' and '.join(names) if len(names) <= 2 else ', '.join(names[:-1]) + ' and ' + names[-1]
+
+
+def render_about(blocks):
+    """What LocalSpot is for, on one short page at /about.html."""
+    links = ''.join(f'<a class="btn" href="/{_html.escape(b["slug"])}/">{_html.escape(b["name"])}</a>' for b in blocks)
+    page = _template('about.html')
+    for key, value in (('GA', GA_SNIPPET), ('PLACES', _html.escape(_places(blocks))), ('SITE_URL', SITE_URL),
+                       ('CONTACT', CONTACT), ('TOWN_LINKS', links)):
+        page = page.replace('{{' + key + '}}', value)
+    return page
+
+
+def _map_section(data):
+    """The map, the day buttons and the list beside it. The page script fills
+    the pins and the list; the area shapes and roads are plain SVG."""
+    bg = background()
+    layers = ''.join(f'<path class="m-{k}" d="{bg[k]}"/>' for k in ('water', 'river', 'county', 'minor', 'main'))
+    shapes = ''.join(f'<path class="m-area" id="a-{_html.escape(a["slug"])}" d="{a["hull"]}"/>' for a in data['areas'])
+    payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    return f"""
+    <section class="finder" id="map" aria-label="Find events on the map">
+        <div class="when" id="when" role="group" aria-label="When">
+            <button type="button" value="today">Today</button><button type="button" value="tomorrow">Tomorrow</button>
+            <button type="button" value="weekend">This weekend</button><button type="button" value="week">Next 7 days</button>
+        </div>
+        <div class="finder-map">
+            <div class="mapbox" id="mapbox">
+                <svg viewBox="{' '.join(str(v) for v in data['view'])}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{layers}{shapes}</svg>
+                <div id="pins"></div>
+                <div class="map-tools"><button type="button" id="map-back" hidden>&larr; All areas</button><button type="button" id="near" hidden>Near me</button></div>
+                <p class="map-credit">Map data: U.S. Census Bureau</p>
+            </div>
+            <div class="towns-row" id="towns-row"></div>
+        </div>
+        <div id="found"></div>
+    </section>
+    <script type="application/json" id="map-data">{payload}</script>"""
+
+
 def render_hub(blocks, today=None):
     """Pure renderer: a list of area blocks in, the root page out."""
     today = today or date.today()
-    names = [b['name'] for b in blocks]
-    joined = ' and '.join(names) if len(names) <= 2 else ', '.join(names[:-1]) + ', and ' + names[-1]
+    joined = _places(blocks)
     title = f"What's on in {REGION} this week | LocalSpot"
     description = (f"Events in {joined}, PA, gathered from the venues every morning: "
                    f"concerts, markets, festivals, shows, and things to do this weekend.")
@@ -172,6 +223,10 @@ def render_hub(blocks, today=None):
     towns_strip = ' &middot; '.join(f'<a href="/{b["slug"]}/">{_html.escape(b["name"])}</a>' for b in blocks)
     sections = ''.join(_town_section(b, today) for b in blocks)
     json_ld = {**website(), "description": description}
+    data = map_data(blocks, today)
+    finder = _map_section(data) if data else ''
+    map_css = _template('hub_map.css') if data else ''
+    map_js = f"<script>{_template('hub_map.js')}</script>" if data else ''
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -217,6 +272,9 @@ main {{ padding-top: 22px; }}
 .townchips {{ display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }}
 .townchips a {{ border: 1px solid var(--rule); border-radius: 999px; padding: 8px 13px; font-family: var(--display); font-size: 13px; font-weight: 600; text-decoration: none; color: var(--ink); }}
 .town-open {{ display: flex; justify-content: center; margin-top: 12px; padding: 13px; font-size: 16px; }}
+.towngrid {{ display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }}
+@media (min-width: 900px) {{ .towngrid {{ grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }} }}
+{map_css}
 .signup-pick {{ display: grid; gap: 8px; grid-template-columns: 1fr; }}
 @media (min-width: 560px) {{ .signup-pick {{ grid-template-columns: auto 1fr auto; }} }}
 .signup-pick select {{ font-family: var(--body); font-size: 16px; padding: 9px 12px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); color: var(--ink); }}
@@ -241,12 +299,15 @@ footer a {{ color: var(--ink-soft); }}
 <main class="wrap">
     <div class="masthead">
         <p class="dateline" id="dateline">{_html.escape(dateline)}</p>
-        <h1>What&rsquo;s on in {_html.escape(REGION)} this week</h1>
-        <p class="lede">Pick your town. Events, kids, weather, news and the community board for {_html.escape(joined)}, all in one place.</p>
+        <h1>What&rsquo;s on near you</h1>
+        <p class="lede">Concerts, markets, family events and more around {_html.escape(joined)}. Tap the map to find something close. <a href="/about.html">What LocalSpot is for</a></p>
     </div>
+    {finder}
 
-    <div class="stack stack-lg">
-        {sections}
+    <div class="stack stack-lg" style="margin-top:34px;">
+        <div class="section-head"><h2>Everything for your town</h2></div>
+        <div class="towngrid">{sections}
+        </div>
 
         <section id="signup">
             <div class="card card-pad">
@@ -271,6 +332,7 @@ footer a {{ color: var(--ink-soft); }}
 <footer class="wrap">
     <div class="footlinks">
         {towns_strip}
+        <a href="/about.html">About</a>
         <a href="/submit.html">Submit an event</a>
         <a href="mailto:{CONTACT}">{CONTACT}</a>
     </div>
@@ -308,6 +370,7 @@ footer a {{ color: var(--ink-soft); }}
     }});
 }})();
 </script>
+{map_js}
 <script>
 /* A returning visitor who arrives from outside goes straight to their town.
    Following a link inside the site, or the menu's "All towns", stays here. */
@@ -376,6 +439,8 @@ def build_hub(output_file=None):
     os.makedirs(os.path.dirname(output_file), exist_ok=True)
     with open(output_file, 'w', encoding='utf-8') as f:
         f.write(html)
+    with open(os.path.join(os.path.dirname(output_file), 'about.html'), 'w', encoding='utf-8') as f:
+        f.write(render_about(blocks))
     for b in blocks:
         print(f"   {b['name']}: {len(b['events'])} events, {len(upcoming(b['events']))} on the front page")
     print(f">> Hub page: {output_file} ({len(blocks)} towns)")
