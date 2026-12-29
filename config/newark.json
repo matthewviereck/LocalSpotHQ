@@ -80,6 +80,14 @@
     "og_image": "https://www.localspothq.com/images/og-image.png",
     "canonical_url": "https://www.localspothq.com/newark-de/"
   },
+  "weather": {
+    "lat": 39.6837,
+    "lng": -75.7497
+  },
+  "hide_sections": [
+    "news",
+    "places"
+  ],
   "scrapers": [
     {
       "module": "scrapers.calendar_feeds",
@@ -91,7 +99,7 @@
           "format": "ics",
           "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9394",
           "link": "https://delawarelibraries.libcal.com/calendar?cid=9394",
-          "exclude_title": "closed|closing|\\besl\\b|medicare|narcan|teleservices|caseworker|constituent|resource table|department of labor|tutor|orientation|\\btesting\\b|certification|basic computer|introduction to (?:word|excel|powerpoint|google)|tech (?:tuesday|hour)|smartphone|appointment|board meeting|friends meeting|story ?time|toddler|book babies|bookbabies|jitterbugs|paws for people|phonics|book (?:club|group|discussion)|book rave|knit|crochet|mahjong|quilt|chess|citizenship|open lab|open maker|academy visit|fall prevention|virtual|dungeons|teen room hours|reading goal|coloring|color my world|writers workshop|writing club",
+          "exclude_title": "closed|closing|\\besl\\b|medicare|narcan|teleservices|caseworker|constituent|resource table|department of labor|tutor|orientation|\\btesting\\b|certification|basic computer|introduction to (?:word|excel|powerpoint|google)|tech (?:tuesday|hour)|smartphone|appointment|board meeting|friends meeting|story ?time|toddler|book babies|bookbabies|jitterbugs|paws for people|phonics|book (?:club|group|discussion)|book rave|knit|crochet|mahjong|quilt|chess|citizenship|open lab|open maker|academy visit|fall prevention|virtual|dungeons|teen room hours|reading goal|coloring|color my world|writers workshop|writing club|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "stream|story time": "Kids & Family",
@@ -107,9 +115,17 @@
             "lng": -75.6615
           },
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -124,7 +140,7 @@
           "format": "ics",
           "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9401",
           "link": "https://delawarelibraries.libcal.com/calendar?cid=9401",
-          "exclude_title": "closed|closing|\\besl\\b|medicare|narcan|teleservices|caseworker|constituent|resource table|department of labor|tutor|orientation|\\btesting\\b|certification|basic computer|introduction to (?:word|excel|powerpoint|google)|tech (?:tuesday|hour)|smartphone|appointment|board meeting|friends meeting|story ?time|toddler|book babies|bookbabies|jitterbugs|paws for people|phonics|book (?:club|group|discussion)|book rave|knit|crochet|mahjong|quilt|chess|citizenship|open lab|open maker|academy visit|fall prevention|virtual|dungeons|teen room hours|reading goal|coloring|color my world|writers workshop|writing club",
+          "exclude_title": "closed|closing|\\besl\\b|medicare|narcan|teleservices|caseworker|constituent|resource table|department of labor|tutor|orientation|\\btesting\\b|certification|basic computer|introduction to (?:word|excel|powerpoint|google)|tech (?:tuesday|hour)|smartphone|appointment|board meeting|friends meeting|story ?time|toddler|book babies|bookbabies|jitterbugs|paws for people|phonics|book (?:club|group|discussion)|book rave|knit|crochet|mahjong|quilt|chess|citizenship|open lab|open maker|academy visit|fall prevention|virtual|dungeons|teen room hours|reading goal|coloring|color my world|writers workshop|writing club|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "stream|story time": "Kids & Family",
@@ -140,9 +156,17 @@
             "lng": -75.6782
           },
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -157,7 +181,7 @@
           "format": "ics",
           "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9393",
           "link": "https://delawarelibraries.libcal.com/calendar?cid=9393",
-          "exclude_title": "closed|closing|\\besl\\b|medicare|narcan|teleservices|caseworker|constituent|resource table|department of labor|tutor|orientation|\\btesting\\b|certification|basic computer|introduction to (?:word|excel|powerpoint|google)|tech (?:tuesday|hour)|smartphone|appointment|board meeting|friends meeting|story ?time|toddler|book babies|bookbabies|jitterbugs|paws for people|phonics|book (?:club|group|discussion)|book rave|knit|crochet|mahjong|quilt|chess|citizenship|open lab|open maker|academy visit|fall prevention|virtual|dungeons|teen room hours|reading goal|coloring|color my world|writers workshop|writing club|financial growth",
+          "exclude_title": "closed|closing|\\besl\\b|medicare|narcan|teleservices|caseworker|constituent|resource table|department of labor|tutor|orientation|\\btesting\\b|certification|basic computer|introduction to (?:word|excel|powerpoint|google)|tech (?:tuesday|hour)|smartphone|appointment|board meeting|friends meeting|story ?time|toddler|book babies|bookbabies|jitterbugs|paws for people|phonics|book (?:club|group|discussion)|book rave|knit|crochet|mahjong|quilt|chess|citizenship|open lab|open maker|academy visit|fall prevention|virtual|dungeons|teen room hours|reading goal|coloring|color my world|writers workshop|writing club|financial growth|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "stream|story time": "Kids & Family",
@@ -173,9 +197,17 @@
             "lng": -75.7119
           },
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -190,7 +222,7 @@
           "format": "ics",
           "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9397",
           "link": "https://delawarelibraries.libcal.com/calendar?cid=9397",
-          "exclude_title": "closed|closing|\\besl\\b|medicare|narcan|teleservices|caseworker|constituent|resource table|department of labor|tutor|orientation|\\btesting\\b|certification|basic computer|introduction to (?:word|excel|powerpoint|google)|tech (?:tuesday|hour)|smartphone|appointment|board meeting|friends meeting|story ?time|toddler|book babies|bookbabies|jitterbugs|paws for people|phonics|book (?:club|group|discussion)|book rave|knit|crochet|mahjong|quilt|chess|citizenship|open lab|open maker|academy visit|fall prevention|virtual|dungeons|teen room hours|reading goal|coloring|color my world|writers workshop|writing club",
+          "exclude_title": "closed|closing|\\besl\\b|medicare|narcan|teleservices|caseworker|constituent|resource table|department of labor|tutor|orientation|\\btesting\\b|certification|basic computer|introduction to (?:word|excel|powerpoint|google)|tech (?:tuesday|hour)|smartphone|appointment|board meeting|friends meeting|story ?time|toddler|book babies|bookbabies|jitterbugs|paws for people|phonics|book (?:club|group|discussion)|book rave|knit|crochet|mahjong|quilt|chess|citizenship|open lab|open maker|academy visit|fall prevention|virtual|dungeons|teen room hours|reading goal|coloring|color my world|writers workshop|writing club|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "stream|story time": "Kids & Family",
@@ -206,9 +238,17 @@
             "lng": -75.6548
           },
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -223,7 +263,7 @@
           "format": "ics",
           "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9398",
           "link": "https://delawarelibraries.libcal.com/calendar?cid=9398",
-          "exclude_title": "closed|closing|\\besl\\b|medicare|narcan|teleservices|caseworker|constituent|resource table|department of labor|tutor|orientation|\\btesting\\b|certification|basic computer|introduction to (?:word|excel|powerpoint|google)|tech (?:tuesday|hour)|smartphone|appointment|board meeting|friends meeting|story ?time|toddler|book babies|bookbabies|jitterbugs|paws for people|phonics|book (?:club|group|discussion)|book rave|knit|crochet|mahjong|quilt|chess|citizenship|open lab|open maker|academy visit|fall prevention|virtual|dungeons|teen room hours|reading goal|coloring|color my world|writers workshop|writing club|vermicompost|drawing club",
+          "exclude_title": "closed|closing|\\besl\\b|medicare|narcan|teleservices|caseworker|constituent|resource table|department of labor|tutor|orientation|\\btesting\\b|certification|basic computer|introduction to (?:word|excel|powerpoint|google)|tech (?:tuesday|hour)|smartphone|appointment|board meeting|friends meeting|story ?time|toddler|book babies|bookbabies|jitterbugs|paws for people|phonics|book (?:club|group|discussion)|book rave|knit|crochet|mahjong|quilt|chess|citizenship|open lab|open maker|academy visit|fall prevention|virtual|dungeons|teen room hours|reading goal|coloring|color my world|writers workshop|writing club|vermicompost|drawing club|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "stream|story time": "Kids & Family",
@@ -239,9 +279,17 @@
             "lng": -75.5921
           },
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -256,7 +304,7 @@
           "format": "ics",
           "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9403",
           "link": "https://delawarelibraries.libcal.com/calendar?cid=9403",
-          "exclude_title": "^(?!concert series)",
+          "exclude_title": "^(?!concert series)|^hold\\b|quilt guild",
           "category": "Live Music",
           "vibes": [
             "Library",
@@ -270,9 +318,17 @@
           },
           "may_be_empty": true,
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -287,7 +343,7 @@
           "format": "ics",
           "url": "https://delawarelibraries.libcal.com/ical_subscribe.php?src=p&cid=9403",
           "link": "https://delawarelibraries.libcal.com/calendar?cid=9403",
-          "exclude_title": "^(?!.*newark natural foods)|jitterbugs",
+          "exclude_title": "^(?!.*newark natural foods)|jitterbugs|^hold\\b|quilt guild",
           "max_repeats": 2,
           "vibes": [
             "Library",
@@ -300,9 +356,17 @@
           },
           "may_be_empty": true,
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -322,7 +386,7 @@
             "CSP Academy",
             "Concerts"
           ],
-          "exclude_title": "audition|summer camp|board meeting|class\\b",
+          "exclude_title": "audition|summer camp|board meeting|class\\b|24-hour playwriting",
           "venue_template": "Chapel Street Players, 643 Creek View Rd, Newark",
           "category": "Theater",
           "vibes": [
@@ -334,7 +398,10 @@
             "lat": 39.6894,
             "lng": -75.7447
           },
-          "state": "DE"
+          "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
+          "exclude_text": "\\bsold[ -]out\\b|\\bmembers?[ -]only\\b|exclusively for members|\\bwait ?list only\\b"
         }
       }
     },
@@ -359,44 +426,9 @@
           "state": "DE",
           "exclude_title": "food truck|private|hummers?|hammer",
           "may_be_empty": true,
-          "crawl_delay": 10
-        }
-      }
-    },
-    {
-      "module": "scrapers.calendar_feeds",
-      "function": "scrape_feed",
-      "output_file": "scraped/feed_newark_arts_alliance.json",
-      "options": {
-        "feed": {
-          "id": "newark_arts_alliance",
-          "format": "squarespace_page",
-          "url": "https://www.newarkartsalliance.org/upcoming-events",
-          "link": "https://www.newarkartsalliance.org/upcoming-events",
-          "venue": {
-            "name": "Newark Arts Alliance, 207 Louviers Dr, Newark",
-            "lat": 39.7118,
-            "lng": -75.7426
-          },
-          "exclude_categories": [
-            "Calls For Entry"
-          ],
-          "exclude_title": "calls? for entr|pick ?up|drop ?off|membership meeting|board",
-          "places": [
-            {
-              "match": "louviers",
-              "name": "Newark Arts Alliance, 207 Louviers Dr, Newark",
-              "lat": 39.7118,
-              "lng": -75.7426
-            }
-          ],
-          "horizon_days": 240,
-          "category": "Art & Culture",
-          "vibes": [
-            "Art",
-            "Free"
-          ],
-          "state": "DE"
+          "crawl_delay": 10,
+          "join_same_day": true,
+          "late_shows": true
         }
       }
     },
@@ -425,12 +457,17 @@
           ],
           "exclude_title": "private|closed|sold out",
           "max_repeats": 2,
-          "category": "Food & Drink",
+          "default_category": "Food & Drink",
+          "title_fixes": {
+            "SPECIAL BIG TRIVIA NIGHT": "Special Big Trivia Night"
+          },
           "vibes": [
             "Brewery"
           ],
           "may_be_empty": true,
-          "state": "DE"
+          "state": "DE",
+          "join_same_day": true,
+          "late_shows": true
         }
       }
     }
@@ -454,7 +491,6 @@
     "scraped/feed_lib_newark_coop.json",
     "scraped/feed_chapel_street_players.json",
     "scraped/feed_volunteer_brewing.json",
-    "scraped/feed_newark_arts_alliance.json",
     "scraped/feed_first_state_brewing.json",
     "scraped/discovered_events.json",
     "recurring_events.json"

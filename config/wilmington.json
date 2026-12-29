@@ -103,6 +103,17 @@
     "og_image": "https://www.localspothq.com/images/og-image.png",
     "canonical_url": "https://www.localspothq.com/wilmington-de/"
   },
+  "own_sites": [
+    "winterthur.org"
+  ],
+  "weather": {
+    "lat": 39.7391,
+    "lng": -75.5398
+  },
+  "hide_sections": [
+    "news",
+    "places"
+  ],
   "scrapers": [
     {
       "module": "scrapers.calendar_feeds",
@@ -120,7 +131,7 @@
             "Social Services",
             "Jobs"
           ],
-          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "story time": "Kids & Family"
@@ -135,9 +146,18 @@
             "lng": -75.5245
           },
           "state": "DE",
-          "crawl_delay": 10,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "movie monday": "Art & Culture",
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "join_same_day": true,
+          "late_shows": true,
+          "crawl_delay": 10,
+          "recase": true,
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -158,7 +178,7 @@
             "Social Services",
             "Jobs"
           ],
-          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "story time": "Kids & Family"
@@ -173,9 +193,17 @@
             "lng": -75.4577
           },
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -196,7 +224,7 @@
             "Social Services",
             "Jobs"
           ],
-          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "story time": "Kids & Family"
@@ -211,9 +239,17 @@
             "lng": -75.6029
           },
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -234,7 +270,7 @@
             "Social Services",
             "Jobs"
           ],
-          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "story time": "Kids & Family"
@@ -249,9 +285,17 @@
             "lng": -75.7013
           },
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -272,7 +316,7 @@
             "Social Services",
             "Jobs"
           ],
-          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning|twisted braid|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "story time": "Kids & Family"
@@ -289,9 +333,18 @@
           "venue_template": "{room}, New Castle",
           "strip_location": "^(?!Town Hall).*?(?=New Castle Public Library$)| - 201 Delaware St\\. New Castle, DE 19720, New Castle Public Library$|^Community Room$",
           "state": "DE",
-          "crawl_delay": 10,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "old town h": "Art & Culture",
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "join_same_day": true,
+          "late_shows": true,
+          "crawl_delay": 10,
+          "recase": true,
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -312,7 +365,7 @@
             "Social Services",
             "Jobs"
           ],
-          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "story time": "Kids & Family"
@@ -327,9 +380,17 @@
             "lng": -75.5511
           },
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -350,7 +411,7 @@
             "Social Services",
             "Jobs"
           ],
-          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "story time": "Kids & Family"
@@ -365,9 +426,17 @@
             "lng": -75.5704
           },
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -388,7 +457,7 @@
             "Social Services",
             "Jobs"
           ],
-          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "story time": "Kids & Family"
@@ -404,9 +473,17 @@
           },
           "may_be_empty": true,
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -427,7 +504,7 @@
             "Social Services",
             "Jobs"
           ],
-          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "story time": "Kids & Family"
@@ -443,9 +520,17 @@
           },
           "may_be_empty": true,
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -466,7 +551,7 @@
             "Social Services",
             "Jobs"
           ],
-          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning",
+          "exclude_title": "private event|closed|closing|\\besl\\b|english (?:class|conversation|as a)|appointment|tutor|homework|one[- ]on[- ]one|1[- ]on[- ]1|office hours|meeting\\b|\\bvirtual\\b|\\bzoom\\b|story ?time|storytime|\\btales\\b|baby|babies|toddler|lapsit|yoga|tai chi|zumba|fitness|exercise|meditation|knit|crochet|stitch|mahjong|mah jongg|book (?:club|group|discussion)|tech help|computer (?:help|class)|blood pressure|take[- ]and[- ]make|grab[- ]and[- ]go|scavenger hunt|resume|job |career|tax (?:help|aide|prep)|\\baarp\\b|\\bvita\\b|notary|social work|register of wills|volunteer|staff|test proctor|\\bcivic association\\b|reserved|cancel|blood (?:bank|drive)|medicare|recruitment|tabling|constituent|referendum|screening[s]? with|health and wellness screening|narcan|volunteen|open computer|party prep|homebuyer|networking event|scholarships 101|estate planning|^hold\\b|quilt guild",
           "max_repeats": 2,
           "category_map": {
             "story time": "Kids & Family"
@@ -482,9 +567,17 @@
           },
           "may_be_empty": true,
           "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
           "crawl_delay": 10,
+          "recase": true,
           "title_category": {
-            "embrace|graceful": "Community Event"
+            "embrace|graceful": "Community Event",
+            "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
+          },
+          "exclude_text": "conducted through zoom|this is an online event|room needed all day",
+          "title_fixes": {
+            "( ": "("
           }
         }
       }
@@ -518,7 +611,13 @@
             "Museum",
             "Art"
           ],
-          "state": "DE"
+          "state": "DE",
+          "title_category": {
+            "music school of delaware": "Live Music"
+          },
+          "join_same_day": true,
+          "late_shows": true,
+          "exclude_text": "\\bsold[ -]out\\b|\\bmembers?[ -]only\\b|exclusively for members|\\bwait ?list only\\b"
         }
       }
     },
@@ -538,7 +637,7 @@
             "lng": -75.6006
           },
           "horizon_days": 240,
-          "exclude_title": "yoga|t'ai chi|story time|virtual|member[- ](?:exclusive|appreciation|garden)|conservation clinic|institute$",
+          "exclude_title": "yoga|t'ai chi|story time|virtual|member[- ](?:exclusive|appreciation|garden)|conservation clinic|institute$|^inside winterthur|^march into spring",
           "max_repeats": 6,
           "category_map": {
             "kids & families": "Kids & Family",
@@ -548,7 +647,10 @@
             "Museum",
             "Garden"
           ],
-          "state": "DE"
+          "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
+          "exclude_text": "\\bsold[ -]out\\b|\\bmembers?[ -]only\\b|exclusively for members|\\bwait ?list only\\b"
         }
       }
     },
@@ -576,7 +678,10 @@
           ],
           "may_be_empty": true,
           "state": "DE",
-          "crawl_delay": 10
+          "crawl_delay": 10,
+          "join_same_day": true,
+          "late_shows": true,
+          "exclude_text": "\\bsold[ -]out\\b|\\bmembers?[ -]only\\b|exclusively for members|\\bwait ?list only\\b"
         }
       }
     },
@@ -603,7 +708,10 @@
             "History"
           ],
           "may_be_empty": true,
-          "state": "DE"
+          "state": "DE",
+          "join_same_day": true,
+          "late_shows": true,
+          "exclude_text": "\\bsold[ -]out\\b|\\bmembers?[ -]only\\b|exclusively for members|\\bwait ?list only\\b"
         }
       }
     },
@@ -631,7 +739,18 @@
             "Riverfront"
           ],
           "may_be_empty": true,
-          "state": "DE"
+          "state": "DE",
+          "places": [
+            {
+              "match": "children.?s museum",
+              "name": "Delaware Children's Museum, 550 Justison St, Wilmington",
+              "lat": 39.7319,
+              "lng": -75.5624
+            }
+          ],
+          "join_same_day": true,
+          "late_shows": true,
+          "exclude_text": "\\bsold[ -]out\\b|\\bmembers?[ -]only\\b|exclusively for members|\\bwait ?list only\\b"
         }
       }
     },
@@ -662,7 +781,7 @@
             " ~ Coverdale Farm Preserve": "",
             " ~ DuPont Environmental Education Center": ""
           },
-          "exclude_title": "knee high|storytime|meet marsh animals|lunch time with|school day off|member only|before camp|after camp|grade completed|^ages \\d|, \\d+:\\d+ am entry|virtual",
+          "exclude_title": "knee high|storytime|meet marsh animals|lunch time with|school day off|member only|before camp|after camp|grade completed|^ages \\d|, \\d+:\\d+ am entry|virtual|winter sowing and bird walk",
           "max_repeats": 3,
           "category_map": {
             "children|families|teens": "Kids & Family",
@@ -672,7 +791,11 @@
             "Outdoor",
             "Nature"
           ],
-          "state": "DE"
+          "state": "DE",
+          "strip_title": ", (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* \\d{1,2}$",
+          "join_same_day": true,
+          "late_shows": true,
+          "exclude_text": "\\bsold[ -]out\\b|\\bmembers?[ -]only\\b|exclusively for members|\\bwait ?list only\\b"
         }
       }
     },
@@ -696,7 +819,16 @@
           "vibes": [
             "Brewery"
           ],
-          "state": "DE"
+          "state": "DE",
+          "title_category": {
+            "steven farmer|comedy|comedian": "Comedy"
+          },
+          "title_fixes": {
+            "LIVE MUSIC at": "Live Music at"
+          },
+          "join_same_day": true,
+          "late_shows": true,
+          "exclude_text": "\\bsold[ -]out\\b|\\bmembers?[ -]only\\b|exclusively for members|\\bwait ?list only\\b"
         }
       }
     },
@@ -720,7 +852,9 @@
           "vibes": [
             "Theater"
           ],
-          "state": "DE"
+          "state": "DE",
+          "join_same_day": true,
+          "late_shows": true
         }
       }
     },
@@ -748,7 +882,9 @@
           ],
           "may_be_empty": true,
           "state": "DE",
-          "crawl_delay": 10
+          "crawl_delay": 10,
+          "join_same_day": true,
+          "late_shows": true
         }
       }
     },
@@ -771,11 +907,17 @@
           "crawl_delay": 1,
           "horizon_days": 240,
           "exclude_title": "dancing @ the grand",
-          "max_repeats": 4,
-          "default_category": "Art & Culture",
+          "max_repeats": 6,
+          "default_category": "Live Music",
           "title_category": {
-            "clue|beetlejuice|bodyguard|musical": "Theater",
-            "comedy|colin and brad|henry cho|tom papa|akaash": "Comedy"
+            "musical box": "Live Music",
+            "clue|beetlejuice|bodyguard|musical|ballet|swan lake|acrobats|taste of ireland|beautiful noise": "Theater",
+            "comedy|colin and brad|henry cho|tom papa|akaash|josh johnson": "Comedy",
+            "laurie berkner": "Kids & Family"
+          },
+          "title_fixes": {
+            "CINDERELLA UNITED EUROPEAN BALLET": "Cinderella, United European Ballet",
+            "Cinderella United European Ballet": "Cinderella, United European Ballet"
           },
           "vibes": [
             "Theater"
@@ -800,7 +942,9 @@
               "lng": -75.5485
             }
           ],
-          "state": "DE"
+          "state": "DE",
+          "join_same_day": true,
+          "late_shows": true
         }
       }
     },
@@ -841,7 +985,9 @@
           ],
           "places_only": true,
           "may_be_empty": true,
-          "state": "DE"
+          "state": "DE",
+          "join_same_day": true,
+          "late_shows": true
         }
       }
     },
@@ -867,7 +1013,9 @@
             "Concert"
           ],
           "may_be_empty": true,
-          "state": "DE"
+          "state": "DE",
+          "join_same_day": true,
+          "late_shows": true
         }
       }
     }

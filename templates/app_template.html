@@ -869,9 +869,7 @@
                         : c <= 77 ? "Snow"
                         : c <= 82 ? "Showers"
                         :           "Storms";
-        fetch("https://geocoding-api.open-meteo.com/v1/search?name="
-            + encodeURIComponent(AREA) + "&count=1&countryCode=US")
-            .then(r => r.json())
+        {{WEATHER_PLACE}}
             .then(geo => {
                 const spot = geo.results && geo.results[0];
                 if (!spot) return null;

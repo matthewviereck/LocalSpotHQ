@@ -12,12 +12,12 @@ and get(url) is the shared download, which honors the feed's crawl_delay.
 """
 
 import re
-from datetime import datetime, timedelta
+from datetime import datetime
 
 from bs4 import BeautifulSoup
 
-_SMALL = {'a', 'an', 'and', 'at', 'by', 'for', 'from', 'in', 'of', 'on', 'or', 'the', 'to', 'with'}
-_KEEP = {'dj', 'ii', 'iii', 'iv', 'usa', 'uk', 'nyc', 'tv', 'abba', 'u2', 'r&b'}
+_SMALL = {'w/', 'a', 'an', 'and', 'at', 'by', 'for', 'from', 'in', 'of', 'on', 'or', 'the', 'to', 'with'}
+_KEEP = {'dj', 'ii', 'iii', 'iv', 'usa', 'uk', 'nyc', 'tv', 'abba', 'u2', 'r&b', 'elo'}
 
 
 def _text(node):
@@ -55,7 +55,6 @@ def recase(title):
 
 _GRAND = 'https://www.thegrandwilmington.org'
 _PRESENTS = re.compile(r'^.{3,60}?\bPRESENTS?:?\s+(?=\S)', re.I)
-TIMES_WITHIN_DAYS = 120   # open the show page for its start time only this far out
 
 
 def _grand_day(text):
@@ -95,19 +94,21 @@ def parse_grand_times(page):
         BeautifulSoup(page, 'html.parser').get_text(' '))]
 
 
-def grand_wilmington(feed, get, now=None):
+def grand_wilmington(feed, get):
     items, pages = parse_grand_list(get(feed['url']))
     for n in sorted(p for p in pages if 1 < p <= 8):
         items += parse_grand_list(get(f"{feed['url']}?page={n}"))[0]
-    soon = (now or datetime.now()) + timedelta(days=TIMES_WITHIN_DAYS)
+    out = []
     for it in items:
-        if it['end'] or it['start'] > soon:
+        out.append(it)
+        if it['end']:
             continue   # a run has several start times; list it by its dates
         shows = [s for s in parse_grand_times(get(it['link']))
                  if s.date() == it['start'].date()]
-        if len(shows) == 1:
+        if shows:
             it.update(start=shows[0], all_day=False)
-    return items
+            out += [{**it, 'start': s} for s in shows[1:]]   # a second show that day
+    return out
 
 
 # --------------------------------------------------------------------------
@@ -190,6 +191,8 @@ def parse_milton_theatre(page):
         image = node.select_one('img.eventListImage[src]')
         items.append(_item(title, start, dates[-1] if len(dates) > 1 else None, timed=bool(m),
                            link=anchor['href'] if anchor else '', image=image['src'] if image else ''))
+        if re.search(r'\bsold out\b', _text(node), re.I):
+            items[-1]['status'] = 'SOLD OUT'
     return items
 
 
@@ -204,6 +207,8 @@ def join_runs(items, gap_days=1):
     loses the "- MATINEE" tag some of its nights wear."""
     out, open_runs = [], {}
     for it in sorted(items, key=lambda i: i['start']):
+        if it['status']:
+            continue   # a sold out night never opens or extends a run
         it['title'] = _PERFORMANCE.sub('', it['title']).strip()
         last = open_runs.get(it['title'].lower())
         day = it['end'] or it['start']

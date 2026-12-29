@@ -52,8 +52,13 @@ def _in_season(event_def, events):
     event is taken to run all year, so set it whenever the organizer's page
     names a season: a rolling rule will otherwise invent the off months
     (First Friday was listed for January to April, when it doesn't happen).
+    "skip_dates": ["2027-11-28"] drops single dates, for a holiday the
+    organizer skips or hasn't confirmed.
     ("seasons" is a different thing: which hours apply in which months.)
     """
+    skipped = {datetime.strptime(d, '%Y-%m-%d').strftime('%b %d, %Y')
+               for d in event_def.get('skip_dates') or []}
+    events = [e for e in events if e['raw_date_string'] not in skipped]
     months = event_def.get('active_months')
     if not months:
         return events

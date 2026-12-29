@@ -74,6 +74,19 @@ Feed settings (all but id, format and url are optional):
                     filtered the same way for West Chester
   horizon_days      how far ahead to read (default 90)
   category          fixed category; otherwise category_map, then the title
+  join_same_day     true: a second showing on the same day adds its time
+                    ("2 PM & 8 PM") instead of being skipped as a copy
+  exclude_text      regex; an event whose own description matches is dropped
+                    ("Sold out.", "members only"); tribe and ics feeds
+  strip_title       regex cut out of every title ("Young Chefs, Feb 21")
+  late_shows        true: 9 PM to midnight is one evening, not a two day run
+  skip_dates        ["2027-06-09"] days left out, when the organizer's own
+                    pages disagree about them
+  run_ends          {regex: "2027-02-14"} the earlier last day, when a show's
+                    pages disagree about how long it runs
+  run_time_label    said instead of a clock for a run ("Select dates"), when
+                    the site doesn't print which days have a show
+  recase            true: a title typed all in capitals gets normal ones
   title_category    {regex: category} matched against the title, before
                     category_map; for a venue whose titles name no genre
   default_category  used when neither category_map nor the title settles it
@@ -238,6 +251,7 @@ def parse_ics(text):
             'link': get('URL').strip(),
             'image': '',
             'status': get('STATUS').strip().upper(),
+            'text': _clean(get('DESCRIPTION')),
         })
     if skipped_rrule:
         print(f"   ({skipped_rrule} repeating entries skipped)")
@@ -319,7 +333,7 @@ def parse_squarespace_page(page, base_url=''):
             'categories': [_clean(a.get_text()) for a in art.select('.eventlist-cats a')],
             'link': base_url.rstrip('/') + link if link.startswith('/') else link,
             'image': image['data-src'] if image else '',
-            'status': '',
+            'status': 'SOLD OUT' if re.search(r'\bsold out\b', art.get_text(' '), re.I) else '',
         })
     return items
 
@@ -363,6 +377,8 @@ def parse_tribe(pages):
                 'link': it.get('url') or '',
                 'image': image.get('url', '') if isinstance(image, dict) else '',
                 'status': '',
+                'text': _clean(re.sub(r'<[^<>]*>', ' ', html.unescape(' '.join(
+                    str(it.get(k) or '') for k in ('excerpt', 'description', 'cost'))))),
             })
     return items
 
@@ -665,7 +681,10 @@ def _venue(item, feed, towns):
     state = feed.get('state') or 'PA'
 
     for place in feed.get('places') or []:
-        if re.search(place['match'], location, re.I):
+        # "in": "text" looks in the description, where a library says that
+        # tonight's talk is really at the school down the road.
+        if re.search(place['match'], item.get('text', '') if place.get('in') == 'text'
+                     else location, re.I):
             return (place.get('name') or location or name,
                     {'lat': place['lat'], 'lng': place['lng']})
     if feed.get('places_only'):
@@ -709,17 +728,24 @@ def select_items(items, feed, today=None):
     include = {c.lower() for c in feed.get('include_categories') or []}
     exclude = {c.lower() for c in feed.get('exclude_categories') or []}
     title_re = re.compile(feed['exclude_title'], re.I) if feed.get('exclude_title') else None
+    text_re = re.compile(feed['exclude_text'], re.I) if feed.get('exclude_text') else None
     where_re = re.compile(feed['require_location'], re.I) if feed.get('require_location') else None
 
+    skip_dates = set(feed.get('skip_dates') or [])
     kept = []
     for it in items:
+        for pattern, last_day in (feed.get('run_ends') or {}).items():
+            if it.get('end') and re.search(pattern, it['title'], re.I):
+                it['end'] = min(it['end'], datetime.strptime(last_day, '%Y-%m-%d'))
         cats = {c.lower() for c in it.get('categories') or []}
         last = it.get('end') or it['start']
         if (not it['title'] or last < today or it['start'] >= horizon
-                or it.get('status') == 'CANCELLED' or _CANCELLED.search(it['title'])
+                or it.get('status') in ('CANCELLED', 'SOLD OUT') or _CANCELLED.search(it['title'])
                 or _ONLINE.search(it.get('location', ''))
                 or (include and not cats & include) or (cats & exclude)
+                or it['start'].strftime('%Y-%m-%d') in skip_dates
                 or (title_re and title_re.search(it['title']))
+                or (text_re and text_re.search(it.get('text') or ''))
                 or (where_re and not where_re.search(it.get('location', '')))):
             continue
         kept.append(it)
@@ -742,7 +768,11 @@ def to_event(item, feed, towns):
     venue_name, location = placed
     start, end = item['start'], item.get('end')
     # A same-day end is a time range, not a run; only a later date makes one.
+    # Neither does a late show that lets out at midnight or after (opt in).
     run_end = end if end and end.date() > start.date() else None
+    if (run_end and feed.get('late_shows') and not item.get('all_day')
+            and end - start <= timedelta(hours=8)):
+        run_end = None
 
     category = feed.get('category') or next(
         (c for pattern, c in (feed.get('title_category') or {}).items()
@@ -763,6 +793,8 @@ def to_event(item, feed, towns):
         'vibes': list(feed.get('vibes') or []),
     }
     time_label = _time_label(start, item.get('all_day'))
+    if run_end and feed.get('run_time_label'):
+        time_label = feed['run_time_label']
     if time_label:
         attributes['time'] = time_label
     if re.search(r'\bfree\b', item['title'], re.I):
@@ -785,9 +817,17 @@ def build_events(items, feed, today=None):
     for old, new in (feed.get('title_fixes') or {}).items():
         for it in items:
             it['title'] = it['title'].replace(old, new)
+    if feed.get('strip_title'):
+        for it in items:
+            it['title'] = re.sub(feed['strip_title'], '', it['title']).strip()
+    if feed.get('recase'):
+        from scrapers.delaware_venues import recase
+        for it in items:
+            if len(it['title'].split()) > 2:   # a short one may be initials
+                it['title'] = recase(it['title'])
     kept, dropped = select_items(items, feed, today=today)
     towns = _town_coords(feed.get('state') or 'PA')
-    events, seen, outside = [], set(), 0
+    events, seen, days, outside = [], set(), {}, 0
     for it in kept:
         ev = to_event(it, feed, towns)
         if not ev:
@@ -796,6 +836,15 @@ def build_events(items, feed, today=None):
         if ev['id'] in seen:
             continue
         seen.add(ev['id'])
+        if feed.get('join_same_day'):
+            # A matinee and an evening show: one listing, both times. (The
+            # merge step would otherwise keep one and lose the other.)
+            first = days.setdefault((ev['title'].lower(), ev['raw_date_string'],
+                                     ev['venue_info']['name']), ev)
+            had, new = (e['attributes'].get('time', '') for e in (first, ev))
+            if first is not ev and had and new:
+                first['attributes']['time'] = f'{had} & {new}'
+                continue
         events.append(ev)
     events.sort(key=lambda e: e['id'].rsplit('_', 1)[-1])
     return events, dropped, outside

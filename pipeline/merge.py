@@ -61,6 +61,10 @@ def merge_events(source_files, output_file, area_config=None):
     area's feed matches the towns it claims in its tagline.
     """
     master_list = []
+    # "own_sites": ["winterthur.org"] names sites this area reads itself, so a
+    # neighbor area's copy of one of their events is never pooled in beside it.
+    own_sites = (area_config or {}).get('own_sites') or []
+    own_dir = os.path.dirname(os.path.dirname(os.path.abspath(output_file)))
 
     print(">> Merging data files...")
 
@@ -70,6 +74,9 @@ def merge_events(source_files, output_file, area_config=None):
                 with open(filepath, 'r', encoding='utf-8') as f:
                     data = json.load(f)
                     print(f"   OK Loaded {len(data)} events from {os.path.basename(filepath)}")
+                    if own_sites and not os.path.abspath(filepath).startswith(own_dir + os.sep):
+                        data = [e for e in data if not any(
+                            site in str(e.get('action_link') or '') for site in own_sites)]
                     # Which file an event came from. transform.fuzzy_dedupe
                     # only applies its looser name match ACROSS sources: two
                     # feeds describing one show is a duplicate, while one

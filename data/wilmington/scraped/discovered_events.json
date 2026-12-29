@@ -122,7 +122,7 @@
     "type": "event",
     "title": "Hagley's 5k Along The Brandywine",
     "venue_info": {
-      "name": "Hagley Museum and Library, 200 Hagley Creek Rd, Wilmington",
+      "name": "Hagley Library entrance, 298 Buck Rd, Wilmington",
       "location": {
         "lat": 39.7749,
         "lng": -75.5778
@@ -194,7 +194,7 @@
     "type": "event",
     "title": "Separation Day Kickoff Party",
     "venue_info": {
-      "name": "The Green, New Castle",
+      "name": "Old New Castle, center of town",
       "location": {
         "lat": 39.6598,
         "lng": -75.5636
@@ -218,9 +218,9 @@
   {
     "id": "discovered_separation_day_festival_parade_and_fireworks_20270612",
     "type": "event",
-    "title": "Separation Day Festival, Parade and Fireworks",
+    "title": "Separation Day Parade, Festival and Fireworks",
     "venue_info": {
-      "name": "Battery Park, New Castle",
+      "name": "Delaware St and Battery Park, New Castle",
       "location": {
         "lat": 39.6578,
         "lng": -75.5646
@@ -384,6 +384,6 @@
     "media": {
       "image": ""
     },
-    "action_link": "https://www.siegeljcc.org/events/"
+    "action_link": "https://www.siegeljcc.org/events/2027/01/24/events/tu-b-shvat-festival/"
   }
 ]

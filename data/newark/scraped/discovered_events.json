@@ -247,7 +247,7 @@
       "vibes": [
         "Dance"
       ],
-      "time": "2 PM"
+      "time": "2 PM & 7 PM"
     },
     "media": {
       "image": ""
@@ -279,27 +279,28 @@
     "action_link": "https://www.autumnarch.com/"
   },
   {
-    "id": "discovered_everett_grinch_20271210",
+    "id": "discovered_24_hour_playwriting_festival_20270306",
     "type": "event",
-    "title": "Dr. Seuss's How the Grinch Stole Christmas! The Musical",
+    "title": "24-Hour Playwriting Festival",
     "venue_info": {
-      "name": "Everett Theatre, 47 W Main St, Middletown",
+      "name": "Chapel Street Players, 643 Creek View Rd, Newark",
       "location": {
-        "lat": 39.4497,
-        "lng": -75.7179
+        "lat": 39.6894,
+        "lng": -75.7447
       }
     },
-    "raw_date_string": "Dec 10 - 19, 2027",
+    "raw_date_string": "Mar 06, 2027",
     "attributes": {
       "category": "Theater",
       "vibes": [
-        "Local Theater"
+        "Theater"
       ],
-      "price": "$20"
+      "price": "",
+      "time": "8 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://theeverett.org/live-theatre"
+    "action_link": "https://chapelstreetplayers.org/24-hour-playwriting-festival/"
   }
 ]
