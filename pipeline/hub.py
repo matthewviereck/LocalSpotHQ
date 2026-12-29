@@ -19,14 +19,16 @@ import json
 import os
 import shutil
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, PROJECT_ROOT)
 
 from pipeline.analytics import GA_SNIPPET
 from pipeline.brand import SITE_NAME, website
+from pipeline.feeds import _event_date, _event_end
 from pipeline.geo import derive_tagline
+from pipeline.livedates import DATES_JS
 from pipeline.sections import area_point, kids_on, snow_box_on, weather_on
 
 SITE_URL = 'https://www.localspothq.com/'
@@ -82,7 +84,8 @@ def _short_date(ev, today):
 def _row(area_slug, ev, today):
     href = f"/{area_slug}/events/{ev['slug']}/" if ev.get('slug') else f"/{area_slug}/"
     meta = ' · '.join(x for x in (ev.get('time', ''), ev.get('loc', '')) if x)
-    return (f'<a class="row" href="{_html.escape(href)}">'
+    days = f'data-day="{_event_date(ev).isoformat()}" data-end="{_event_end(ev).isoformat()}"'
+    return (f'<a class="row" href="{_html.escape(href)}" {days}>'
             f'<span class="row-time">{_html.escape(_short_date(ev, today))}</span>'
             f'<span class="row-body"><span class="row-title">{_html.escape(ev.get("title", ""))}</span>'
             f'<span class="row-meta">{_html.escape(meta)}</span></span></a>')
@@ -98,12 +101,33 @@ def events_today(events, today):
     return n
 
 
+SPARE_DAYS = 3
+
+
+def spare_rows(events, today, shown):
+    """Events to have ready for the days after the build day, so a visitor who
+    comes after midnight still sees a full card: the first few still on or
+    ahead for each of the next SPARE_DAYS days that are not already shown."""
+    spare = []
+    for n in range(1, SPARE_DAYS + 1):
+        day = today + timedelta(days=n)
+        for ev in upcoming([e for e in events if (_event_end(e) or today) >= day]):
+            if not any(ev is x for x in shown) and not any(ev is x for x in spare):
+                spare.append(ev)
+    spare.sort(key=lambda e: e['_sort_date'])
+    return spare
+
+
 def _town_section(block, today):
     """One card per town: what is on today, shortcuts into the town's page,
     the next few events, and one big way in."""
     slug, name = block['slug'], block['name']
     esc_name = _html.escape(name)
-    rows = ''.join(_row(slug, ev, today) for ev in upcoming(block['events']))
+    shown = upcoming(block['events'])
+    rows = ''.join(_row(slug, ev, today) for ev in shown)
+    spare = ''.join(_row(slug, ev, today) for ev in spare_rows(block['events'], today, shown))
+    counts = json.dumps({(today + timedelta(days=i)).isoformat(): events_today(block['events'], today + timedelta(days=i))
+                         for i in range(SPARE_DAYS + 1)})
     if not rows:
         rows = '<div class="empty"><strong>Nothing listed yet</strong>New events land every morning.</div>'
     n = events_today(block['events'], today)
@@ -127,9 +151,10 @@ def _town_section(block, today):
         <section class="town" id="{_html.escape(slug)}">
             <h2>{esc_name}</h2>
             {f'<p class="meta town-tagline">{tagline}</p>' if tagline else ''}
-            <p class="town-status">{wx}<span>{_html.escape(' · '.join(status))}</span>{snow}</p>
+            <p class="town-status">{wx}<span data-counts="{_html.escape(counts)}">{_html.escape(' · '.join(status))}</span>{snow}</p>
             <p class="townchips">{''.join(chips)}</p>
-            <div class="card card-pad">{rows}</div>
+            <div class="card card-pad town-rows" data-show="{EVENTS_PER_TOWN}">{rows}</div>
+            {f'<template class="town-spare">{spare}</template>' if spare else ''}
             <a class="btn btn-primary town-open" href="/{slug}/">Open {esc_name} &rarr;</a>
         </section>"""
 
@@ -215,7 +240,7 @@ footer a {{ color: var(--ink-soft); }}
 
 <main class="wrap">
     <div class="masthead">
-        <p class="dateline">{_html.escape(dateline)}</p>
+        <p class="dateline" id="dateline">{_html.escape(dateline)}</p>
         <h1>What&rsquo;s on in {_html.escape(REGION)} this week</h1>
         <p class="lede">Pick your town. Events, kids, weather, news and the community board for {_html.escape(joined)}, all in one place.</p>
     </div>
@@ -252,6 +277,37 @@ footer a {{ color: var(--ink-soft); }}
     <p class="meta">{SITE_NAME} &middot; Viereck Group LLC &middot; updated {today.isoformat()}</p>
 </footer>
 
+<script>{DATES_JS}
+/* The page is built once a day; what counts as today is worked out here, in
+   Eastern time. Without JavaScript the build day's list stands. */
+(function () {{
+    var today = LSDates.iso(new Date());
+    var line = document.getElementById("dateline");
+    if (line) line.textContent = LSDates.label(today, {{ weekday: "long", month: "long", day: "numeric" }});
+    var each = Array.prototype.forEach, slice = Array.prototype.slice;
+    each.call(document.querySelectorAll("section.town"), function (town) {{
+        var count = town.querySelector("[data-counts]");
+        if (count) {{
+            var n = JSON.parse(count.getAttribute("data-counts"))[today];
+            count.textContent = n ? n + (n === 1 ? " event today" : " events today") : "";
+        }}
+        var box = town.querySelector(".town-rows"), spare = town.querySelector(".town-spare");
+        if (!box) return;
+        var rows = slice.call(box.querySelectorAll("a.row"));
+        if (!rows.length) return;
+        if (spare) rows = rows.concat(slice.call(spare.content.querySelectorAll("a.row")));
+        rows = rows.filter(function (r) {{ return r.getAttribute("data-end") >= today; }})
+                   .slice(0, +box.getAttribute("data-show"));
+        box.innerHTML = "";
+        rows.forEach(function (r) {{
+            var day = r.getAttribute("data-day");
+            r.querySelector(".row-time").textContent = day < today ? "Now" : day === today ? "Today" : LSDates.short(day);
+            box.appendChild(r);
+        }});
+        if (!rows.length) box.innerHTML = '<div class="empty"><strong>New events are on the way</strong>Open the town page for the full calendar.</div>';
+    }});
+}})();
+</script>
 <script>
 /* A returning visitor who arrives from outside goes straight to their town.
    Following a link inside the site, or the menu's "All towns", stays here. */

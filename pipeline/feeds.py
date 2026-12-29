@@ -7,9 +7,12 @@ import json
 import os
 import hashlib
 import html
-from datetime import datetime, timedelta, date
+import re
+from datetime import datetime, time, timedelta, date
 from pipeline.analytics import GA_SNIPPET
 from pipeline.clusters import cluster_line, town_chips_html
+from pipeline.livedates import day_groups_script
+from pipeline.snowday import eastern_offset, to_utc
 
 TBA_SENTINEL = 9999999999
 
@@ -28,6 +31,31 @@ def _event_end(ev):
         return date.fromisoformat(ev.get('end_iso') or '')
     except ValueError:
         return _event_date(ev)
+
+
+# "7 PM", "5:30pm-8:30pm", "10:00 AM or 1:00 PM". Anchored: "Sat 10 AM-5 PM"
+# and "Evening" are shown to people but never turned into a clock time, and
+# neither is "6-9pm", whose 6 has no AM or PM of its own.
+_CLOCK_START = re.compile(r'^(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\b', re.I)
+
+
+def start_iso(ev):
+    """startDate for structured data. The date, plus the start time with its
+    Eastern offset when the listing states one a machine can read; a
+    multi-day run stays a plain date, since its hours vary by day."""
+    d = _event_date(ev)
+    if d is None:
+        return None
+    m = _CLOCK_START.match((ev.get('time') or '').strip())
+    if not m or _event_end(ev) != d:
+        return d.isoformat()
+    hour, minute = int(m.group(1)), int(m.group(2) or 0)
+    if not 1 <= hour <= 12 or minute > 59:
+        return d.isoformat()
+    hour = hour % 12 + (12 if m.group(3).lower() == 'p' else 0)
+    local = datetime.combine(d, time(hour, minute))
+    offset = int(eastern_offset(to_utc(local)).total_seconds() // 3600)
+    return f"{local.isoformat()}-{-offset:02d}:00"
 
 
 def weekend_range(today=None):
@@ -111,11 +139,14 @@ def generate_this_weekend_page(events_file, output_dir, area_config, cases_file=
             typ = html.escape(ev.get('type', ''))
             link = ev.get('link', '')
             title_html = f'<a href="{html.escape(link)}" rel="nofollow">{t}</a>' if link else t
-            meta = ' &middot; '.join(x for x in (loc, typ if typ != 'Event' else '') if x)
+            when = html.escape((ev.get('time') or '').strip())
+            meta = ' &middot; '.join(x for x in (when, loc, typ if typ != 'Event' else '') if x)
             town = html.escape(ev.get('town') or '')
-            rows.append(f'<li data-town="{town}"><strong>{title_html}</strong><br><span class="meta">{meta}</span></li>')
+            end = _event_end(ev)
+            open_until = f' data-end="{end.isoformat()}"' if end > d else ''
+            rows.append(f'<li data-town="{town}"{open_until}><strong>{title_html}</strong><br><span class="meta">{meta}</span></li>')
         day_label = d.strftime('%A, %B %d').replace(' 0', ' ')
-        sections.append(f'<section class="day">\n<h2>{day_label}</h2>\n<ul>\n' + '\n'.join(rows) + '\n</ul>\n</section>')
+        sections.append(f'<section class="day" data-day="{d.isoformat()}">\n<h2>{day_label}</h2>\n<ul>\n' + '\n'.join(rows) + '\n</ul>\n</section>')
 
     # Town clusters (pipeline/clusters.py): name the towns the area covers
     # and let a reader narrow the list to theirs. Display only; the title
@@ -141,7 +172,7 @@ def generate_this_weekend_page(events_file, output_dir, area_config, cases_file=
             "item": {
                 "@type": "Event",
                 "name": ev['title'],
-                "startDate": _event_date(ev).isoformat(),
+                "startDate": start_iso(ev),
                 "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
                 "location": {"@type": "Place", "name": ev.get('loc', area_name),
                              "address": {"@type": "PostalAddress", "addressRegion": "PA", "addressCountry": "US"}}
@@ -198,9 +229,10 @@ color:var(--ink-faint);font-size:13px}}
 </head>
 <body>
 <h1>Things to Do in {html.escape(area_name)} This Weekend</h1>
-<p class="sub">{range_label} &middot; {len(picked)} events &middot; updated daily</p>
+<p class="sub">{range_label} &middot; <span id="day-count">{len(picked)} events</span> &middot; updated daily</p>
 {around_html}{chips}
 {os.linesep.join(sections)}
+{day_groups_script()}
 <a class="cta" href="{base_url}/">See all {html.escape(area_name)} events &rarr;</a>
 {signup_card(area_config, 'this-weekend')}
 {_case_note(cases_file, base_url)}<p><a href="{base_url}/events.ics">&#128197; Subscribe to the {html.escape(area_name)} events calendar</a></p>

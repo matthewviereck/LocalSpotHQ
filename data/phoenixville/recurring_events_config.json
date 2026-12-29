@@ -13,7 +13,7 @@
       "horizon_days": 364,
       "seasons": [
         {"months": [5, 6, 7, 8, 9, 10, 11], "time": "9am-12pm"},
-        {"months": [1, 2, 3, 4, 12], "time": "10am-12pm"}
+        {"months": [1, 2, 3, 12], "time": "10am-12pm"}
       ],
       "image": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=600&q=80",
       "link": "https://www.phoenixvillefarmersmarket.org"
@@ -31,6 +31,7 @@
       "nth": 1,
       "weekday": "Friday",
       "horizon_months": 12,
+      "active_months": [5, 6, 7, 8, 9, 10, 11, 12],
       "overrides": [
         {"month": 12, "extra_vibes": ["Tree Lighting", "Holiday"]}
       ],

@@ -28,6 +28,7 @@ def generate_recurring_events(config_file, output_file):
             print(f"   ! Unknown event type: {event_type}")
             continue
 
+        new_events = _in_season(event_def, new_events)
         events.extend(new_events)
         print(f"   Added {len(new_events)} {event_def.get('title', 'unknown')} events")
 
@@ -42,6 +43,22 @@ def generate_recurring_events(config_file, output_file):
 
 _WEEKDAYS = {'monday': 0, 'tuesday': 1, 'wednesday': 2, 'thursday': 3,
              'friday': 4, 'saturday': 5, 'sunday': 6}
+
+
+def _in_season(event_def, events):
+    """Drop dates outside the months the organizer runs the event.
+
+    Any event type may carry "active_months": [5, 6, ... 12]. Without it the
+    event is taken to run all year, so set it whenever the organizer's page
+    names a season: a rolling rule will otherwise invent the off months
+    (First Friday was listed for January to April, when it doesn't happen).
+    ("seasons" is a different thing: which hours apply in which months.)
+    """
+    months = event_def.get('active_months')
+    if not months:
+        return events
+    return [e for e in events
+            if datetime.strptime(e['raw_date_string'], '%b %d, %Y').month in months]
 
 
 def _today():

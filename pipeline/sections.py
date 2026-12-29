@@ -17,6 +17,7 @@ from datetime import date, datetime, timedelta, timezone
 
 from pipeline.analytics import GA_SNIPPET
 from pipeline.feeds import _event_date, _event_end
+from pipeline.livedates import DATES_JS, day_groups_script
 from pipeline.snowday import _clock, _get_json, _long_date, is_school_day, to_local
 
 KIDS_DAYS_AHEAD = 30
@@ -135,11 +136,27 @@ def _period_row(p):
     kind = 'High' if p.get('isDaytime') else 'Low'
     temp_html = (f'<div class="temp">{int(temp)}&deg;<span>{kind}</span></div>'
                  if isinstance(temp, (int, float)) and unit == 'F' else '<div class="temp"></div>')
-    return (f'<section class="period{"" if p.get("isDaytime") else " night"}">{temp_html}'
+    ends = html.escape(p.get('endTime') or '')
+    return (f'<section class="period{"" if p.get("isDaytime") else " night"}" data-ends="{ends}">{temp_html}'
             f'<div><h3>{html.escape(p.get("name", ""))}</h3>'
             f'<p class="short">{html.escape(p.get("shortForecast", ""))}</p>'
             f'<p class="long">{html.escape(p.get("detailedForecast", ""))}</p></div></section>')
 
+
+# The forecast is read once a day, so by the small hours its "Today" is
+# yesterday. Periods that are over come off; the night still running is called
+# "Overnight" once midnight has passed.
+PERIODS_SCRIPT = """
+<script>""" + DATES_JS + """
+(function () {
+  var now = new Date(), all = Array.prototype.slice.call(document.querySelectorAll(".period[data-ends]"));
+  var left = all.filter(function (s) { var t = Date.parse(s.getAttribute("data-ends")); return !(t <= now); });
+  if (!left.length || left.length === all.length && left[0].getAttribute("data-ends") === "") return;
+  all.forEach(function (s) { if (left.indexOf(s) < 0) s.parentNode.removeChild(s); });
+  var h = left[0].querySelector("h3"), ends = Date.parse(left[0].getAttribute("data-ends"));
+  if (h && h.textContent === "Tonight" && LSDates.iso(ends) === LSDates.iso(now)) h.textContent = "Overnight";
+})();
+</script>"""
 
 WEATHER_CSS = """
 .period{display:flex;gap:14px;align-items:flex-start;border-bottom:1px solid var(--rule);padding:12px 0}
@@ -175,6 +192,9 @@ def render_weather_page(periods, area_config, now_utc=None):
     else:
         forecast = ('<p class="fine">The forecast could not be read this time. '
                     f'<a href="{nws_link}" rel="nofollow">See it at the National Weather Service</a>.</p>')
+
+    if periods:
+        forecast += PERIODS_SCRIPT
 
     links = []
     if snow_day_on(area_config):
@@ -294,8 +314,9 @@ def render_kids_page(events, guides, area_config, camps_live=False, today=None, 
         for d, ev in picked:
             if d != current:
                 if current is not None:
-                    parts.append('</ul>')
-                parts.append(f'<p class="day">{html.escape(_long_date(d))}</p>\n<ul class="ev">')
+                    parts.append('</ul></div>')
+                parts.append(f'<div data-day="{d.isoformat()}"><p class="day">'
+                             f'{html.escape(_long_date(d))}</p>\n<ul class="ev">')
                 current = d
             name = html.escape(ev.get('title', ''))
             slug = ev.get('slug')
@@ -303,10 +324,12 @@ def render_kids_page(events, guides, area_config, camps_live=False, today=None, 
             rel = '' if slug else ' rel="nofollow"'
             name_html = f'<a href="{html.escape(link)}"{rel}>{name}</a>' if link else name
             typ = ev.get('type', '')
-            meta = ' &middot; '.join(html.escape(x) for x in (ev.get('loc', ''), typ if typ not in ('Event', 'Kids & Family') else '') if x)
-            parts.append(f'<li><strong>{name_html}</strong><span class="meta">{meta}</span></li>')
-        parts.append('</ul>')
-        events_html = '\n'.join(parts)
+            meta = ' &middot; '.join(html.escape(x) for x in ((ev.get('time') or '').strip(), ev.get('loc', ''), typ if typ not in ('Event', 'Kids & Family') else '') if x)
+            end = _event_end(ev)
+            open_until = f' data-end="{end.isoformat()}"' if end > d else ''
+            parts.append(f'<li{open_until}><strong>{name_html}</strong><span class="meta">{meta}</span></li>')
+        parts.append('</ul></div>')
+        events_html = '\n'.join(parts) + '\n' + day_groups_script()
     else:
         events_html = (f'<p class="fine">Nothing marked for kids is listed for the next month yet. '
                        f'<a href="{base_url}/#events">See every event in {html.escape(area_name)}</a>.</p>')

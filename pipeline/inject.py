@@ -6,6 +6,8 @@ from datetime import datetime, timezone
 from pipeline.brand import SITE_NAME, SITE_URL
 from pipeline.geo import derive_tagline
 from pipeline.clusters import cluster_label, cluster_line_html
+from pipeline.feeds import start_iso as event_start_iso
+from pipeline.livedates import DATES_JS
 
 
 def _build_area_links(area_config):
@@ -99,7 +101,7 @@ def _build_structured_data(area_config, events):
                 ts = float(ev['_sort_date'])
                 # The sentinel value 9999999999 means "no parseable date" — skip those
                 if ts < 9_000_000_000:
-                    start_iso = datetime.fromtimestamp(ts, tz=timezone.utc).date().isoformat()
+                    start_iso = event_start_iso(ev)
             except (TypeError, ValueError):
                 pass
         if not title or not start_iso:
@@ -193,6 +195,7 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
             '{{META_KEYWORDS}}': meta.get('keywords', ''),
             '{{OG_IMAGE}}': meta.get('og_image', ''),
             '{{CANONICAL_URL}}': meta.get('canonical_url', ''),
+            '{{DATES_JS}}': DATES_JS,
             '{{BUILD_TIMESTAMP}}': build_timestamp,
             '{{STRUCTURED_DATA}}': structured_data,
             '{{AREA_LINKS}}': _build_area_links(area_config),

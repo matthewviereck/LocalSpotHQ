@@ -46,6 +46,10 @@ STUB_INDEX_DAYS = 30   # stub stays indexable: stale search results still land s
 STUB_DAYS = 90         # then noindex,follow until here
 GONE_DAYS = 730        # then 410 until here, after which the record is dropped
 
+# A daily build can miss a day or two; a listing last seen longer than this
+# before its date was withdrawn, not held.
+DROPPED_EARLY_DAYS = 3
+
 # Copies of one listing at the same venue, same year-stripped title, this
 # many days apart or fewer are one page (a multi-day event listed per day).
 SERIES_GAP_DAYS = 3
@@ -291,7 +295,13 @@ def _stub_page(slug, rec, area_config, indexable):
         when = f"{d.strftime('%A, %B')} {d.day}, {d.year}"
     except (KeyError, ValueError):
         d, when = None, ''
-    if d and d < date.today():
+    # A listing taken down well before its date (cancelled, out of season, a
+    # wrong date) can't be said to have happened once that date goes by.
+    try:
+        dropped_early = d is not None and (d - date.fromisoformat(rec['last_seen'])).days > DROPPED_EARLY_DAYS
+    except (KeyError, ValueError):
+        dropped_early = False
+    if d and d < date.today() and not dropped_early:
         lede = f"This event took place on {when}" + (f" at {html.escape(venue)}" if venue else '') + "."
         page_title = f"{title} — past event"
     else:
