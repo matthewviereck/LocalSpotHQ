@@ -1,0 +1,59 @@
+.finder { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.when { display: flex; flex-wrap: wrap; gap: 8px; }
+.when button, .towns-row button { font-family: var(--display); font-weight: 600; font-size: 14px; color: var(--ink);
+  background: var(--chrome); border: 1px solid var(--rule); border-radius: 999px; padding: 10px 15px; cursor: pointer; }
+.when button[aria-pressed="true"], .towns-row button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.finder-map { position: relative; }
+.mapbox { position: relative; aspect-ratio: 1.12; border-radius: 16px; overflow: hidden; background: var(--map-land); touch-action: manipulation; }
+.mapbox svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.mapbox path { vector-effect: non-scaling-stroke; }
+.m-county { fill: none; stroke: var(--map-line); stroke-width: 1.2; stroke-dasharray: 5 5; }
+.m-minor { fill: none; stroke: var(--map-road); stroke-width: 1; }
+.m-main { fill: none; stroke: var(--map-road); stroke-width: 2.6; }
+.m-water { fill: var(--map-water); stroke: var(--map-water); stroke-width: 1.4; }
+.m-river { fill: none; stroke: var(--map-water); stroke-width: 1.6; }
+.m-area { fill: var(--now-bright); stroke: var(--now-bright); stroke-linejoin: round; opacity: .16; cursor: pointer; transition: opacity .2s; }
+.mapbox path.m-area { vector-effect: none; stroke-width: 26; }
+.m-area:hover, .m-area.on { opacity: .26; }
+.zoomed .m-area:not(.on) { opacity: .06; }
+.pin { position: absolute; transform: translate(-50%, -50%); border: 0; background: none; padding: 0; cursor: pointer;
+  font-family: var(--display); color: var(--ink); text-align: center; }
+.pin-area { display: grid; justify-items: center; gap: 4px; z-index: 3; }
+.pin-area b { display: grid; place-items: center; min-width: 46px; height: 46px; padding: 0 8px; border-radius: 999px; box-sizing: border-box;
+  background: var(--map-pin); color: #fff; font-size: 18px; font-weight: 700; box-shadow: 0 0 0 4px var(--map-halo), 0 6px 16px rgba(15,26,43,.28); }
+.pin-area span { font-size: 14px; font-weight: 700; white-space: nowrap; background: var(--chrome); border-radius: 7px; padding: 3px 8px; box-shadow: 0 1px 4px rgba(15,26,43,.18); }
+.pin-area:hover b { background: var(--map-pin-on); }
+.pin-town b { display: grid; place-items: center; min-width: 30px; height: 30px; padding: 0 5px; box-sizing: border-box; border-radius: 999px;
+  background: var(--map-pin); color: #fff; font-size: 14px; font-weight: 700; box-shadow: 0 0 0 3px var(--map-halo); }
+.pin-town::after { content: ""; position: absolute; inset: -7px; }
+.pin-town[data-n="0"] b { min-width: 12px; width: 12px; height: 12px; padding: 0; font-size: 0; background: var(--ink-faint); }
+.pin-town[aria-pressed="true"] { z-index: 6; }
+.pin-town[aria-pressed="true"] b { background: var(--map-pin-on); box-shadow: 0 0 0 3px var(--map-halo), 0 0 0 6px var(--map-pin-on); }
+.pin-town span { position: absolute; font-size: 13px; font-weight: 700; white-space: nowrap; line-height: 1.1; pointer-events: none;
+  text-shadow: 0 0 3px var(--map-land), 0 0 3px var(--map-land), 0 0 5px var(--map-land), 0 0 5px var(--map-land); }
+.pin button:focus-visible, .pin:focus-visible, .when button:focus-visible, .towns-row button:focus-visible { outline: 3px solid var(--now-bright); outline-offset: 3px; border-radius: 999px; }
+.you { position: absolute; width: 16px; height: 16px; margin: -8px; border-radius: 50%; background: var(--good); box-shadow: 0 0 0 4px var(--map-halo); z-index: 5; }
+.map-tools { position: absolute; z-index: 8; left: 10px; right: 10px; top: 10px; display: flex; justify-content: space-between; pointer-events: none; }
+.map-tools button { pointer-events: auto; font-family: var(--display); font-weight: 600; font-size: 14px; border: 0; border-radius: 10px; padding: 10px 13px;
+  background: var(--chrome); color: var(--ink); box-shadow: 0 2px 8px rgba(15,26,43,.2); cursor: pointer; }
+.map-tools [hidden] { display: none; }
+.map-tools #near { margin-left: auto; }
+.map-credit { position: absolute; right: 8px; bottom: 5px; font-size: 11px; color: var(--ink-faint); margin: 0; pointer-events: none; }
+.towns-row { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+.towns-row button { padding: 8px 12px; font-size: 13px; }
+.towns-row button i { font-style: normal; font-weight: 500; opacity: .7; margin-left: 4px; }
+.found-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.found-head h2 { font-size: 21px; margin: 0; }
+.found-note { margin: 2px 0 8px; }
+#found .card { padding-top: 4px; padding-bottom: 4px; }
+.found-more { width: 100%; margin-top: 10px; justify-content: center; }
+.found-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+:root { --map-land: #edf3ec; --map-road: #ffffff; --map-line: #b9c6b8; --map-water: #b5d3ee; --map-pin: #1d4ed8; --map-pin-on: #0f1a2b; --map-halo: rgba(255,255,255,.92); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --map-land: #1a2531; --map-road: #33425a; --map-line: #43536b; --map-water: #1c3f63; --map-pin: #2f66e0; --map-pin-on: #0a0f18; --map-halo: rgba(232,237,244,.9); } }
+@media (min-width: 900px) {
+  main.wrap { max-width: var(--wrap-wide); }
+  .finder { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px 26px; align-items: start; }
+  .when { grid-column: 1 / -1; }
+  #found { max-height: 640px; overflow: auto; padding-right: 6px; }
+}
+@media (prefers-reduced-motion: reduce) { .m-area { transition: none; } }
