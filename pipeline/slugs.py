@@ -31,6 +31,7 @@ import re
 from datetime import date, datetime, timedelta
 
 from pipeline.analytics import GA_SNIPPET
+from pipeline.geo import in_area, in_state
 
 REGISTRY_FILE = 'slug_registry.json'
 
@@ -315,7 +316,7 @@ def _stub_page(slug, rec, area_config, indexable):
 {GA_SNIPPET}
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{html.escape(page_title)}</title>
-<meta name="description" content="{html.escape(lede)} See what's on now in {html.escape(area_name)}, PA.">
+<meta name="description" content="{html.escape(lede)} See what's on now in {html.escape(in_state(area_name, area_config))}.">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{canonical}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -340,7 +341,7 @@ color:var(--ink-faint);font-size:13px}}
 <h1>{html.escape(title)}</h1>
 <p class="sub">{lede}</p>
 <p>Many local events come back around each year — when this one is announced again, it will be listed here.</p>
-<p><a class="cta" href="{base_url}/this-weekend/">What's on this weekend in {html.escape(area_name)} &rarr;</a></p>
+<p><a class="cta" href="{base_url}/this-weekend/">What's on this weekend {html.escape(in_area(area_config))} &rarr;</a></p>
 <p><a href="{base_url}/#events">All upcoming {html.escape(area_name)} events</a></p>
 <footer>LocalSpot &middot; updated {date.today().isoformat()}</footer>
 </body>
@@ -382,7 +383,7 @@ color:var(--ink-faint);font-size:13px}}
 <h1>This event is no longer listed</h1>
 <p class="sub">It has passed, or the listing was taken down.</p>
 <p>Many local events come back around each year — when this one is announced again, it will be listed here.</p>
-<p><a class="cta" href="{base_url}/this-weekend/">What's on this weekend in {html.escape(area_name)} &rarr;</a></p>
+<p><a class="cta" href="{base_url}/this-weekend/">What's on this weekend {html.escape(in_area(area_config))} &rarr;</a></p>
 <p><a href="{base_url}/#events">All upcoming {html.escape(area_name)} events</a></p>
 <footer>LocalSpot &middot; updated {date.today().isoformat()}</footer>
 </body>

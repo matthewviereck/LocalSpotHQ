@@ -24,6 +24,7 @@ import json
 import os
 
 from pipeline.analytics import GA_SNIPPET
+from pipeline.geo import in_area
 
 _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG_FILE = os.path.join(_ROOT, 'config', 'promote.json')
@@ -73,7 +74,7 @@ def generate_promote_page(events_file, output_dir, area_config, promote=None):
             events = json.load(f)
     catalog = _catalog(events)
 
-    title = f"Promote your event in {area_name} | LocalSpot"
+    title = f"Promote your event {in_area(area_config)} | LocalSpot"
     description = (f"Put your event at the top of LocalSpot {area_name} for {days} days, "
                    f"in the Thursday email and on the Facebook page. {price}, no account needed.")
 
@@ -157,7 +158,7 @@ color:var(--ink-faint);font-size:13px}}
 </ul>
 {contact_html}
 
-<footer>LocalSpot &middot; <a href="{base_url}/">Everything happening in {html.escape(area_name)} &rarr;</a></footer>
+<footer>LocalSpot &middot; <a href="{base_url}/">Everything happening {html.escape(in_area(area_config))} &rarr;</a></footer>
 
 <script>
 (function () {{

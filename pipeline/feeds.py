@@ -10,6 +10,7 @@ import html
 import re
 from datetime import datetime, time, timedelta, date
 from pipeline.analytics import GA_SNIPPET
+from pipeline.geo import in_area, in_state, state_code
 from pipeline.clusters import cluster_line, town_chips_html
 from pipeline.livedates import day_groups_script
 from pipeline.snowday import eastern_offset, to_utc
@@ -121,8 +122,8 @@ def generate_this_weekend_page(events_file, output_dir, area_config, cases_file=
     short_fri = f"{friday.strftime('%b')} {friday.day}"
     short_sun = (f"{sunday.day}" if friday.month == sunday.month
                  else f"{sunday.strftime('%b')} {sunday.day}")
-    title = f"Things to Do in {area_name} This Weekend: {short_fri}–{short_sun}"
-    description = (f"{len(picked)} events happening in and around {area_name} PA this weekend, "
+    title = f"Things to Do {in_area(area_config)} This Weekend: {short_fri}–{short_sun}"
+    description = (f"{len(picked)} events happening {in_area(area_config) if area_config.get('in_phrase') else 'in and around ' + in_state(area_name, area_config, ' ')} this weekend, "
                    f"{range_label}: festivals, live music, markets, family activities. Updated daily.")
 
     # Group by day
@@ -175,7 +176,7 @@ def generate_this_weekend_page(events_file, output_dir, area_config, cases_file=
                 "startDate": start_iso(ev),
                 "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
                 "location": {"@type": "Place", "name": ev.get('loc', area_name),
-                             "address": {"@type": "PostalAddress", "addressRegion": "PA", "addressCountry": "US"}}
+                             "address": {"@type": "PostalAddress", "addressRegion": state_code(area_config), "addressCountry": "US"}}
             }
         }
         if ev.get('end_iso'):
@@ -228,7 +229,7 @@ color:var(--ink-faint);font-size:13px}}
 </style>
 </head>
 <body>
-<h1>Things to Do in {html.escape(area_name)} This Weekend</h1>
+<h1>Things to Do {html.escape(in_area(area_config))} This Weekend</h1>
 <p class="sub">{range_label} &middot; <span id="day-count">{len(picked)} events</span> &middot; updated daily</p>
 {around_html}{chips}
 {os.linesep.join(sections)}

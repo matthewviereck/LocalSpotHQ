@@ -11,6 +11,7 @@ import re
 import shutil
 from datetime import date
 from pipeline.analytics import GA_SNIPPET
+from pipeline.geo import in_state
 
 
 def load_plans(plans_file):
@@ -234,7 +235,7 @@ def _plans_index(plans, area_config):
         groups.append(f'<h2>{html.escape(cat)}</h2>\n<ul class="plans">\n{cards}\n</ul>')
 
     title = f"{area_name} Date Nights, Family Days &amp; Weekend Plans | LocalSpot"
-    description = (f"Ready-made plans for {area_name}, PA: date nights, kids' days out, "
+    description = (f"Ready-made plans for {in_state(area_name, area_config)}: date nights, kids' days out, "
                    f"weekend itineraries and seasonal outings, each with times, stops and a budget.")
     head = _head(html.unescape(title), description, canonical, area_name, 'website', depth=1)
     return head + f"""<body>

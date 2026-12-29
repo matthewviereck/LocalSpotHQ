@@ -17,6 +17,7 @@ from datetime import datetime, date
 
 from pipeline.feeds import _event_date, _event_end, start_iso
 from pipeline.analytics import GA_SNIPPET
+from pipeline.geo import in_area, in_state, locality, state_code, whats_on
 from pipeline.slugs import venue_key
 
 
@@ -155,7 +156,7 @@ def _pick_related(slug, ev, d, catalog, n=RELATED_COUNT):
 
 SIGNUP_HTML = """<div class="card card-pad signup-card">
 <p class="eyebrow">The Thursday email</p>
-<p class="meta" style="margin:6px 0 10px;">What's on in __AREA__ this week, every Thursday morning. One click to leave.</p>
+<p class="meta" style="margin:6px 0 10px;">What's on __AREA__ this week, every Thursday morning. One click to leave.</p>
 <form class="signup" id="signup-form"><input type="email" id="signup-email" placeholder="you@example.com" required autocomplete="email" aria-label="Email address"><button type="submit" class="btn btn-primary">Sign up</button></form>
 <p class="meta" id="signup-done" hidden>You're on the list. First email arrives Thursday.</p>
 </div>
@@ -172,7 +173,7 @@ def signup_card(area_config, source_kind):
     its config also gets a follow link under the form."""
     area_name = area_config.get('name', '')
     area_slug = area_config.get('slug') or area_config.get('id', '')
-    card = (SIGNUP_HTML.replace('__AREA__', html.escape(area_name))
+    card = (SIGNUP_HTML.replace('__AREA__', html.escape(whats_on(area_config)))
                        .replace('__SOURCE__', f"{source_kind}:{area_slug}"))
     fb = area_config.get('facebook_page')
     if fb:
@@ -189,7 +190,7 @@ def _signup_block(area_config):
     source tag routes the subscriber to this area's Thursday email."""
     area_name = area_config.get('name', '')
     area_slug = area_config.get('slug') or area_config.get('id', '')
-    return (SIGNUP_HTML.replace('__AREA__', html.escape(area_name))
+    return (SIGNUP_HTML.replace('__AREA__', html.escape(whats_on(area_config)))
                        .replace('__SOURCE__', f"event-page:{area_slug}"))
 
 
@@ -248,8 +249,8 @@ def _event_page(ev, d, area_config, related=()):
     if price_note:
         facts.append('Free admission' if price_note == 'Free' else price_note)
     where = town or area_name
-    context = (f"{typ} in {where}, PA." if typ and typ != 'Event'
-               else f"Things to do in {where}, PA.")
+    context = (f"{typ} in {in_state(where, area_config)}." if typ and typ != 'Event'
+               else f"Things to do in {in_state(where, area_config)}.")
     description = f"{' · '.join(facts)}. {context} Full details and tickets."
     if len(description) > DESC_BUDGET:
         description = f"{' · '.join(facts)}. {context}"[:DESC_BUDGET].rstrip(' ·,-')
@@ -265,8 +266,8 @@ def _event_page(ev, d, area_config, related=()):
         "location": {
             "@type": "Place",
             "name": loc,
-            "address": {"@type": "PostalAddress", "addressLocality": area_name,
-                        "addressRegion": "PA", "addressCountry": "US"}
+            "address": {"@type": "PostalAddress", "addressLocality": locality(ev, area_config),
+                        "addressRegion": state_code(area_config), "addressCountry": "US"}
         },
         "url": ev.get('link') or canonical
     }
@@ -360,7 +361,7 @@ color:var(--ink-faint);font-size:13px}}
 {out_link}
 <p><a href="{base_url}/#event={slug}">See this event in the {html.escape(area_name)} app &rarr;</a></p>
 {related_html}
-<p class="hubs"><a href="{base_url}/">All {html.escape(area_name)} events</a> &middot; <a href="{base_url}/this-weekend/">This weekend in {html.escape(area_name)}</a> &middot; <a href="{base_url}/promote/?event={slug}">Promote this event</a></p>
+<p class="hubs"><a href="{base_url}/">All {html.escape(area_name)} events</a> &middot; <a href="{base_url}/this-weekend/">This weekend {html.escape(in_area(area_config))}</a> &middot; <a href="{base_url}/promote/?event={slug}">Promote this event</a></p>
 {_signup_block(area_config)}
 <footer>LocalSpot &middot; updated {date.today().isoformat()}</footer>
 </body>

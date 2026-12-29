@@ -1,6 +1,11 @@
 {
   "id": "main_line",
   "name": "Main Line",
+  "name_is_region": true,
+  "in_phrase": "on the Main Line",
+  "hide_sections": ["news", "places"],
+  "weather_page": {"enabled": true},
+  "kids_page": {"enabled": true},
   "slug": "main-line",
   "tagline": "Wayne • Bryn Mawr • Ardmore • Villanova • Haverford",
   "region": "The Main Line",
@@ -14,6 +19,7 @@
   },
   "geo": {
     "radius_miles": 3,
+    "neighbors": ["phoenixville", "west_chester"],
     "tagline_towns": 5
   },
   "towns": [
@@ -103,6 +109,7 @@
       "options": {
         "feed": {
           "id": "lmls_ardmore",
+          "title_fixes": {"ARDMORE - ": "", "ARDMORE – ": "", "ARDMORE: ": "", "ARDMORE:": ""},
           "format": "ics",
           "url": "https://lmls.libcal.com/ical_subscribe.php?src=p&cid=15056",
           "link": "https://lmls.libcal.com/calendar?cid=15056",
@@ -135,6 +142,7 @@
       "options": {
         "feed": {
           "id": "lmls_ludington",
+          "title_fixes": {"LUDINGTON - ": "", "LUDINGTON – ": "", "LUDINGTON: ": "", "LUDINGTON:": ""},
           "format": "ics",
           "url": "https://lmls.libcal.com/ical_subscribe.php?src=p&cid=15056",
           "link": "https://lmls.libcal.com/calendar?cid=15056",
@@ -167,6 +175,7 @@
       "options": {
         "feed": {
           "id": "lmls_bala_cynwyd",
+          "title_fixes": {"BALA CYNWYD - ": "", "BALA CYNWYD – ": "", "BALA CYNWYD: ": "", "BALA CYNWYD:": ""},
           "format": "ics",
           "url": "https://lmls.libcal.com/ical_subscribe.php?src=p&cid=15056",
           "link": "https://lmls.libcal.com/calendar?cid=15056",
@@ -199,6 +208,7 @@
       "options": {
         "feed": {
           "id": "lmls_gladwyne",
+          "title_fixes": {"Gladwyne - ": "", "Gladwyne – ": "", "Gladwyne: ": "", "Gladwyne:": ""},
           "format": "ics",
           "url": "https://lmls.libcal.com/ical_subscribe.php?src=p&cid=15056",
           "link": "https://lmls.libcal.com/calendar?cid=15056",

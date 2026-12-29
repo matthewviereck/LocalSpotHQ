@@ -10,9 +10,66 @@ that lands an Exton event in the Phoenixville feed.
 Each area config carries a `towns` roster. An event belongs to the area whose
 roster contains its nearest town; events with no town inside `radius_miles`
 are dropped as out-of-region.
+
+Areas that touch list each other under geo.neighbors, and then an event goes
+to whichever roster holds the nearer town, so Newark and Wilmington (or
+Hockessin and Kennett Square) never both carry it.
 """
 
+import json
 import math
+import os
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STATE_NAMES = {'PA': 'Pennsylvania', 'DE': 'Delaware'}
+
+
+def state_code(area_config):
+    """Two letter state of an area; Pennsylvania unless its config says."""
+    return (area_config or {}).get('state') or 'PA'
+
+
+def in_state(place, area_config, sep=', '):
+    """'Newark, DE'; just 'Delaware Beaches' when the name says the state."""
+    code = state_code(area_config)
+    if STATE_NAMES.get(code, code) in place:
+        return place
+    return f'{place}{sep}{code}'
+
+
+def locality(event, area_config):
+    """Town for an event's structured address. An area named for a region
+    ("name_is_region") has no such town, so the event's own town is used."""
+    config = area_config or {}
+    if config.get('name_is_region') and event.get('town'):
+        return event['town']
+    return config.get('name', '')
+
+
+def in_area(area_config, near='in'):
+    """'in Phoenixville'; an area named for a region says it its own way
+    ("in_phrase": "on the Main Line"; "around the Main Line" when the
+    sentence wants near or around, or would otherwise say "on on")."""
+    config = area_config or {}
+    phrase = config.get('in_phrase')
+    if not phrase:
+        return f"{near} {config.get('name', '')}"
+    return phrase if near == 'in' else 'around ' + phrase.split(' ', 1)[1]
+
+
+def whats_on(area_config):
+    """The words after "What's on": "in Phoenixville", "around the Main Line"."""
+    return in_area(area_config, 'around' if (area_config or {}).get('in_phrase') else 'in')
+
+
+def neighbor_towns(area_config):
+    """Roster towns of the areas this one shares a border with."""
+    towns = []
+    for area_id in (area_config.get('geo') or {}).get('neighbors') or []:
+        path = os.path.join(REPO, 'config', f'{area_id}.json')
+        with open(path, encoding='utf-8') as f:
+            towns += json.load(f).get('towns') or []
+    return towns
 
 # Rough conversion at SE Pennsylvania's latitude. Equirectangular is plenty
 # accurate over the ~30 miles that separate these towns.
@@ -59,6 +116,10 @@ def nearest_town(lat, lng, towns, radius_miles):
     return None
 
 
+def _nearest_distance(coords, towns):
+    return min(distance_miles(coords[0], coords[1], t['lat'], t['lng']) for t in towns)
+
+
 def route_events(events, area_config):
     """
     Tag each event with its town and drop those outside the area's roster.
@@ -71,6 +132,7 @@ def route_events(events, area_config):
     if not towns:
         return list(events), []
 
+    neighbors = neighbor_towns(area_config)
     kept, dropped = [], []
     for event in events:
         coords = event_coords(event)
@@ -79,6 +141,10 @@ def route_events(events, area_config):
             continue
         town = nearest_town(coords[0], coords[1], towns, radius)
         if town is None:
+            dropped.append((event, None))
+            continue
+        if neighbors and (_nearest_distance(coords, neighbors)
+                          < _nearest_distance(coords, towns)):
             dropped.append((event, None))
             continue
         event['town'] = town
