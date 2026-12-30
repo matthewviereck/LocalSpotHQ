@@ -1,547 +1,513 @@
 [
   {
-    "id": "discovered_salsa_bachata_souljoels_20261230",
+    "id": "discovered_gem_stateside_nye_20261231",
     "type": "event",
-    "title": "Salsa & Bachata Night with Lessons at SoulJoel's",
+    "title": "Stateside with Groot and DJ HA: New Year's Eve at The Gem",
     "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
       "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 30, 2026 7:00 PM",
-    "attributes": {
-      "category": "Community Event",
-      "time": "7:00 PM",
-      "vibes": [
-        "Salsa",
-        "Bachata",
-        "Dancing",
-        "Dance Lessons",
-        "Wednesday Night",
-        "Pottstown"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/salsadecember/"
-  },
-  {
-    "id": "discovered_night_with_spirit_souljoels_20261230",
-    "type": "event",
-    "title": "A Night with Spirit – Psychic Medium Gallery at SoulJoel's",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "December 30, 2026 7:00 PM",
-    "attributes": {
-      "category": "Community Event",
-      "time": "7:00 PM",
-      "vibes": [
-        "Psychic Medium",
-        "Spiritual",
-        "Gallery Reading",
-        "Wednesday Night",
-        "Pottstown",
-        "Intimate"
-      ],
-      "price": "$30"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/spiritdecember30th/"
-  },
-  {
-    "id": "discovered_nye_sunnybrook_uptown_band_20261231",
-    "type": "event",
-    "title": "New Year's Eve at SunnyBrook Ballroom w/ The Uptown Band",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook – SunnyBrook Ballroom, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
+        "lat": 40.1782,
+        "lng": -75.5478
       }
     },
     "raw_date_string": "Dec 31, 2026",
     "attributes": {
       "category": "Live Music",
-      "time": "7:00 PM",
       "vibes": [
+        "Live Music",
         "New Year's Eve",
-        "Live Band",
-        "DJ",
-        "Champagne Toast",
-        "Dinner Included",
-        "Pottstown",
-        "Black Tie Optional"
+        "Spring City"
       ],
-      "price": "$130"
+      "price": "$15+",
+      "time": "8:00 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://souljoels.com/shop/tickets/theuptownbandnye/"
+    "action_link": "https://www.thegemspringcity.com/event-details/stateside-with-groot-and-dj-ha"
   },
   {
-    "id": "discovered_nye_wonderland_colonial_20261231",
+    "id": "discovered_pottstown_polar_bear_swim_20270101",
     "type": "event",
-    "title": "New Year's Eve in Wonderland at The Colonial Theatre",
+    "title": "Pottstown Polar Bear Swim and New Year's Day Bonfire",
     "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "name": "Riverfront Park, 140 College Dr, Pottstown",
       "location": {
-        "lat": 40.132,
-        "lng": -75.513
+        "lat": 40.2437,
+        "lng": -75.6577
       }
     },
-    "raw_date_string": "December 31, 2026 8:00 PM",
+    "raw_date_string": "Jan 1, 2027",
     "attributes": {
       "category": "Community Event",
       "vibes": [
-        "New Year's Eve",
-        "Themed Party",
-        "Wonderland",
-        "Live Entertainment",
-        "Indoor",
-        "Countdown to Midnight",
-        "Phoenixville"
+        "Free",
+        "Outdoor",
+        "New Year's Day"
       ],
-      "price": "Check Link"
+      "price": "Free",
+      "time": "9:30 AM registration, 10:30 AM plunge"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://thecolonialtheatre.com/events/colonial-events/new-years-eve-in-wonderland"
+    "action_link": "https://happeningnext.com/event/pottstown-polar-bear-swim-eid3a0e8xmsto"
   },
   {
-    "id": "discovered_history_rocks_sundance_kid_colonial_20270110",
+    "id": "discovered_polar_paddle_20270102",
     "type": "event",
-    "title": "History on the Rocks: The Sundance Kid",
+    "title": "Polar Paddle 2027 Kayak Race",
     "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "name": "Trinley River Park, Limerick Township",
       "location": {
-        "lat": 40.132,
-        "lng": -75.513
+        "lat": 40.2075,
+        "lng": -75.572
       }
     },
-    "raw_date_string": "January 10, 2027",
+    "raw_date_string": "Jan 2, 2027",
     "attributes": {
-      "category": "Community Event",
+      "category": "Sports",
       "vibes": [
-        "Local History",
-        "Sundance Kid",
-        "Phoenixville",
-        "Mont Clare",
-        "Wild West",
-        "Talk",
-        "Indoor"
+        "Outdoor",
+        "Kayaking",
+        "Schuylkill River"
       ],
-      "price": "Check Link"
+      "price": "Check Link",
+      "time": "11:00 AM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://thecolonialtheatre.com/events/colonial-events/history-on-the-rocks-the-sundance-kid/"
+    "action_link": "https://happeningnext.com/event/polar-paddle-2027-eid3a0ea39rd8"
   },
   {
-    "id": "discovered_philly_fishing_show_20270108",
+    "id": "discovered_gem_barkley_cove_20270102",
     "type": "event",
-    "title": "Philadelphia Fishing Show 2027",
+    "title": "Barkley Cove with John Zarfati",
     "venue_info": {
-      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
       "location": {
-        "lat": 40.1325,
-        "lng": -75.4699
+        "lat": 40.1782,
+        "lng": -75.5478
       }
     },
-    "raw_date_string": "Jan 8-10, 2027",
+    "raw_date_string": "Jan 2, 2027",
     "attributes": {
-      "category": "Community Event",
-      "time": "Fri noon–7 PM / Sat 10 AM–5 PM / Sun 10 AM–4 PM",
+      "category": "Live Music",
       "vibes": [
-        "Fishing",
-        "Outdoors",
-        "Family Friendly",
-        "Annual",
-        "Oaks",
-        "Indoor"
+        "Live Music",
+        "Spring City"
       ],
-      "price": "Check Link"
+      "price": "$15+",
+      "time": "7:00 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://www.cantonfair.net/event/8368-philadelphia-fishing-show"
+    "action_link": "https://www.thegemspringcity.com/event-details/barkley-cove-with-john-zarfati"
   },
   {
-    "id": "discovered_greenberg_train_oaks_20270109",
+    "id": "discovered_gem_danny_paisley_20270108",
     "type": "event",
-    "title": "Greenberg's Great Train & Toy Show – Oaks",
+    "title": "Danny Paisley and the Southern Grass",
     "venue_info": {
-      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
       "location": {
-        "lat": 40.1325,
-        "lng": -75.4699
+        "lat": 40.1782,
+        "lng": -75.5478
       }
     },
-    "raw_date_string": "January 9-10, 2027",
+    "raw_date_string": "Jan 8, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "Bluegrass",
+        "Spring City"
+      ],
+      "price": "$20+",
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/danny-paisley-and-the-southern-grass"
+  },
+  {
+    "id": "discovered_harlem_wizards_pasd_20270108",
+    "type": "event",
+    "title": "Harlem Wizards vs. PASD Teachers",
+    "venue_info": {
+      "name": "Phoenixville Area Middle School Gym, 1000 Purple Pride Pkwy, Phoenixville",
+      "location": {
+        "lat": 40.1178,
+        "lng": -75.5335
+      }
+    },
+    "raw_date_string": "Jan 8, 2027",
     "attributes": {
       "category": "Kids & Family",
-      "time": "Sat–Sun",
       "vibes": [
-        "Train Show",
-        "Toy Show",
         "Family Friendly",
-        "Indoor",
-        "Oaks",
-        "Annual"
+        "Basketball",
+        "Fundraiser"
       ],
-      "price": "Check Link"
+      "price": "Check Link",
+      "time": "7:00 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://greenbergshows.com/greenbergpages/gb-landing-pages/oaks"
+    "action_link": "https://phoenixvillechamber.org/news-events/events/harlem-wizards-vs-pasd-teachers"
   },
   {
-    "id": "discovered_page4_gaming_expo_20270114",
+    "id": "discovered_gem_zendog_20270109",
     "type": "event",
-    "title": "Philadelphia Area Gaming Expo (PAGE 4)",
+    "title": "Zendog: A Grateful Dead Tribute",
     "venue_info": {
-      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
       "location": {
-        "lat": 40.1325,
-        "lng": -75.4699
+        "lat": 40.1782,
+        "lng": -75.5478
       }
     },
-    "raw_date_string": "Jan 14-17, 2027",
-    "attributes": {
-      "category": "Community Event",
-      "time": "Thu–Sun all day",
-      "vibes": [
-        "Tabletop Games",
-        "Board Games",
-        "RPG",
-        "Gaming Convention",
-        "Family Friendly",
-        "Oaks",
-        "Indoor"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://tabletop.events/conventions/philadelphia-area-gaming-expo-page-4"
-  },
-  {
-    "id": "discovered_patrick_warburton_souljoels_20270114",
-    "type": "event",
-    "title": "Patrick Warburton – Live Comedy at SoulJoel's",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "January 14-16, 2027",
-    "attributes": {
-      "category": "Comedy",
-      "time": "Thu Jan 14 at 7 PM / Fri-Sat Jan 15-16 at 6 PM & 8:30 PM",
-      "vibes": [
-        "Stand-Up Comedy",
-        "Puddy from Seinfeld",
-        "Family Guy",
-        "Weekend Run",
-        "Pottstown",
-        "GA $40 / VIP $75"
-      ],
-      "price": "$40 GA / $75 VIP"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://souljoels.com/shop/tickets/patrickwarburton/"
-  },
-  {
-    "id": "discovered_tell_me_lies_colonial_20270115",
-    "type": "event",
-    "title": "Tell Me Lies – A Celebration of Fleetwood Mac",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "January 15, 2027 8:00 PM",
+    "raw_date_string": "Jan 9, 2027",
     "attributes": {
       "category": "Live Music",
-      "time": "8:00 PM",
       "vibes": [
-        "Fleetwood Mac Tribute",
-        "Classic Rock",
-        "Live Band",
-        "Indoor",
-        "Phoenixville",
-        "Friday Night"
+        "Live Music",
+        "Tribute",
+        "Spring City"
       ],
-      "price": "Check Link"
+      "price": "$15+",
+      "time": "8:00 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://thecolonialtheatre.com/events/live-music/"
+    "action_link": "https://www.thegemspringcity.com/event-details/zendog-a-grateful-dead-tribute-4"
   },
   {
-    "id": "discovered_health_wellness_expo_souljoels_20270116",
+    "id": "discovered_gem_special_characters_20270114",
     "type": "event",
-    "title": "4th Annual Health and Wellness Expo at SoulJoel's",
+    "title": "Special Characters and Lackadaisical Lemon",
     "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
       "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
+        "lat": 40.1782,
+        "lng": -75.5478
       }
     },
-    "raw_date_string": "January 16, 2027",
+    "raw_date_string": "Jan 14, 2027",
     "attributes": {
-      "category": "Community Event",
-      "time": "11:00 AM – 4:00 PM",
+      "category": "Live Music",
       "vibes": [
-        "Health & Wellness",
+        "Live Music",
+        "Spring City"
+      ],
+      "price": "$15+",
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/special-characters-and-lackadaisical-lemon"
+  },
+  {
+    "id": "discovered_gem_jackson_taylor_blues_20270115",
+    "type": "event",
+    "title": "Jackson Taylor Blues Company and The Kenchmen",
+    "venue_info": {
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
+      "location": {
+        "lat": 40.1782,
+        "lng": -75.5478
+      }
+    },
+    "raw_date_string": "Jan 15, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "Blues",
+        "Spring City"
+      ],
+      "price": "$15+",
+      "time": "7:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/jackson-taylor-blues-company-and-the-kenchmen"
+  },
+  {
+    "id": "discovered_gem_school_of_rock_20270116",
+    "type": "event",
+    "title": "School of Rock Royersford: End of Season Performances",
+    "venue_info": {
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
+      "location": {
+        "lat": 40.1782,
+        "lng": -75.5478
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "Family Friendly",
+        "Spring City"
+      ],
+      "price": "$10",
+      "time": "12:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/school-of-rock-royersford-presents-2026-fall-end-of-season-performances"
+  },
+  {
+    "id": "discovered_gem_inject_the_venom_20270116",
+    "type": "event",
+    "title": "Inject The Venom with Blackest of The Black",
+    "venue_info": {
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
+      "location": {
+        "lat": 40.1782,
+        "lng": -75.5478
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "Tribute",
+        "Spring City"
+      ],
+      "price": "$12+",
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/inject-the-venom-with-blackest-of-the-black"
+  },
+  {
+    "id": "discovered_gem_school_of_rock_20270117",
+    "type": "event",
+    "title": "School of Rock Royersford: End of Season Performances",
+    "venue_info": {
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
+      "location": {
+        "lat": 40.1782,
+        "lng": -75.5478
+      }
+    },
+    "raw_date_string": "Jan 17, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "Family Friendly",
+        "Spring City"
+      ],
+      "price": "$10",
+      "time": "12:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/school-of-rock-royersford-presents-2026-fall-end-of-season-performances-2"
+  },
+  {
+    "id": "discovered_taste_of_phoenixville_20270121",
+    "type": "event",
+    "title": "Taste of Phoenixville: 25th Anniversary",
+    "venue_info": {
+      "name": "Franklin Commons, 400 Franklin Ave, Phoenixville",
+      "location": {
+        "lat": 40.1247,
+        "lng": -75.5215
+      }
+    },
+    "raw_date_string": "Jan 21, 2027",
+    "attributes": {
+      "category": "Food & Drink",
+      "vibes": [
+        "Tasting",
+        "Fundraiser",
+        "Live Music"
+      ],
+      "price": "$150",
+      "time": "6:00 PM - 10:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://happeningnext.com/event/taste-of-phoenixville-25th-anniversary-eid1ar557729x"
+  },
+  {
+    "id": "discovered_gem_the_vibe_20270122",
+    "type": "event",
+    "title": "The Vibe Philadelphia: R&B and Dance Act",
+    "venue_info": {
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
+      "location": {
+        "lat": 40.1782,
+        "lng": -75.5478
+      }
+    },
+    "raw_date_string": "Jan 22, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "R&B",
+        "Spring City"
+      ],
+      "price": "$20+",
+      "time": "8:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/the-vibe-philadelphia-r-b-and-dance-act"
+  },
+  {
+    "id": "discovered_gem_georges_rockstars_20270123",
+    "type": "event",
+    "title": "George's Music RockStars Program: Matinee Show",
+    "venue_info": {
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
+      "location": {
+        "lat": 40.1782,
+        "lng": -75.5478
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
         "Free",
-        "Vendors",
-        "Family Friendly",
-        "Indoor",
-        "Pottstown",
-        "Annual"
+        "Family Friendly"
       ],
-      "price": "Free"
+      "price": "Free",
+      "time": "12:00 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://souljoels.com/shop/tickets/healthandwellnessexpo2026/"
+    "action_link": "https://www.thegemspringcity.com/event-details/georges-music-rockstars-program-matinee-show"
   },
   {
-    "id": "discovered_tyrus_comedian_souljoels_20270122",
+    "id": "discovered_phuture_phantoms_bag_bingo_20270123",
     "type": "event",
-    "title": "Tyrus – Live Comedy at SoulJoel's",
+    "title": "Phuture Phantoms Designer Bag Bingo",
     "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "name": "Kimberton Fire Company & Fairgrounds, 61 Firehouse Ln, Kimberton",
       "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
+        "lat": 40.129,
+        "lng": -75.576
       }
     },
-    "raw_date_string": "January 22, 2027 7:30 PM",
+    "raw_date_string": "Jan 23, 2027",
     "attributes": {
-      "category": "Comedy",
-      "time": "7:30 PM",
+      "category": "Community Event",
       "vibes": [
-        "Stand-Up Comedy",
-        "Fox News",
-        "WWE",
-        "Friday Night",
-        "Pottstown"
+        "Bingo",
+        "Fundraiser"
       ],
-      "price": "Check Link"
+      "price": "Check Link",
+      "time": "6:00 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://www.boxofficeticketsales.com/tyrus-comedian/souljoels-at-sunnybrook"
-  },
-  {
-    "id": "discovered_high_noon_colonial_20270123",
-    "type": "event",
-    "title": "High Noon: A Tribute to Lynyrd Skynyrd & Southern Rock",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "January 23, 2027 8:00 PM",
-    "attributes": {
-      "category": "Live Music",
-      "time": "8:00 PM",
-      "vibes": [
-        "Lynyrd Skynyrd Tribute",
-        "Southern Rock",
-        "Classic Rock",
-        "Live Band",
-        "Indoor",
-        "Phoenixville",
-        "Saturday Night"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/live-music/high-noon/"
+    "action_link": "https://happeningnext.com/event/2027-phuture-phantoms-designer-bag-bingo-eid3a0e9fte3i"
   },
   {
     "id": "discovered_new_wave_nights_rivet_20270123",
     "type": "event",
-    "title": "New Wave Nights – 80s New Wave & Classic Alternative Tribute at Rivet",
+    "title": "New Wave Nights: 80s New Wave Tribute at Rivet",
     "venue_info": {
-      "name": "Rivet: Canteen & Assembly",
+      "name": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
       "location": {
-        "lat": 40.2454,
-        "lng": -75.6496
+        "lat": 40.2459,
+        "lng": -75.6462
       }
     },
-    "raw_date_string": "January 23, 2027 6:30 PM",
+    "raw_date_string": "Jan 23, 2027",
     "attributes": {
       "category": "Live Music",
       "vibes": [
+        "Live Music",
         "80s",
-        "tribute",
-        "dancing",
-        "night-out"
+        "Tribute"
       ],
-      "price": "Check Link",
+      "price": "$23+",
       "time": "6:30 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://www.eventbrite.com/o/rivet-canteen-assembly-33674634857"
+    "action_link": "https://www.eventbrite.com/e/new-wave-nights-80s-new-wave-tribute-at-rivet-tickets-2001668211504"
   },
   {
-    "id": "discovered_chocolate_wine_whiskey_oaks_20270123",
+    "id": "discovered_gem_wood_flower_20270123",
     "type": "event",
-    "title": "Philly Chocolate, Wine & Whiskey Festival 2027",
+    "title": "Wood Flower Plays \"0044\": A Tribute to J.D. Crowe & The New South",
     "venue_info": {
-      "name": "Greater Philadelphia Expo Center, 100 Station Ave, Oaks",
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
       "location": {
-        "lat": 40.1325,
-        "lng": -75.4699
+        "lat": 40.1782,
+        "lng": -75.5478
       }
     },
-    "raw_date_string": "January 23, 2027 11:30 AM",
-    "attributes": {
-      "category": "Food & Drink",
-      "time": "11:30 AM – 9:00 PM",
-      "vibes": [
-        "21+",
-        "Chocolate Tasting",
-        "Wine Tasting",
-        "Whiskey Tasting",
-        "Craft Beer",
-        "Indoor",
-        "Oaks",
-        "Annual"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.eventeny.com/events/philly-chocolate-wine-whiskey-festival-2027-28125"
-  },
-  {
-    "id": "discovered_shot_of_southern_souljoels_20270123",
-    "type": "event",
-    "title": "Shot of Southern – Live at SoulJoel's",
-    "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
-      "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "January 23, 2027 7:00 PM",
+    "raw_date_string": "Jan 23, 2027",
     "attributes": {
       "category": "Live Music",
-      "time": "7:00 PM – 10:00 PM (Doors 6:00 PM)",
       "vibes": [
-        "Country",
-        "Southern Rock",
-        "Live Band",
-        "Seated Tables",
-        "Saturday Night",
-        "Pottstown"
+        "Live Music",
+        "Bluegrass",
+        "Spring City"
       ],
-      "price": "Check Link"
+      "price": "$20+",
+      "time": "7:00 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://souljoels.com/shop/tickets/shotofsouthern2027/"
+    "action_link": "https://www.thegemspringcity.com/event-details/wood-flower-plays-0044-a-tribute-to-j-d-crowe-the-new-south-with-special-guest-geoff-gay"
   },
   {
-    "id": "discovered_night_with_spirit_souljoels_20270127",
+    "id": "discovered_gem_kids_open_mic_20270124",
     "type": "event",
-    "title": "A Night with Spirit – Psychic Medium Gallery at SoulJoel's",
+    "title": "Kids Open Mic at The Gem Music Hall",
     "venue_info": {
-      "name": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
       "location": {
-        "lat": 40.2451,
-        "lng": -75.6496
+        "lat": 40.1782,
+        "lng": -75.5478
       }
     },
-    "raw_date_string": "January 27, 2027 7:00 PM",
+    "raw_date_string": "Jan 24, 2027",
     "attributes": {
-      "category": "Community Event",
-      "time": "7:00 PM – 8:30 PM",
+      "category": "Kids & Family",
       "vibes": [
-        "Psychic Medium",
-        "Spiritual",
-        "Gallery Reading",
-        "Wednesday Night",
-        "Pottstown",
-        "Intimate"
+        "Family Friendly",
+        "Free",
+        "Open Mic"
       ],
-      "price": "$30"
+      "price": "Free",
+      "time": "12:00 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://souljoels.com/shop/tickets/nightwithspiritjan27th/"
-  },
-  {
-    "id": "discovered_reza_edge_of_illusion_colonial_20270128",
-    "type": "event",
-    "title": "REZA | Edge of Illusion at The Colonial Theatre",
-    "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
-      "location": {
-        "lat": 40.132,
-        "lng": -75.513
-      }
-    },
-    "raw_date_string": "January 28, 2027",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Magic Show",
-        "Illusionist",
-        "World Tour",
-        "Live Show",
-        "Award-Winning",
-        "Phoenixville",
-        "Indoor",
-        "Wednesday Night"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/"
+    "action_link": "https://www.thegemspringcity.com/event-details/kids-open-mic-at-the-gem-music-hall-6"
   },
   {
     "id": "discovered_steel_chef_pxv_20270129",
@@ -550,87 +516,314 @@
     "venue_info": {
       "name": "HEART Campus, 146 Church St, Phoenixville",
       "location": {
-        "lat": 40.1304,
-        "lng": -75.5155
+        "lat": 40.1318,
+        "lng": -75.517
       }
     },
-    "raw_date_string": "January 29, 2027 6:00 PM",
+    "raw_date_string": "Jan 29, 2027",
     "attributes": {
       "category": "Food & Drink",
-      "time": "6:00 PM – 9:00 PM",
       "vibes": [
         "Cooking Competition",
-        "Home Chefs",
-        "Charity Benefit",
-        "Ann's Heart",
-        "PACS",
-        "Live Voting",
-        "Phoenixville",
+        "Fundraiser",
         "Indoor"
       ],
-      "price": "Check Link"
+      "price": "Check Link",
+      "time": "6:00 PM - 9:00 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://www.steelchefpxv.org"
+    "action_link": "https://happeningnext.com/event/steel-chef-phoenixville-2027-eid3a0dr1ra40"
   },
   {
-    "id": "discovered_stage_door_movies_colonial_20270130",
+    "id": "discovered_gem_px3_20270130",
     "type": "event",
-    "title": "Stage Door Series: Let's Go to the Movies! at Colonial Theatre",
+    "title": "Px3 with Apple Juice Jones",
     "venue_info": {
-      "name": "The Colonial Theatre, 227 Bridge St, Phoenixville",
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
       "location": {
-        "lat": 40.132,
-        "lng": -75.513
+        "lat": 40.1782,
+        "lng": -75.5478
       }
     },
-    "raw_date_string": "January 30, 2027",
-    "attributes": {
-      "category": "Theater",
-      "vibes": [
-        "Musical Theater",
-        "Movie Musicals",
-        "Live Vocals",
-        "Stage Door Series",
-        "Friday Night",
-        "Phoenixville",
-        "Indoor"
-      ],
-      "price": "Check Link"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://thecolonialtheatre.com/events/"
-  },
-  {
-    "id": "discovered_lfo_otown_rivet_20270130",
-    "type": "event",
-    "title": "LFO & O-Town – Live at Rivet: Canteen & Assembly",
-    "venue_info": {
-      "name": "Rivet: Canteen & Assembly",
-      "location": {
-        "lat": 40.2454,
-        "lng": -75.6496
-      }
-    },
-    "raw_date_string": "January 30, 2027 6:00 PM",
+    "raw_date_string": "Jan 30, 2027",
     "attributes": {
       "category": "Live Music",
       "vibes": [
-        "pop",
-        "90s",
-        "boy-bands",
-        "nostalgia"
+        "Live Music",
+        "Spring City"
       ],
-      "price": "$52+",
-      "time": "6:00 PM"
+      "price": "$15+",
+      "time": "7:00 PM"
     },
     "media": {
       "image": ""
     },
-    "action_link": "https://www.eventworld.com/lfo-and-o-town-pottstown-tickets-01-30-2027/event/603880"
+    "action_link": "https://www.thegemspringcity.com/event-details/px3-with-apple-juice-jones"
+  },
+  {
+    "id": "discovered_gem_organ_fairchild_20270205",
+    "type": "event",
+    "title": "Organ Fairchild with EMM!",
+    "venue_info": {
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
+      "location": {
+        "lat": 40.1782,
+        "lng": -75.5478
+      }
+    },
+    "raw_date_string": "Feb 5, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "Spring City"
+      ],
+      "price": "$20+",
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/organ-fairchild-with-emm"
+  },
+  {
+    "id": "discovered_phoenixville_chinese_new_year_party_20270206",
+    "type": "event",
+    "title": "Phoenixville Chinese New Year Party",
+    "venue_info": {
+      "name": "Kuntao Martial Arts Club, 238 Church St, Phoenixville",
+      "location": {
+        "lat": 40.1325,
+        "lng": -75.5185
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family Friendly",
+        "Lunar New Year",
+        "Martial Arts"
+      ],
+      "price": "Check Link",
+      "time": "11:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://happeningnext.com/event/phoenixville-chinese-new-year-party-eid3a0ef9e4tq"
+  },
+  {
+    "id": "discovered_gem_lazy_villains_20270206",
+    "type": "event",
+    "title": "Lazy Villains, The No Good Crowd, and Slim Chance",
+    "venue_info": {
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
+      "location": {
+        "lat": 40.1782,
+        "lng": -75.5478
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "Spring City"
+      ],
+      "price": "$15+",
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/lazy-villains-the-no-good-crowd-and-slim-chance"
+  },
+  {
+    "id": "discovered_spare_parts_comedy_rivet_20270206",
+    "type": "event",
+    "title": "Die Laughing Presents Spare Parts",
+    "venue_info": {
+      "name": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
+      "location": {
+        "lat": 40.2459,
+        "lng": -75.6462
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Comedy",
+      "vibes": [
+        "Comedy",
+        "Indoor"
+      ],
+      "price": "$28.52",
+      "time": "8:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventbrite.com/e/die-laughing-presents-spare-parts-tickets-2004545376181"
+  },
+  {
+    "id": "discovered_90s_rnb_sing_along_oaks_20270206",
+    "type": "event",
+    "title": "Pre-Valentine's Day 90's R&B Sing Along Experience",
+    "venue_info": {
+      "name": "Oaks Center Cinema, 180 Mill Rd, Oaks",
+      "location": {
+        "lat": 40.129,
+        "lng": -75.456
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "90s",
+        "R&B",
+        "21+"
+      ],
+      "price": "$15+",
+      "time": "9:00 PM (doors 8:30 PM)"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://happeningnext.com/event/pre-valentines-day-90s-randampb-sing-along-experience-eid1ef0lapa2l1r"
+  },
+  {
+    "id": "discovered_gem_the_29ers_20270212",
+    "type": "event",
+    "title": "The 29ers",
+    "venue_info": {
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
+      "location": {
+        "lat": 40.1782,
+        "lng": -75.5478
+      }
+    },
+    "raw_date_string": "Feb 12, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "Spring City"
+      ],
+      "price": "$15+",
+      "time": "7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/the-29ers"
+  },
+  {
+    "id": "discovered_colonial_treats_workshop_20270213",
+    "type": "event",
+    "title": "Stir, Simmer, Sweeten! A Colonial Treats Workshop",
+    "venue_info": {
+      "name": "Pottsgrove Manor, 100 W King St, Pottstown",
+      "location": {
+        "lat": 40.248,
+        "lng": -75.6607
+      }
+    },
+    "raw_date_string": "Feb 13, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "History",
+        "Hands-On",
+        "Registration Required"
+      ],
+      "price": "$15",
+      "time": "11:00 AM - 3:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://happeningnext.com/event/stir-simmer-sweeten-a-colonial-treats-workshop-eid3a0eh3nskr"
+  },
+  {
+    "id": "discovered_sorcerycon_4_20270218",
+    "type": "event",
+    "title": "SorceryCon 4",
+    "venue_info": {
+      "name": "Valley Forge Casino Resort, 1160 1st Ave, King of Prussia",
+      "location": {
+        "lat": 40.0935,
+        "lng": -75.4117
+      }
+    },
+    "raw_date_string": "Feb 18 - 21, 2027",
+    "attributes": {
+      "category": "Expo",
+      "vibes": [
+        "Gaming",
+        "Card Games",
+        "Convention"
+      ],
+      "price": "$55+",
+      "time": "Opens 10:00 AM Thursday"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventbrite.com/e/sorcerycon-4-tickets-1990656270492"
+  },
+  {
+    "id": "discovered_sfma_designer_bag_bingo_20270219",
+    "type": "event",
+    "title": "Spring-Ford Music Association Designer Purse Bingo",
+    "venue_info": {
+      "name": "Royersford Fire Department Banquet Hall, 269 Green St, Royersford",
+      "location": {
+        "lat": 40.1837,
+        "lng": -75.5385
+      }
+    },
+    "raw_date_string": "Feb 19, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Bingo",
+        "Fundraiser"
+      ],
+      "price": "Check Link",
+      "time": "6:00 PM - 10:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://happeningnext.com/event/sfma-designer-bag-bingo-eid3a0eg7crh5"
+  },
+  {
+    "id": "discovered_gem_hayley_jane_20270219",
+    "type": "event",
+    "title": "Hayley Jane Band with The Full",
+    "venue_info": {
+      "name": "The Gem Music Hall, 66 N Main St, Spring City",
+      "location": {
+        "lat": 40.1782,
+        "lng": -75.5478
+      }
+    },
+    "raw_date_string": "Feb 19, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music",
+        "Spring City"
+      ],
+      "price": "$15+",
+      "time": "8:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.thegemspringcity.com/event-details/hayley-jane-band-with-the-full"
   }
 ]
