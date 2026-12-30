@@ -80,6 +80,8 @@ Feed settings (all but id, format and url are optional):
                     ("Sold out.", "members only"); tribe and ics feeds
   strip_title       regex cut out of every title ("Young Chefs, Feb 21")
   late_shows        true: 9 PM to midnight is one evening, not a two day run
+  exclude_link      regex on an event's own address, for one that is full or
+                    not open to all when the feed doesn't say so
   skip_dates        ["2027-06-09"] days left out, when the organizer's own
                     pages disagree about them
   run_ends          {regex: "2027-02-14"} the earlier last day, when a show's
@@ -732,6 +734,7 @@ def select_items(items, feed, today=None):
     where_re = re.compile(feed['require_location'], re.I) if feed.get('require_location') else None
 
     skip_dates = set(feed.get('skip_dates') or [])
+    link_re = re.compile(feed['exclude_link'], re.I) if feed.get('exclude_link') else None
     kept = []
     for it in items:
         for pattern, last_day in (feed.get('run_ends') or {}).items():
@@ -744,6 +747,7 @@ def select_items(items, feed, today=None):
                 or _ONLINE.search(it.get('location', ''))
                 or (include and not cats & include) or (cats & exclude)
                 or it['start'].strftime('%Y-%m-%d') in skip_dates
+                or (link_re and link_re.search(it.get('link') or ''))
                 or (title_re and title_re.search(it['title']))
                 or (text_re and text_re.search(it.get('text') or ''))
                 or (where_re and not where_re.search(it.get('location', '')))):

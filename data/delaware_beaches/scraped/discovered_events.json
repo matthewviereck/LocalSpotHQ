@@ -826,5 +826,81 @@
       "image": ""
     },
     "action_link": "https://seashorestriders.com/race-schedule/13th-rehoboth-beach-firefightin-5krehoboth-beach-de"
+  },
+  {
+    "id": "discovered_family_anchor_drop_20261231",
+    "type": "event",
+    "title": "16th Annual Family Friendly Anchor Drop",
+    "venue_info": {
+      "name": "Lightship Overfalls, 219 Pilottown Rd, Lewes",
+      "location": {
+        "lat": 38.778,
+        "lng": -75.1413
+      }
+    },
+    "raw_date_string": "Dec 31, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family",
+        "Outdoor"
+      ],
+      "price": "",
+      "time": "5:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://overfalls.org/event/16th-annual-family-friendly-anchor-drop/"
+  },
+  {
+    "id": "discovered_midnight_anchor_drop_20261231",
+    "type": "event",
+    "title": "16th Annual Midnight Anchor Drop",
+    "venue_info": {
+      "name": "Lightship Overfalls, 219 Pilottown Rd, Lewes",
+      "location": {
+        "lat": 38.778,
+        "lng": -75.1413
+      }
+    },
+    "raw_date_string": "Dec 31, 2026",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Outdoor"
+      ],
+      "price": "",
+      "time": "11:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://overfalls.org/event/16th-annual-midnight-anchor-drop/"
+  },
+  {
+    "id": "discovered_race_into_the_new_year_20261231",
+    "type": "event",
+    "title": "Race Into the New Year 5K and Kids Dash",
+    "venue_info": {
+      "name": "Rehoboth Beach Bandstand, Rehoboth Ave, Rehoboth Beach",
+      "location": {
+        "lat": 38.7166,
+        "lng": -75.0766
+      }
+    },
+    "raw_date_string": "Dec 31, 2026",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Outdoor"
+      ],
+      "price": "",
+      "time": "12:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://seashorestriders.com/race-schedule/22nd-race-new-year-5k-kids-dashrehoboth-beach-de"
   }
 ]

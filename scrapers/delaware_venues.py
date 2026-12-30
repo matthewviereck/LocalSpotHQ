@@ -217,10 +217,16 @@ def join_runs(items, gap_days=1):
                 last['end'] = day.replace(hour=0, minute=0)
             if it['start'].time() != last['start'].time():
                 last['all_day'] = True
+            last['shows'].append(it['start'])
             continue
+        it['shows'] = [it['start']]
         open_runs[it['title'].lower()] = it
         out.append(it)
-    return out
+    # Two shows on a single day keep their own times, to be listed together.
+    return [{**it, 'start': s, 'all_day': False} if len(starts) > 1 else it
+            for it in out
+            for starts in ([it['start']] if it['end'] else sorted(set(it['shows'])),)
+            for s in starts]
 
 
 def milton_theatre(feed, get):

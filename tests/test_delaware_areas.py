@@ -164,7 +164,8 @@ class FeedSettings(unittest.TestCase):
         feed = {'id': 'f', 'format': 'reader', 'url': 'https://m.org/', 'state': 'DE',
                 'venue': {'name': 'Hall', 'lat': 38.72, 'lng': -75.08}, 'horizon_days': 300,
                 'run_ends': {'lady day': '2027-02-28'}, 'run_time_label': 'Select dates',
-                'skip_dates': ['2027-06-09']}
+                'skip_dates': ['2027-06-09'], 'exclude_link': r'/event/77$'}
+        items.append({**items[0], 'title': 'Full class', 'link': 'https://m.org/event/77'})
         events = cf.build_events(items, feed, datetime(2027, 1, 4))[0]
         self.assertEqual([(e['title'], e['raw_date_string'], e['attributes']['time'])
                           for e in events], [('Lady Day', 'Feb 5 - 28, 2027', 'Select dates')])

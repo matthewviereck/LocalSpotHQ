@@ -498,7 +498,8 @@
     "raw_date_string": "Feb 13, 2027",
     "attributes": {
       "category": "Live Music",
-      "vibes": []
+      "vibes": [],
+      "time": "7:30 PM"
     },
     "media": {
       "image": ""
@@ -519,7 +520,8 @@
     "raw_date_string": "Mar 7, 2027",
     "attributes": {
       "category": "Live Music",
-      "vibes": []
+      "vibes": [],
+      "time": "3 PM"
     },
     "media": {
       "image": ""
@@ -544,7 +546,8 @@
         "Free",
         "Family"
       ],
-      "price": "Free"
+      "price": "Free",
+      "time": "3 PM"
     },
     "media": {
       "image": ""
@@ -565,7 +568,8 @@
     "raw_date_string": "May 23, 2027",
     "attributes": {
       "category": "Live Music",
-      "vibes": []
+      "vibes": [],
+      "time": "3 PM"
     },
     "media": {
       "image": ""
@@ -610,7 +614,7 @@
       "category": "Sports",
       "vibes": [],
       "time": "10 AM",
-      "price": "$35"
+      "price": ""
     },
     "media": {
       "image": ""

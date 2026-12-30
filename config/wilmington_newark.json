@@ -217,7 +217,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -264,7 +265,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -311,7 +313,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -358,7 +361,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -408,7 +412,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -455,7 +460,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -502,7 +508,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -549,7 +556,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -596,7 +604,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -643,7 +652,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -682,7 +692,8 @@
           },
           "join_same_day": true,
           "late_shows": true,
-          "exclude_text": "\\bsold[ -]out\\b|\\bmembers?[ -]only\\b|exclusively for members|\\bwait ?list only\\b"
+          "exclude_text": "\\bsold[ -]out\\b|\\bmembers?[ -]only\\b|exclusively for members|\\bwait ?list only\\b",
+          "exclude_link": "pyle-the-pre-raphaelites-with-katherine-feldkamp/?$|gallery-talk-transcendent"
         }
       }
     },
@@ -1122,7 +1133,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -1164,7 +1176,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -1206,7 +1219,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -1248,7 +1262,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -1290,7 +1305,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -1329,7 +1345,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -1367,7 +1384,8 @@
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
           "title_fixes": {
             "( ": "("
-          }
+          },
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },

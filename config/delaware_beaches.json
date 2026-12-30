@@ -141,7 +141,7 @@
           "crawl_delay": 10,
           "horizon_days": 240,
           "max_repeats": 2,
-          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|dart coun|dar chapter|daughters of the american revolution|jewelry$|papa'?s corner|prose & cons|java with jill|seabrook|^hold\\b|quilt guild",
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|dart coun|dar chapter|daughters of the american revolution|jewelry$|papa'?s corner|prose & cons|java with jill|seabrook|cozy movie night|vision board|^card making$|^jewelry making class$|beginner mixed media watercolor|^hold\\b|quilt guild",
           "category_map": {
             "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
             "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
@@ -157,6 +157,10 @@
             "lat": 38.5932,
             "lng": -75.296
           },
+          "title_fixes": {
+            "5K race": "Georgetown Library 5K and 1 Mile Walk",
+            "( ": "("
+          },
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
@@ -166,9 +170,7 @@
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
           },
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
-          "title_fixes": {
-            "( ": "("
-          }
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -186,7 +188,7 @@
           "crawl_delay": 10,
           "horizon_days": 240,
           "max_repeats": 2,
-          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|procraftinators|baby friday|roots & shoots|topical seminars|tools for tots|childhood lead|when to claim|^hold\\b|quilt guild",
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|procraftinators|baby friday|roots & shoots|topical seminars|tools for tots|childhood lead|when to claim|cozy movie night|vision board|^card making$|^jewelry making class$|beginner mixed media watercolor|^hold\\b|quilt guild",
           "category_map": {
             "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
             "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
@@ -211,6 +213,10 @@
               "lng": -75.1457
             }
           ],
+          "title_fixes": {
+            "5K race": "Georgetown Library 5K and 1 Mile Walk",
+            "( ": "("
+          },
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
@@ -220,9 +226,7 @@
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
           },
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
-          "title_fixes": {
-            "( ": "("
-          }
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -240,7 +244,7 @@
           "crawl_delay": 10,
           "horizon_days": 240,
           "max_repeats": 2,
-          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|movie discussion|flick clique|^hold\\b|quilt guild",
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|movie discussion|flick clique|cozy movie night|vision board|^card making$|^jewelry making class$|beginner mixed media watercolor|^hold\\b|quilt guild",
           "category_map": {
             "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
             "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
@@ -256,6 +260,10 @@
             "lat": 38.7158,
             "lng": -75.0828
           },
+          "title_fixes": {
+            "5K race": "Georgetown Library 5K and 1 Mile Walk",
+            "( ": "("
+          },
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
@@ -265,9 +273,7 @@
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
           },
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
-          "title_fixes": {
-            "( ": "("
-          }
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -285,7 +291,7 @@
           "crawl_delay": 10,
           "horizon_days": 240,
           "max_repeats": 2,
-          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|feelings rock|puzzle swap|serving those who served|hidden costs of aging|winter reading bingo|^hold\\b|quilt guild",
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|feelings rock|puzzle swap|serving those who served|hidden costs of aging|winter reading bingo|cozy movie night|vision board|^card making$|^jewelry making class$|beginner mixed media watercolor|^hold\\b|quilt guild",
           "category_map": {
             "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
             "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
@@ -301,6 +307,10 @@
             "lat": 38.5355,
             "lng": -75.0624
           },
+          "title_fixes": {
+            "5K race": "Georgetown Library 5K and 1 Mile Walk",
+            "( ": "("
+          },
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
@@ -310,9 +320,7 @@
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
           },
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
-          "title_fixes": {
-            "( ": "("
-          }
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -330,7 +338,7 @@
           "crawl_delay": 10,
           "horizon_days": 240,
           "max_repeats": 2,
-          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|wagamons|town of milton|dnrec|natural resources|justice league|property|prop\\. mgmt|iep basics|girls who read|budgeting|milton theatre class|disaster assistance|cpr|^hold\\b|quilt guild",
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|wagamons|town of milton|dnrec|natural resources|justice league|property|prop\\. mgmt|iep basics|girls who read|budgeting|milton theatre class|disaster assistance|cpr|cozy movie night|vision board|^card making$|^jewelry making class$|beginner mixed media watercolor|^hold\\b|quilt guild",
           "category_map": {
             "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
             "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
@@ -346,6 +354,10 @@
             "lat": 38.7787,
             "lng": -75.311
           },
+          "title_fixes": {
+            "5K race": "Georgetown Library 5K and 1 Mile Walk",
+            "( ": "("
+          },
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
@@ -355,9 +367,7 @@
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
           },
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
-          "title_fixes": {
-            "( ": "("
-          }
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -375,7 +385,7 @@
           "crawl_delay": 10,
           "horizon_days": 240,
           "max_repeats": 2,
-          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|dsamh|ksi program|^hold\\b|quilt guild",
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|dsamh|ksi program|cozy movie night|vision board|^card making$|^jewelry making class$|beginner mixed media watercolor|^hold\\b|quilt guild",
           "category_map": {
             "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
             "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
@@ -391,6 +401,10 @@
             "lat": 38.6874,
             "lng": -75.387
           },
+          "title_fixes": {
+            "5K race": "Georgetown Library 5K and 1 Mile Walk",
+            "( ": "("
+          },
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
@@ -400,9 +414,7 @@
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
           },
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
-          "title_fixes": {
-            "( ": "("
-          }
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -420,7 +432,7 @@
           "crawl_delay": 10,
           "horizon_days": 240,
           "max_repeats": 2,
-          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|^hold\\b|quilt guild",
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|cozy movie night|vision board|^card making$|^jewelry making class$|beginner mixed media watercolor|^hold\\b|quilt guild",
           "category_map": {
             "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
             "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
@@ -436,6 +448,10 @@
             "lat": 38.5173,
             "lng": -75.2346
           },
+          "title_fixes": {
+            "5K race": "Georgetown Library 5K and 1 Mile Walk",
+            "( ": "("
+          },
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
@@ -445,9 +461,7 @@
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
           },
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
-          "title_fixes": {
-            "( ": "("
-          }
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -465,7 +479,7 @@
           "crawl_delay": 10,
           "horizon_days": 240,
           "max_repeats": 2,
-          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|readers club|cookbook club|medicare|^hold\\b|quilt guild",
+          "exclude_title": "closed|closing|library open|no meeting|cancel|set[- ]?up|disassembly|private|appointment|tutor|office hours|\\bmeeting\\b|board of|commission|council|committee|\\bhoa\\b|\\bpoa\\b|\\bcoa\\b|owners'? association|homeowner|story ?time|storytime|baby|toddler|little learners|playdate|yoga|tai chi|zumba|exercise|sculpt|line dancing|knit|crochet|stix|mah ?jongg|bridge club|chess club|dungeons|d&d|book club|book discussion|books discussion|film discussion|discussion group|cooks & books|pints & pages|ideas after hours|writing club|writing group|writers|freewrite|support group|grief|counsel|diabetes|blood (?:bank|pressure|drive)|mammo|vision screening|naloxone|teleservice|department of labor|tabletop|table in the lobby|lobby table|information table|lobby exhibit|aarp|tax aide|\\btax(?:es)?\\b|retirement|medicare|estate planning|elder law|register of wills|\\besl\\b|ged\\b|clases|asl class|computer|smartphone|tech (?:help|class)|homeschool|parents as teachers|girl scout|troop|women'?s club|\\baa\\b|training|online ?\\||virtual|webinar|paws|read to the dogs|grab (?:&|and) go|take[- ]and[- ]make|scavenger hunt|donations intake|bags (?:2|to) mats|whiteboard|bni|networking|\\bhob\\b|foundation$|behavioral health|gift distribution|job fair|dine (?:&|and|to) donate|literacy delaware|osher|proof|democratic|republican|poss\\.|readers club|cookbook club|medicare|cozy movie night|vision board|^card making$|^jewelry making class$|beginner mixed media watercolor|^hold\\b|quilt guild",
           "category_map": {
             "family|kids|children|teen|tween|grade|crafty|lego": "Kids & Family",
             "concert|musical|songs|sing along|music of|doo-wop": "Live Music",
@@ -481,6 +495,10 @@
             "lat": 38.4592,
             "lng": -75.2206
           },
+          "title_fixes": {
+            "5K race": "Georgetown Library 5K and 1 Mile Walk",
+            "( ": "("
+          },
           "join_same_day": true,
           "late_shows": true,
           "recase": true,
@@ -490,9 +508,7 @@
             "\\bkids?\\b|\\bteens?\\b|\\btweens?\\b|\\blego\\b|\\bfamily\\b|storymakers|snowflake cards": "Kids & Family"
           },
           "exclude_text": "conducted through zoom|this is an online event|room needed all day",
-          "title_fixes": {
-            "( ": "("
-          }
+          "exclude_link": "/event/(?:17394788|18176697|18009041|15667868|18072140|18036459|17913333|17334100|16903655|17615684|16218603|18213874|17986308|17943164)(?:$|[/?])"
         }
       }
     },
@@ -685,7 +701,7 @@
           "vibes": [
             "History"
           ],
-          "exclude_title": "volunteer|board|meeting|private",
+          "exclude_title": "volunteer|board|meeting|private|anchor drop",
           "may_be_empty": true,
           "venue": {
             "name": "Lightship Overfalls, 219 Pilottown Rd, Lewes",
