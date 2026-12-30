@@ -52,6 +52,8 @@ $AREAS = [
     ['slug' => 'phoenixville', 'name' => 'Phoenixville', 'aliases' => ['phoenixville']],
     ['slug' => 'west-chester', 'name' => 'West Chester', 'aliases' => ['west-chester', 'west_chester', 'west chester']],
     ['slug' => 'main-line', 'name' => 'Main Line', 'aliases' => ['main-line', 'main_line', 'main line']],
+    ['slug' => 'wilmington-newark', 'name' => 'Wilmington and Newark', 'aliases' => ['wilmington-newark', 'wilmington_newark', 'wilmington and newark']],
+    ['slug' => 'delaware-beaches', 'name' => 'Delaware Beaches', 'aliases' => ['delaware-beaches', 'delaware_beaches', 'delaware beaches']],
 ];
 
 $opts = ['dry-run' => false, 'to' => '', 'area' => ''];

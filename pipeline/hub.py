@@ -27,13 +27,14 @@ sys.path.insert(0, PROJECT_ROOT)
 from pipeline.analytics import GA_SNIPPET
 from pipeline.brand import SITE_NAME, website
 from pipeline.feeds import _event_date, _event_end
-from pipeline.geo import derive_tagline
+from pipeline.geo import derive_tagline, state_code
 from pipeline.hubmap import background, map_data
 from pipeline.livedates import DATES_JS
 from pipeline.sections import area_point, kids_on, snow_box_on, weather_on
 
 SITE_URL = 'https://www.localspothq.com/'
-REGION = 'Chester County and the Main Line'
+REGION = 'Chester County, the Main Line and Delaware'
+SHORT_REGION = 'Pennsylvania and Delaware'   # beside the logo, where a phone has little room
 CONTACT = 'contact@localspothq.com'
 EVENTS_PER_TOWN = 3
 UNDATED = 9e9
@@ -59,6 +60,7 @@ def area_block(area_id):
         'tagline': derive_tagline(events, config) or config.get('tagline', ''),
         'said': (config.get('in_phrase') or '').partition(' ')[2],
         'events': events,
+        'state': state_code(config), 'map_edge': bool(config.get('map_edge')),
         'towns': config.get('towns') or [], 'hidden': config.get('hide_sections') or [],
         'kids': kids_on(config), 'weather': weather_on(config), 'snow': snow_box_on(config),
         'point': area_point(config),
@@ -171,6 +173,8 @@ def _template(name):
 def _places(blocks):
     """Town areas as said in a sentence: "Phoenixville and the Main Line"."""
     names = [b.get('said') or b['name'] for b in blocks]
+    if any(' and ' in n for n in names) and len(names) > 1:   # "..., Wilmington and Newark, and the Delaware Beaches"
+        return ', '.join(names[:-1]) + ', and ' + names[-1]
     return ' and '.join(names) if len(names) <= 2 else ', '.join(names[:-1]) + ' and ' + names[-1]
 
 
@@ -216,7 +220,9 @@ def render_hub(blocks, today=None):
     today = today or date.today()
     joined = _places(blocks)
     title = f"What's on in {REGION} this week | LocalSpot"
-    description = (f"Events in {joined}, PA, gathered from the venues every morning: "
+    states = {b.get('state', 'PA') for b in blocks}
+    where = f"in {joined}, PA" if states <= {'PA'} else f"around {joined}"
+    description = (f"Events {where}, gathered from the venues every morning: "
                    f"concerts, markets, festivals, shows, and things to do this weekend.")
     dateline = today.strftime('%A, %B %d').replace(' 0', ' ')
     options = ''.join(f'<option value="{_html.escape(b["name"])}">{_html.escape(b["name"])}</option>' for b in blocks)
@@ -289,7 +295,7 @@ footer a {{ color: var(--ink-soft); }}
 <header class="topbar">
     <div class="topbar-in">
         <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>LocalSpot</a>
-        <span class="brand-town">{_html.escape(REGION)}</span>
+        <span class="brand-town">{_html.escape(SHORT_REGION)}</span>
         <div class="topbar-actions">
             <a class="btn btn-sm" href="/submit.html">Submit</a>
         </div>

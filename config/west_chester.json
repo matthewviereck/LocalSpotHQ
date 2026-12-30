@@ -22,7 +22,7 @@
   "region": "Route 30 & the Brandywine",
   "geo": {
     "radius_miles": 6,
-    "neighbors": ["main_line"],
+    "neighbors": ["main_line", "wilmington_newark"],
     "tagline_towns": 5
   },
   "towns": [

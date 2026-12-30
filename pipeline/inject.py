@@ -142,6 +142,22 @@ def _build_structured_data(area_config, events):
     return "\n    ".join(blocks)
 
 
+def weather_place(area_config):
+    """The page script that finds where to read the weather for.
+
+    By default the page looks the area up by name. That finds Newark, New
+    Jersey and Wilmington, North Carolina, so an area whose name belongs to a
+    bigger place elsewhere sets "weather": {"lat": .., "lng": ..}.
+    """
+    spot = area_config.get('weather')
+    if spot:
+        return (f'Promise.resolve({{ results: [{{ latitude: {float(spot["lat"])}, '
+                f'longitude: {float(spot["lng"])} }}] }})')
+    return ('fetch("https://geocoding-api.open-meteo.com/v1/search?name="\n'
+            '            + encodeURIComponent(AREA) + "&count=1&countryCode=US")\n'
+            '            .then(r => r.json())')
+
+
 def inject_all_data(events_file, dining_file, outings_file, plans_file,
                     template_file, output_file, area_config=None, news_file=None,
                     guides_file=None, town_file=None, cases_file=None):
@@ -188,6 +204,7 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
         replacements = {
             '{{AREA_NAME}}': area_config.get('name', ''),
             '{{NEAR_AREA}}': in_area(area_config, 'near'),
+            '{{WEATHER_PLACE}}': weather_place(area_config),
             '{{HIDE_SECTIONS}}': json.dumps(area_config.get('hide_sections', [])),
             '{{WHATS_ON}}': whats_on(area_config),
             '{{AREA_LABEL}}': cluster_label(area_config),

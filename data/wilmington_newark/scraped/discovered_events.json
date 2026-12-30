@@ -1,0 +1,697 @@
+[
+  {
+    "id": "discovered_other_world_20270217",
+    "type": "event",
+    "title": "Other World",
+    "venue_info": {
+      "name": "Delaware Theatre Company, 200 Water St, Wilmington",
+      "location": {
+        "lat": 39.7379,
+        "lng": -75.5549
+      }
+    },
+    "raw_date_string": "Feb 17 - Mar 7, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Theater"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.delawaretheatre.org/26-27season"
+  },
+  {
+    "id": "discovered_clyde_s_20270414",
+    "type": "event",
+    "title": "Clyde's",
+    "venue_info": {
+      "name": "Delaware Theatre Company, 200 Water St, Wilmington",
+      "location": {
+        "lat": 39.7379,
+        "lng": -75.5549
+      }
+    },
+    "raw_date_string": "Apr 14 - May 2, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Theater"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.delawaretheatre.org/26-27season"
+  },
+  {
+    "id": "discovered_nunsense_20270122",
+    "type": "event",
+    "title": "Nunsense",
+    "venue_info": {
+      "name": "Wilmington Drama League, 10 W Lea Blvd, Wilmington",
+      "location": {
+        "lat": 39.7617,
+        "lng": -75.5213
+      }
+    },
+    "raw_date_string": "Jan 22 - 31, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Theater"
+      ],
+      "price": "$25"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.wilmingtondramaleague.org/tickets"
+  },
+  {
+    "id": "discovered_umphrey_s_mcgee_fresh_cut_2027_20270211",
+    "type": "event",
+    "title": "Umphrey's McGee: Fresh Cut 2027",
+    "venue_info": {
+      "name": "The Queen, 500 N Market St, Wilmington",
+      "location": {
+        "lat": 39.7411,
+        "lng": -75.5503
+      }
+    },
+    "raw_date_string": "Feb 11, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Live Music"
+      ],
+      "time": "8:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://thequeenwilmington.com/events/umphreys-mcgee-fresh-cut-2027/"
+  },
+  {
+    "id": "discovered_kid_inventors_weekend_2027_20270213",
+    "type": "event",
+    "title": "Kid Inventors' Weekend 2027",
+    "venue_info": {
+      "name": "Hagley Museum and Library, 200 Hagley Creek Rd, Wilmington",
+      "location": {
+        "lat": 39.7749,
+        "lng": -75.5778
+      }
+    },
+    "raw_date_string": "Feb 13 - 15, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family Friendly"
+      ],
+      "time": "10:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.hagley.org/calendar/kid-inventors-weekend-2027"
+  },
+  {
+    "id": "discovered_hagley_s_5k_along_the_brandywine_20270424",
+    "type": "event",
+    "title": "Hagley's 5k Along The Brandywine",
+    "venue_info": {
+      "name": "Hagley Library entrance, 298 Buck Rd, Wilmington",
+      "location": {
+        "lat": 39.7749,
+        "lng": -75.5778
+      }
+    },
+    "raw_date_string": "Apr 24, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Outdoor"
+      ],
+      "time": "8:30 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.hagley.org/calendar/hagleys-5k-along-brandywine-1"
+  },
+  {
+    "id": "discovered_delaware_running_festival_20270418",
+    "type": "event",
+    "title": "Delaware Running Festival",
+    "venue_info": {
+      "name": "Tubman Garrett Riverfront Park, Wilmington",
+      "location": {
+        "lat": 39.7366,
+        "lng": -75.5525
+      }
+    },
+    "raw_date_string": "Apr 18, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Outdoor"
+      ],
+      "time": "7:00 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.delawaremarathon.org/"
+  },
+  {
+    "id": "discovered_new_castle_easter_parade_20270328",
+    "type": "event",
+    "title": "New Castle Easter Parade",
+    "venue_info": {
+      "name": "The Green, New Castle",
+      "location": {
+        "lat": 39.6598,
+        "lng": -75.5636
+      }
+    },
+    "raw_date_string": "Mar 28, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Community"
+      ],
+      "time": "1:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://newcastlecity.delaware.gov/events-happenings/"
+  },
+  {
+    "id": "discovered_separation_day_kickoff_party_20270611",
+    "type": "event",
+    "title": "Separation Day Kickoff Party",
+    "venue_info": {
+      "name": "Old New Castle, center of town",
+      "location": {
+        "lat": 39.6598,
+        "lng": -75.5636
+      }
+    },
+    "raw_date_string": "Jun 11, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Community",
+        "Free"
+      ],
+      "time": "6:00 PM",
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://newcastlecity.delaware.gov/events-happenings/"
+  },
+  {
+    "id": "discovered_separation_day_festival_parade_and_fireworks_20270612",
+    "type": "event",
+    "title": "Separation Day Parade, Festival and Fireworks",
+    "venue_info": {
+      "name": "Delaware St and Battery Park, New Castle",
+      "location": {
+        "lat": 39.6578,
+        "lng": -75.5646
+      }
+    },
+    "raw_date_string": "Jun 12, 2027",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Outdoor",
+        "Free"
+      ],
+      "time": "12:00 PM",
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://newcastlecity.delaware.gov/events-happenings/"
+  },
+  {
+    "id": "discovered_fourth_of_july_bell_ringing_ceremony_immanuel_episcopal_church_20270704",
+    "type": "event",
+    "title": "Fourth of July Bell Ringing Ceremony, Immanuel Episcopal Church",
+    "venue_info": {
+      "name": "The Green, New Castle",
+      "location": {
+        "lat": 39.6598,
+        "lng": -75.5636
+      }
+    },
+    "raw_date_string": "Jul 4, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Community"
+      ],
+      "time": "1:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://newcastlecity.delaware.gov/events-happenings/"
+  },
+  {
+    "id": "discovered_art_on_the_green_20270925",
+    "type": "event",
+    "title": "Art on the Green",
+    "venue_info": {
+      "name": "Battery Park, New Castle",
+      "location": {
+        "lat": 39.6578,
+        "lng": -75.5646
+      }
+    },
+    "raw_date_string": "Sep 25, 2027",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Outdoor"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://newcastlecity.delaware.gov/events-happenings/"
+  },
+  {
+    "id": "discovered_brandywine_spring_festival_of_the_arts_20270522",
+    "type": "event",
+    "title": "Brandywine Spring Festival of the Arts",
+    "venue_info": {
+      "name": "Siegel JCC, 101 Garden of Eden Rd, Wilmington",
+      "location": {
+        "lat": 39.8096,
+        "lng": -75.5541
+      }
+    },
+    "raw_date_string": "May 22 - 23, 2027",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Outdoor"
+      ],
+      "time": "10:00 AM",
+      "price": "$5"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brandywinearts.com/festival/spring"
+  },
+  {
+    "id": "discovered_brandywine_festival_of_the_arts_20270911",
+    "type": "event",
+    "title": "Brandywine Festival of the Arts",
+    "venue_info": {
+      "name": "Brandywine Park, Wilmington",
+      "location": {
+        "lat": 39.7561,
+        "lng": -75.5496
+      }
+    },
+    "raw_date_string": "Sep 11 - 12, 2027",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Outdoor"
+      ],
+      "time": "10:00 AM",
+      "price": "$5"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brandywinearts.com/festival/fall"
+  },
+  {
+    "id": "discovered_mario_kart_tournament_20261230",
+    "type": "event",
+    "title": "Mario Kart Tournament",
+    "venue_info": {
+      "name": "Siegel JCC, 101 Garden of Eden Rd, Wilmington",
+      "location": {
+        "lat": 39.8096,
+        "lng": -75.5541
+      }
+    },
+    "raw_date_string": "Dec 30, 2026",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family Friendly"
+      ],
+      "time": "6:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.siegeljcc.org/events/2026/12/30/events/mario-kart-tournament/"
+  },
+  {
+    "id": "discovered_tu_b_shvat_festival_20270124",
+    "type": "event",
+    "title": "Tu B'Shvat Festival",
+    "venue_info": {
+      "name": "Siegel JCC, 101 Garden of Eden Rd, Wilmington",
+      "location": {
+        "lat": 39.8096,
+        "lng": -75.5541
+      }
+    },
+    "raw_date_string": "Jan 24, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family Friendly"
+      ],
+      "time": "2:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.siegeljcc.org/events/2027/01/24/events/tu-b-shvat-festival/"
+  },
+  {
+    "id": "discovered_ud_6wire_20270221",
+    "type": "event",
+    "title": "Master Players: 6-WIRE and Friends",
+    "venue_info": {
+      "name": "Gore Recital Hall, Roselle Center for the Arts, 110 Orchard Rd, Newark",
+      "location": {
+        "lat": 39.6789,
+        "lng": -75.7567
+      }
+    },
+    "raw_date_string": "Feb 21, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "College"
+      ],
+      "time": "3 PM",
+      "price": "$35"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.udel.edu/udaily/2026/september/master-players-season-opens-october-3/"
+  },
+  {
+    "id": "discovered_ud_bravo_delaware_20270321",
+    "type": "event",
+    "title": "Master Players: Bravo! Delaware",
+    "venue_info": {
+      "name": "Gore Recital Hall, Roselle Center for the Arts, 110 Orchard Rd, Newark",
+      "location": {
+        "lat": 39.6789,
+        "lng": -75.7567
+      }
+    },
+    "raw_date_string": "Mar 21, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "College"
+      ],
+      "time": "3 PM",
+      "price": "$35"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.udel.edu/udaily/2026/september/master-players-season-opens-october-3/"
+  },
+  {
+    "id": "discovered_ud_strings_serenity_20270424",
+    "type": "event",
+    "title": "Master Players: Strings of Serenity, solo harp recital by Emily Levin",
+    "venue_info": {
+      "name": "Gore Recital Hall, Roselle Center for the Arts, 110 Orchard Rd, Newark",
+      "location": {
+        "lat": 39.6789,
+        "lng": -75.7567
+      }
+    },
+    "raw_date_string": "Apr 24, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "College"
+      ],
+      "time": "3 PM",
+      "price": "$35"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.udel.edu/udaily/2026/september/master-players-season-opens-october-3/"
+  },
+  {
+    "id": "discovered_ud_ag_day_20270424",
+    "type": "event",
+    "title": "University of Delaware Ag Day",
+    "venue_info": {
+      "name": "College of Agriculture and Natural Resources, 531 S College Ave, Newark",
+      "location": {
+        "lat": 39.6666,
+        "lng": -75.7527
+      }
+    },
+    "raw_date_string": "Apr 24, 2027",
+    "attributes": {
+      "category": "Festival",
+      "vibes": [
+        "Family"
+      ]
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.udel.edu/academics/colleges/canr/about/agday/"
+  },
+  {
+    "id": "discovered_nso_chamber_20270213",
+    "type": "event",
+    "title": "Newark Symphony Orchestra: Chamber Concert",
+    "venue_info": {
+      "name": "Newark United Methodist Church, 69 E Main St, Newark",
+      "location": {
+        "lat": 39.6832,
+        "lng": -75.7506
+      }
+    },
+    "raw_date_string": "Feb 13, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [],
+      "time": "7:30 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.newarksymphony.org/"
+  },
+  {
+    "id": "discovered_nso_march_20270307",
+    "type": "event",
+    "title": "Newark Symphony Orchestra: Symphony Concert",
+    "venue_info": {
+      "name": "The Independence School, 1300 Paper Mill Rd, Newark",
+      "location": {
+        "lat": 39.7498,
+        "lng": -75.7086
+      }
+    },
+    "raw_date_string": "Mar 7, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [],
+      "time": "3 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.newarksymphony.org/"
+  },
+  {
+    "id": "discovered_nso_family_20270418",
+    "type": "event",
+    "title": "Newark Symphony Orchestra: FREE Family Concert",
+    "venue_info": {
+      "name": "Newark Charter Senior High School, Newark",
+      "location": {
+        "lat": 39.6539,
+        "lng": -75.7868
+      }
+    },
+    "raw_date_string": "Apr 18, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Free",
+        "Family"
+      ],
+      "price": "Free",
+      "time": "3 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.newarksymphony.org/"
+  },
+  {
+    "id": "discovered_nso_may_20270523",
+    "type": "event",
+    "title": "Newark Symphony Orchestra: Symphony Concert",
+    "venue_info": {
+      "name": "The Independence School, 1300 Paper Mill Rd, Newark",
+      "location": {
+        "lat": 39.7498,
+        "lng": -75.7086
+      }
+    },
+    "raw_date_string": "May 23, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [],
+      "time": "3 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.newarksymphony.org/"
+  },
+  {
+    "id": "discovered_first_state_half_20270320",
+    "type": "event",
+    "title": "First State Half Marathon & 10K",
+    "venue_info": {
+      "name": "Deer Park Tavern, 108 W Main St, Newark",
+      "location": {
+        "lat": 39.6833,
+        "lng": -75.7568
+      }
+    },
+    "raw_date_string": "Mar 20, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "time": "8 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://runsignup.com/Race/DE/Newark/FirstStateHalfMarathon"
+  },
+  {
+    "id": "discovered_hoppy_new_year_5k_20270101",
+    "type": "event",
+    "title": "Hoppy New Year 5K",
+    "venue_info": {
+      "name": "2548 Glasgow Ave, Glasgow",
+      "location": {
+        "lat": 39.6007,
+        "lng": -75.7436
+      }
+    },
+    "raw_date_string": "Jan 1, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "time": "10 AM",
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://runsignup.com/Race/DE/Newark/HangoverHelper5K"
+  },
+  {
+    "id": "discovered_ddc_coppelia_20270508",
+    "type": "event",
+    "title": "Delaware Dance Company: Coppelia",
+    "venue_info": {
+      "name": "Mitchell Hall, University of Delaware, Newark",
+      "location": {
+        "lat": 39.6805,
+        "lng": -75.7527
+      }
+    },
+    "raw_date_string": "May 8, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Dance"
+      ],
+      "time": "2 PM & 7 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.delawaredancecompany.org/ddc-performnace-season"
+  },
+  {
+    "id": "discovered_noon_years_eve_20261231",
+    "type": "event",
+    "title": "Noon Years Eve at Autumn Arch",
+    "venue_info": {
+      "name": "Autumn Arch Beer Project, 810 Pencader Dr, Newark",
+      "location": {
+        "lat": 39.6115,
+        "lng": -75.7697
+      }
+    },
+    "raw_date_string": "Dec 31, 2026",
+    "attributes": {
+      "category": "Food & Drink",
+      "vibes": [
+        "Brewery"
+      ],
+      "time": "10 AM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.autumnarch.com/"
+  },
+  {
+    "id": "discovered_24_hour_playwriting_festival_20270306",
+    "type": "event",
+    "title": "24-Hour Playwriting Festival",
+    "venue_info": {
+      "name": "Chapel Street Players, 643 Creek View Rd, Newark",
+      "location": {
+        "lat": 39.6894,
+        "lng": -75.7447
+      }
+    },
+    "raw_date_string": "Mar 06, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [
+        "Theater"
+      ],
+      "price": "",
+      "time": "8 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://chapelstreetplayers.org/24-hour-playwriting-festival/"
+  }
+]

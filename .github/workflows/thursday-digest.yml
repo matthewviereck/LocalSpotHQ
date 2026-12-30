@@ -24,7 +24,7 @@ on:
         type: string
         default: ''
       area:
-        description: 'Only this area slug (phoenixville, west-chester, main-line); blank = all'
+        description: 'Only this area slug (phoenixville, west-chester, main-line, wilmington-newark, delaware-beaches); blank = all'
         type: string
         default: ''
 

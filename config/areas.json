@@ -17,6 +17,18 @@
       "name": "Main Line",
       "slug": "main-line",
       "enabled": true
+    },
+    {
+      "id": "wilmington_newark",
+      "name": "Wilmington and Newark",
+      "slug": "wilmington-newark",
+      "enabled": true
+    },
+    {
+      "id": "delaware_beaches",
+      "name": "Delaware Beaches",
+      "slug": "delaware-beaches",
+      "enabled": true
     }
   ]
 }

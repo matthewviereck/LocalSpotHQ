@@ -28,17 +28,36 @@
     function place(p) { return [(p[0] - view[0]) / view[2] * box.clientWidth, (p[1] - view[1]) / view[3] * box.clientHeight]; }
     function set(el, xy) { el.style.left = xy[0] + "px"; el.style.top = xy[1] + "px"; }
 
+    /* move area pins that cover each other just far enough apart */
+    function apart(spots) {
+        for (var k = 0; k < 40; k++) spots.forEach(function (a, i) {
+            spots.slice(i + 1).forEach(function (b) {
+                var ox = (a.w + b.w) / 2 + 4 - Math.abs(a.x - b.x), oy = (a.h + b.h) / 2 + 4 - Math.abs(a.y - b.y);
+                if (ox <= 0 || oy <= 0) return;
+                var key = ox < oy ? "x" : "y", by = Math.min(ox, oy) / 2 * (a[key] < b[key] ? 1 : -1);
+                a[key] -= by; b[key] += by;
+            });
+            a.x = Math.max(a.w / 2 + 4, Math.min(box.clientWidth - a.w / 2 - 4, a.x));
+            a.y = Math.max(a.h / 2 + 6, Math.min(box.clientHeight - a.h / 2 - 6, a.y));
+        });
+        spots.forEach(function (s) { set(s.b, [s.x, s.y]); });
+    }
+
     function drawPins() {
         pins.innerHTML = "";
         if (!area) {
+            var spots = [];
             DATA.areas.forEach(function (a) {
-                var n = picked(a).length, b = document.createElement("button");
+                var n = picked(a).length, b = document.createElement("button"), at = place(a.at);
+                /* an area beyond the first view waits at the map's edge */
+                if (a.edge) at = [Math.max(80, Math.min(box.clientWidth - 80, at[0])), Math.max(54, Math.min(box.clientHeight - 62, at[1]))];
                 b.className = "pin pin-area"; b.type = "button";
                 b.setAttribute("aria-label", a.name + ", " + plural(n) + " " + SPANS[when][2]);
-                b.innerHTML = "<b>" + n + "</b><span>" + esc(a.name) + "</span>";
+                b.innerHTML = "<b>" + n + "</b><span>" + esc(a.name) + (a.edge ? " \u2193" : "") + "</span>";
                 b.onclick = function () { open(a); };
-                set(b, place(a.at)); pins.appendChild(b);
+                set(b, at); pins.appendChild(b); spots.push({ b: b, x: at[0], y: at[1], w: b.offsetWidth, h: b.offsetHeight });
             });
+            apart(spots);
         } else {
             var counts = {}; picked(area).forEach(function (e) { counts[e.n] = (counts[e.n] || 0) + 1; });
             var dots = area.towns.map(function (t) { var xy = place(t.p); return { t: t, n: counts[t.n] || 0, x: xy[0], y: xy[1] }; });

@@ -104,11 +104,19 @@ def geo_config(area_config):
     )
 
 
+def town_distance(lat, lng, town):
+    """Miles to a town: to its center, or to one of its "also" points. A city
+    is wider than a village, so its north side can sit nearer the village's
+    center than its own; "also": [[lat, lng], ...] marks those parts."""
+    points = [(town['lat'], town['lng'])] + [tuple(p) for p in town.get('also') or []]
+    return min(distance_miles(lat, lng, *p) for p in points)
+
+
 def nearest_town(lat, lng, towns, radius_miles):
     """Closest town within radius_miles, or None."""
     best_name, best_dist = None, None
     for town in towns:
-        dist = distance_miles(lat, lng, town['lat'], town['lng'])
+        dist = town_distance(lat, lng, town)
         if best_dist is None or dist < best_dist:
             best_name, best_dist = town['name'], dist
     if best_dist is not None and best_dist <= radius_miles:
@@ -117,7 +125,7 @@ def nearest_town(lat, lng, towns, radius_miles):
 
 
 def _nearest_distance(coords, towns):
-    return min(distance_miles(coords[0], coords[1], t['lat'], t['lng']) for t in towns)
+    return min(town_distance(coords[0], coords[1], t) for t in towns)
 
 
 def route_events(events, area_config):
