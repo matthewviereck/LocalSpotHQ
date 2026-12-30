@@ -405,7 +405,7 @@
     "media": {
       "image": ""
     },
-    "action_link": "https://longwoodgardens.org/events-performances/winter-wonder"
+    "action_link": "https://longwoodgardens.org/gardens/our-seasons/winter-wonder"
   },
   {
     "id": "discovered_little_women_peoples_light_20270210",
@@ -2266,5 +2266,31 @@
       "image": ""
     },
     "action_link": "https://tickettailor.com/events/chestercountyhistorycenter/2593960"
+  },
+  {
+    "id": "discovered_longwood_mlk_day_20270118",
+    "type": "event",
+    "title": "Martin Luther King Jr. Day Celebration at Longwood Gardens",
+    "venue_info": {
+      "name": "Longwood Gardens, Kennett Square",
+      "location": {
+        "lat": 39.8712,
+        "lng": -75.675
+      }
+    },
+    "raw_date_string": "Jan 18, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family",
+        "Indoor"
+      ],
+      "price": "Free with Gardens admission",
+      "time": "11:00 AM - 2:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://longwoodgardens.org/events-performances/events/martin-luther-king-jr-day-celebration"
   }
 ]
