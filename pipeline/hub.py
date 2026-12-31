@@ -307,6 +307,7 @@ footer a {{ color: var(--ink-soft); }}
         <p class="dateline" id="dateline">{_html.escape(dateline)}</p>
         <h1>What&rsquo;s on near you</h1>
         <p class="lede">Concerts, markets, family events and more around {_html.escape(joined)}. Tap the map to find something close. <a href="/about.html">What LocalSpot is for</a></p>
+        <p class="meta" hidden><a id="last-town" href="/"></a></p>
     </div>
     {finder}
 
@@ -378,14 +379,17 @@ footer a {{ color: var(--ink-soft); }}
 </script>
 {map_js}
 <script>
-/* A returning visitor who arrives from outside goes straight to their town.
-   Following a link inside the site, or the menu's "All towns", stays here. */
+/* The front page always opens on the map (2026-12-31; it used to send a
+   returning visitor straight to their last town). The town they last opened
+   is one tap away instead. */
 (function () {{
     try {{
-        var t = localStorage.getItem("ls_town");
-        var inside = document.referrer && document.referrer.indexOf(location.host) !== -1;
-        if (t && !inside && location.search.indexOf("towns") === -1 && document.getElementById(t)) {{
-            location.replace("/" + t + "/");
+        var names = {json.dumps({b["slug"]: b["name"] for b in blocks})};
+        var t = localStorage.getItem("ls_town"), a = document.getElementById("last-town");
+        if (t && a && Object.prototype.hasOwnProperty.call(names, t)) {{
+            a.href = "/" + t + "/";
+            a.textContent = "Back to " + names[t];
+            a.parentNode.hidden = false;
         }}
     }} catch (e) {{}}
 }})();
