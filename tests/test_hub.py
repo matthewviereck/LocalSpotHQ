@@ -67,6 +67,12 @@ class RootPage(unittest.TestCase):
         self.assertIn('G-FXMDYPK8KZ', self.html)
         self.assertIn('Viereck Group LLC', self.html)
 
+    def test_front_page_opens_on_the_map_for_everyone(self):
+        # It used to send a returning visitor straight to their last town.
+        self.assertNotIn('location.replace', self.html)
+        self.assertIn('id="last-town"', self.html)
+        self.assertIn('"phoenixville": "Phoenixville"', self.html)
+
 
 if __name__ == '__main__':
     unittest.main()

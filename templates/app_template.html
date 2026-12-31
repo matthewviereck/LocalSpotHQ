@@ -964,7 +964,7 @@
         loadWeather();
         loadSnowDay();
         bindSignup();
-        // The front page sends a returning visitor straight back here.
+        // The front page offers a "Back to" link to the last town opened.
         try { localStorage.setItem("ls_town", AREA_SLUG); } catch (e) {}
         loadPromoted().then(n => {
             if (!n) return;
