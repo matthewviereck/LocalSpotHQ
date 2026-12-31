@@ -98,32 +98,6 @@
     "action_link": "https://wayneart.org/events/2182/patron-french-provenal-culinary-evening-with-chef-patrick-nina-gauthron-and-sommelier-michael-walsh"
   },
   {
-    "id": "discovered_rml_1776_film_20261229",
-    "type": "event",
-    "title": "250th Birthday Film Screening: 1776 The Musical (1972)",
-    "venue_info": {
-      "name": "Radnor Memorial Library, Wayne",
-      "location": {
-        "lat": 40.0436,
-        "lng": -75.3889
-      }
-    },
-    "raw_date_string": "Dec 29, 2026",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Free",
-        "Indoor",
-        "Film"
-      ],
-      "time": "6:30 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://delcolibraries.libcal.com/event/18058763"
-  },
-  {
     "id": "discovered_rml_clayton_platt_20270105",
     "type": "event",
     "title": "Author Talk: Clayton Platt, Magic in the Moment",
@@ -461,30 +435,6 @@
       "image": ""
     },
     "action_link": "https://www.eastern.edu/events/eu-playwriting-festival"
-  },
-  {
-    "id": "discovered_nova_mbb_fdu_20261229",
-    "type": "event",
-    "title": "Villanova Men's Basketball vs. FDU",
-    "venue_info": {
-      "name": "Finneran Pavilion, Villanova",
-      "location": {
-        "lat": 40.0349,
-        "lng": -75.3378
-      }
-    },
-    "raw_date_string": "Dec 29, 2026",
-    "attributes": {
-      "category": "Sports",
-      "vibes": [
-        "Indoor"
-      ],
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://villanova.com/sports/mens-basketball/schedule"
   },
   {
     "id": "discovered_nova_wbb_georgetown_20261230",
@@ -971,57 +921,6 @@
       "image": ""
     },
     "action_link": "https://marketspread.com/market/15456/bryn-mawr-farmers-market/events/105248/"
-  },
-  {
-    "id": "discovered_pennwynne_stuffed_animal_sleepover_20261228",
-    "type": "event",
-    "title": "Stuffed Animal Sleepover",
-    "venue_info": {
-      "name": "Penn Wynne Library, Wynnewood",
-      "location": {
-        "lat": 39.988,
-        "lng": -75.264
-      }
-    },
-    "raw_date_string": "Dec 28, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Indoor",
-        "Family"
-      ],
-      "time": "Drop off by 7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://lmls.libcal.com/event/17894315"
-  },
-  {
-    "id": "discovered_pennwynne_stuffed_animal_clinic_20261229",
-    "type": "event",
-    "title": "Stuffed Animal Clinic",
-    "venue_info": {
-      "name": "Penn Wynne Library, Wynnewood",
-      "location": {
-        "lat": 39.988,
-        "lng": -75.264
-      }
-    },
-    "raw_date_string": "Dec 29, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Indoor",
-        "Family",
-        "Drop-in"
-      ],
-      "time": "3:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://lmls.libcal.com/event/17895241"
   },
   {
     "id": "discovered_pennwynne_drive_in_movie_20261230",
@@ -2048,31 +1947,6 @@
       "image": ""
     },
     "action_link": "https://118northwayne.com/calendar/"
-  },
-  {
-    "id": "discovered_rml_stem_paper_circuits_20261228",
-    "type": "event",
-    "title": "STEM Fun: Paper Circuits (Grades 3-8, led by Conestoga HS STEM Club)",
-    "venue_info": {
-      "name": "Radnor Memorial Library, Wayne",
-      "location": {
-        "lat": 40.0429,
-        "lng": -75.389
-      }
-    },
-    "raw_date_string": "Dec 28, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Free",
-        "Kids"
-      ],
-      "price": "Free"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://delcolibraries.libcal.com/event/18088725"
   },
   {
     "id": "discovered_rml_reading_rocks_20270108",
@@ -5133,5 +5007,790 @@
       "image": ""
     },
     "action_link": "https://lmls.libcal.com/event/18174679"
+  },
+  {
+    "id": "discovered_bachelor_boys_118north_20270210",
+    "type": "event",
+    "title": "Bachelor Boys Band: Wedding Showcase",
+    "venue_info": {
+      "name": "118 North, Wayne",
+      "location": {
+        "lat": 40.0452,
+        "lng": -75.3877
+      }
+    },
+    "raw_date_string": "Feb 10, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "21+"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://118northwayne.com/free-shows/"
+  },
+  {
+    "id": "discovered_eastern_mbb_alvernia_20270210",
+    "type": "event",
+    "title": "Eastern University Men's Basketball vs. Alvernia",
+    "venue_info": {
+      "name": "Eastern University Gymnasium, St. Davids",
+      "location": {
+        "lat": 40.0496,
+        "lng": -75.3712
+      }
+    },
+    "raw_date_string": "Feb 10, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "Indoor",
+        "College Sports"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://goeasterneagles.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_willows_love_chocolate_20270207",
+    "type": "event",
+    "title": "Love & Chocolate: Valentine's Fun at the Willows Mansion",
+    "venue_info": {
+      "name": "Willows Mansion, Radnor",
+      "location": {
+        "lat": 40.0188,
+        "lng": -75.3948
+      }
+    },
+    "raw_date_string": "Feb 7, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Family",
+        "Indoor"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://willowsparkpreserve.org/events/love-and-chocolate-2027/"
+  },
+  {
+    "id": "discovered_easttown_blanket_forts_20270206",
+    "type": "event",
+    "title": "Take Your Child to the Library Day: Building League Blanket Forts",
+    "venue_info": {
+      "name": "Easttown Library, Berwyn",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.4389
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Family",
+        "Indoor"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18345277"
+  },
+  {
+    "id": "discovered_easttown_plushie_sewing_20270210",
+    "type": "event",
+    "title": "Adult Sewing Session: Make a Plushie",
+    "venue_info": {
+      "name": "Easttown Library, Berwyn",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.4389
+      }
+    },
+    "raw_date_string": "Feb 10, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Hands-on"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18329823"
+  },
+  {
+    "id": "discovered_easttown_fun_with_music_20270205",
+    "type": "event",
+    "title": "Fun with Music (ages 5 to 7)",
+    "venue_info": {
+      "name": "Easttown Library, Berwyn",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.4389
+      }
+    },
+    "raw_date_string": "Feb 5, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Music"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18344775"
+  },
+  {
+    "id": "discovered_easttown_bullet_journal_20270107",
+    "type": "event",
+    "title": "Adult Craft: Bullet Journal Set Up (drop in)",
+    "venue_info": {
+      "name": "Easttown Library, Berwyn",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.4389
+      }
+    },
+    "raw_date_string": "Jan 7, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Hands-on"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18329741"
+  },
+  {
+    "id": "discovered_radnor_winter_sowing_20270109",
+    "type": "event",
+    "title": "Winter Sowing Workshop (Radnor EAC, Radnor Conservancy and Community Garden Club at Wayne)",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0436,
+        "lng": -75.3889
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Gardening"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18342827"
+  },
+  {
+    "id": "discovered_tredyffrin_domino_trains_20270111",
+    "type": "event",
+    "title": "Domino Trains Game Night (adults)",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.056,
+        "lng": -75.403
+      }
+    },
+    "raw_date_string": "Jan 11, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Games"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18251982"
+  },
+  {
+    "id": "discovered_tredyffrin_sisters_in_crime_20270116",
+    "type": "event",
+    "title": "Forensic Genetic Genealogy and Cold Cases with Eric Schubert (Delaware Valley Sisters in Crime)",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.056,
+        "lng": -75.403
+      }
+    },
+    "raw_date_string": "Jan 16, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Talk"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18207553"
+  },
+  {
+    "id": "discovered_tredyffrin_game_night_20270128",
+    "type": "event",
+    "title": "Family Game Night (grades K to 5)",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.056,
+        "lng": -75.403
+      }
+    },
+    "raw_date_string": "Jan 28, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Indoor",
+        "Family"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18271789"
+  },
+  {
+    "id": "discovered_jenkins_photo_exhibition_20270116",
+    "type": "event",
+    "title": "16th Annual Visitors' Photography Exhibition",
+    "venue_info": {
+      "name": "Jenkins Arboretum & Gardens, Devon",
+      "location": {
+        "lat": 40.0574,
+        "lng": -75.4318
+      }
+    },
+    "raw_date_string": "Jan 16 - Mar 7, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Gallery"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.jenkinsarboretum.org/photography/"
+  },
+  {
+    "id": "discovered_jenkins_photo_reception_20270117",
+    "type": "event",
+    "title": "Visitors' Photography Exhibition Opening Reception",
+    "venue_info": {
+      "name": "Jenkins Arboretum & Gardens, Devon",
+      "location": {
+        "lat": 40.0574,
+        "lng": -75.4318
+      }
+    },
+    "raw_date_string": "Jan 17, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Indoor",
+        "Gallery"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.jenkinsarboretum.org/photography/"
+  },
+  {
+    "id": "discovered_jenkins_native_seed_20270123",
+    "type": "event",
+    "title": "Native Seed Propagation Workshop",
+    "venue_info": {
+      "name": "Jenkins Arboretum & Gardens, Devon",
+      "location": {
+        "lat": 40.0574,
+        "lng": -75.4318
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Indoor",
+        "Gardening",
+        "Hands-on"
+      ],
+      "price": "$35"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventbrite.com/e/native-seed-propagation-tickets-2007317455545"
+  },
+  {
+    "id": "discovered_jenkins_bird_feeding_20270130",
+    "type": "event",
+    "title": "Winter Bird Feeding Workshop",
+    "venue_info": {
+      "name": "Jenkins Arboretum & Gardens, Devon",
+      "location": {
+        "lat": 40.0574,
+        "lng": -75.4318
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Outdoor",
+        "Nature",
+        "Hands-on"
+      ],
+      "price": "$85"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventbrite.com/e/winter-bird-feeding-workshop-tickets-2007318741391"
+  },
+  {
+    "id": "discovered_redeemer_175th_evensong_20270110",
+    "type": "event",
+    "title": "175th Anniversary Choral Evensong: World Premiere of Saw You Never in Twilight (Grace Coberly)",
+    "venue_info": {
+      "name": "Church of the Redeemer, Bryn Mawr",
+      "location": {
+        "lat": 40.0225,
+        "lng": -75.3065
+      }
+    },
+    "raw_date_string": "Jan 10, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Choral",
+        "Indoor"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.theredeemer.org/musicseries"
+  },
+  {
+    "id": "discovered_bmfi_borgo_talkback_20270209",
+    "type": "event",
+    "title": "Borgo with Talkback (BMFI/Bryn Mawr College French Film Series)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.023,
+        "lng": -75.3162
+      }
+    },
+    "raw_date_string": "Feb 9, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Film",
+        "Talk"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/borgo/"
+  },
+  {
+    "id": "discovered_bmc_reading_antrobus_20270210",
+    "type": "event",
+    "title": "Bryn Mawr Reading Series: Poet Raymond Antrobus",
+    "venue_info": {
+      "name": "Goodhart Hall Music Room, Bryn Mawr College, Bryn Mawr",
+      "location": {
+        "lat": 40.0264,
+        "lng": -75.3154
+      }
+    },
+    "raw_date_string": "Feb 10, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Author Talk",
+        "Indoor"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brynmawr.edu/inside/latest/events/reading-series-raymond-antrobus"
+  },
+  {
+    "id": "discovered_haverford_mbb_pratt_20270106",
+    "type": "event",
+    "title": "Haverford Men's Basketball vs. Pratt Institute",
+    "venue_info": {
+      "name": "Gooding '84 Arena, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0072,
+        "lng": -75.3068
+      }
+    },
+    "raw_date_string": "Jan 6, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports",
+        "Indoor"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/mens-basketball/schedule/2026-27"
+  },
+  {
+    "id": "discovered_haverford_mcelligott_invite_20270123",
+    "type": "event",
+    "title": "Seamus McElligott Invite (Haverford Indoor Track & Field Home Meet)",
+    "venue_info": {
+      "name": "Alumni Field House, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0078,
+        "lng": -75.306
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports",
+        "Indoor"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/mens-indoor-track/schedule/2026-27"
+  },
+  {
+    "id": "discovered_haverford_squash_navy_20270128",
+    "type": "event",
+    "title": "Haverford Men's Squash vs. Navy",
+    "venue_info": {
+      "name": "GIAC Squash Courts, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0072,
+        "lng": -75.3068
+      }
+    },
+    "raw_date_string": "Jan 28, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports",
+        "Indoor"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/mens-squash/schedule/2026-27"
+  },
+  {
+    "id": "discovered_haverford_fencing_black_squirrels_20270206",
+    "type": "event",
+    "title": "Black Squirrels Invitational (Haverford Fencing, Senior Day)",
+    "venue_info": {
+      "name": "Alumni Field House, Haverford College, Haverford",
+      "location": {
+        "lat": 40.0078,
+        "lng": -75.306
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [
+        "College Sports",
+        "Indoor"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://haverfordathletics.com/sports/mens-fencing/schedule/2026-27"
+  },
+  {
+    "id": "discovered_cbw_unplug_puzzles_20270102",
+    "type": "event",
+    "title": "Unplug and Play at Children's Book World: Puzzles for All Ages",
+    "venue_info": {
+      "name": "Children's Book World, Haverford",
+      "location": {
+        "lat": 40.0138,
+        "lng": -75.2996
+      }
+    },
+    "raw_date_string": "Jan 2, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family Friendly"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://childrensbookworld.net/event/unplug-and-play-for-september/"
+  },
+  {
+    "id": "discovered_cbw_once_upon_a_slime_20270109",
+    "type": "event",
+    "title": "Book Launch: Kathy P. Kelly, Once Upon a Slime (storytime, crafts, snacks)",
+    "venue_info": {
+      "name": "Children's Book World, Haverford",
+      "location": {
+        "lat": 40.0138,
+        "lng": -75.2996
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family Friendly",
+        "Author Event"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://childrensbookworld.net/event/kathy-kelly-at-cbw-with-once-upon-a-slime/"
+  },
+  {
+    "id": "discovered_riverbend_mlk_service_20270118",
+    "type": "event",
+    "title": "MLK Day of Service at Riverbend",
+    "venue_info": {
+      "name": "Riverbend Environmental Education Center, Gladwyne",
+      "location": {
+        "lat": 40.0556,
+        "lng": -75.2879
+      }
+    },
+    "raw_date_string": "Jan 18, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Outdoors",
+        "Volunteer",
+        "Family Friendly"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventbrite.com/e/mlk-day-of-service-at-riverbend-tickets-2007245951675"
+  },
+  {
+    "id": "discovered_cbw_predestined_20270120",
+    "type": "event",
+    "title": "Author Talk: Rebecca Danzenbaker, Predestined, with Diana Rodriguez-Wallace",
+    "venue_info": {
+      "name": "Children's Book World, Haverford",
+      "location": {
+        "lat": 40.0138,
+        "lng": -75.2996
+      }
+    },
+    "raw_date_string": "Jan 20, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Author Event"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://childrensbookworld.net/event/rebecca-danzenbaker-will-be-at-cbw-in-conversation-with-diana-rodriguez-wallace-about-predestined/"
+  },
+  {
+    "id": "discovered_cbw_girl_dreamed_space_20270123",
+    "type": "event",
+    "title": "Author Visit: Melissa Trempe, The Girl Who Dreamed of Space",
+    "venue_info": {
+      "name": "Children's Book World, Haverford",
+      "location": {
+        "lat": 40.0138,
+        "lng": -75.2996
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family Friendly",
+        "Author Event"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://childrensbookworld.net/event/melissa-trempe-at-cbw-with-the-girl-who-dreamed-of-space/"
+  },
+  {
+    "id": "discovered_belmont_glow_studio_20270201",
+    "type": "event",
+    "title": "Glow Studio: Painting in the Dark (ages 6 to 10)",
+    "venue_info": {
+      "name": "Belmont Hills Library, Bala Cynwyd",
+      "location": {
+        "lat": 40.0185,
+        "lng": -75.2445
+      }
+    },
+    "raw_date_string": "Feb 1, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Family Friendly"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://lmls.libcal.com/event/18325432"
+  },
+  {
+    "id": "discovered_narberth_quizzo_championship_20270206",
+    "type": "event",
+    "title": "2027 Narberth Quizzo Championship (benefits Narberth Community Library)",
+    "venue_info": {
+      "name": "Narberth Borough Hall, Narberth",
+      "location": {
+        "lat": 40.0063,
+        "lng": -75.2641
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Fundraiser",
+        "Trivia"
+      ],
+      "price": "$30"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://narberthlibrary.org/events/quizzo2027/"
+  },
+  {
+    "id": "discovered_cbw_unplug_yoga_20270206",
+    "type": "event",
+    "title": "Unplug and Play at Children's Book World: Yoga @ Play",
+    "venue_info": {
+      "name": "Children's Book World, Haverford",
+      "location": {
+        "lat": 40.0138,
+        "lng": -75.2996
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Family Friendly"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://childrensbookworld.net/event/unplug-and-play/"
+  },
+  {
+    "id": "discovered_pennwynne_anansi_folktales_20270210",
+    "type": "event",
+    "title": "Anansi the Spider Folktales with Thembi Palmer (Grades K-2)",
+    "venue_info": {
+      "name": "Penn Wynne Library, Wynnewood",
+      "location": {
+        "lat": 39.988,
+        "lng": -75.264
+      }
+    },
+    "raw_date_string": "Feb 10, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free",
+        "Family Friendly"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://lmls.libcal.com/event/18303231"
   }
 ]
