@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Submit an Event | LocalSpot</title>
-    <meta name="description" content="Submit your local event, class, or community gathering to be featured on LocalSpot. Free listings for Phoenixville, Oaks, and Collegeville area events.">
+    <meta name="description" content="Submit your local event, class, or community gathering to be featured on LocalSpot. Free listings for Phoenixville, West Chester, the Main Line, Wilmington and Newark, and the Delaware Beaches.">
     
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -83,8 +83,8 @@
                 </div>
                 <span class="font-black text-lg text-slate-900">LocalSpot</span>
             </a>
-            <a href="/app.html" class="text-blue-600 font-bold text-sm hover:underline">
-                <i class="fa-solid fa-arrow-left mr-1"></i> Back to App
+            <a href="/" id="backTop" class="text-blue-600 font-bold text-sm hover:underline">
+                <i class="fa-solid fa-arrow-left mr-1"></i> Back
             </a>
         </div>
     </div>
@@ -100,8 +100,8 @@
             </div>
             <h1 class="text-3xl md:text-4xl font-black text-slate-900 mb-3">Submit Your Event</h1>
             <p class="text-slate-600 text-lg leading-relaxed max-w-lg mx-auto">
-                Got an event, class, or community gathering in the Phoenixville area? 
-                Submit it here and we'll feature it on LocalSpot for thousands of locals to discover.
+                Got an event, class, or community gathering <span id="ledeArea">in one of our areas</span>?
+                Tell us about it, and we'll review it for that area's calendar.
             </p>
         </div>
 
@@ -144,10 +144,24 @@
                     </div>
                 </div>
 
+                <!-- Which town page it belongs on. Kept in step with config/areas.json by tests/test_submit_form.py -->
+                <div class="mb-5">
+                    <label class="block text-sm font-bold text-slate-700 mb-2" for="eventArea">Which area is it in? *</label>
+                    <select id="eventArea" class="form-input" required>
+                        <option value="">Pick an area</option>
+                        <option value="phoenixville">Phoenixville</option>
+                        <option value="west-chester">West Chester</option>
+                        <option value="main-line">Main Line</option>
+                        <option value="wilmington-newark">Wilmington and Newark</option>
+                        <option value="delaware-beaches">Delaware Beaches</option>
+                        <option value="other">Somewhere else nearby</option>
+                    </select>
+                </div>
+
                 <!-- Location -->
                 <div class="mb-5">
                     <label class="block text-sm font-bold text-slate-700 mb-2" for="eventLocation">Location *</label>
-                    <input type="text" id="eventLocation" class="form-input" placeholder="e.g. St. Peter's Church, 121 Church St, Phoenixville" required>
+                    <input type="text" id="eventLocation" class="form-input" placeholder="e.g. venue name, street address, town" required>
                 </div>
 
                 <!-- Description -->
@@ -206,13 +220,13 @@
                     </div>
                     <h2 class="text-2xl font-black text-slate-900 mb-3">Event Submitted!</h2>
                     <p class="text-slate-600 mb-6 max-w-sm mx-auto">
-                        Thanks for sharing your event with the community. We'll review it and add it to LocalSpot soon.
+                        Thanks for sharing your event with the community. We'll review it before it goes on the calendar.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-3 justify-center">
                         <button onclick="resetForm()" class="px-6 py-3 bg-blue-600 text-white rounded-xl font-bold hover:bg-blue-700 transition-all">
                             Submit Another Event
                         </button>
-                        <a href="/app.html" class="px-6 py-3 bg-slate-100 text-slate-700 rounded-xl font-bold hover:bg-slate-200 transition-all inline-block">
+                        <a href="/" id="backDone" class="px-6 py-3 bg-slate-100 text-slate-700 rounded-xl font-bold hover:bg-slate-200 transition-all inline-block">
                             Back to LocalSpot
                         </a>
                     </div>
@@ -230,12 +244,12 @@
             <div class="bg-white rounded-2xl p-5 border border-slate-200">
                 <div class="text-2xl mb-2">👀</div>
                 <h3 class="font-bold text-slate-900 mb-1">Reviewed & Published</h3>
-                <p class="text-sm text-slate-600">We review submissions to keep quality high. Most events are added within 24 hours.</p>
+                <p class="text-sm text-slate-600">We read every submission before it goes on the calendar, to keep the listings accurate.</p>
             </div>
             <div class="bg-white rounded-2xl p-5 border border-slate-200">
                 <div class="text-2xl mb-2">📣</div>
                 <h3 class="font-bold text-slate-900 mb-1">Reach Locals</h3>
-                <p class="text-sm text-slate-600">Your event gets seen by people actively looking for things to do in Phoenixville, Oaks & Collegeville.</p>
+                <p class="text-sm text-slate-600">Your event gets seen by people actively looking for things to do in <span id="reachArea">your area</span>.</p>
             </div>
         </div>
 
@@ -244,7 +258,7 @@
     <!-- Footer -->
     <div class="border-t border-slate-200 mt-16 py-8 text-center">
         <p class="text-slate-400 text-sm">
-            <a href="/" class="hover:text-blue-600">LocalSpot</a> · Phoenixville · Oaks · Collegeville
+            <a href="/" class="hover:text-blue-600">LocalSpot</a> · Phoenixville · West Chester · Main Line · Wilmington and Newark · Delaware Beaches
         </p>
         <p class="text-slate-300 text-xs mt-2">
             Questions? <a href="mailto:contact@localspothq.com" class="text-blue-400 hover:underline">contact@localspothq.com</a>
@@ -252,6 +266,41 @@
     </div>
 
     <script>
+        // Each town page links here as /submit.html?area=<its address>, so the
+        // right area is already picked. Without that, use the page they came from.
+        const areaSelect = document.getElementById('eventArea');
+        const AREA_NAMES = {};
+        Array.from(areaSelect.options).forEach(o => {
+            if (o.value && o.value !== 'other') AREA_NAMES[o.value] = o.textContent;
+        });
+
+        function startArea() {
+            const asked = new URLSearchParams(location.search).get('area') || '';
+            if (Object.hasOwn(AREA_NAMES, asked)) return asked;
+            try {
+                const from = new URL(document.referrer);
+                const slug = from.pathname.split('/')[1];
+                if (from.host === location.host && Object.hasOwn(AREA_NAMES, slug)) return slug;
+            } catch (e) { /* opened directly */ }
+            return '';
+        }
+
+        function showArea() {
+            const slug = areaSelect.value;
+            const name = AREA_NAMES[slug] || '';
+            const the = (slug === 'main-line' || slug === 'delaware-beaches') ? 'the ' : '';
+            document.getElementById('ledeArea').textContent =
+                !name ? 'in one of our areas' : (slug === 'delaware-beaches' ? 'at ' : slug === 'main-line' ? 'on ' : 'around ') + the + name;
+            document.getElementById('reachArea').textContent = name ? the + name : 'your area';
+            const home = name ? '/' + slug + '/' : '/';
+            document.getElementById('backTop').href = home;
+            document.getElementById('backDone').href = home;
+        }
+
+        areaSelect.value = startArea();
+        areaSelect.addEventListener('change', showArea);
+        showArea();
+
         // Toggle recurring details
         document.getElementById('isRecurring').addEventListener('change', function() {
             document.getElementById('recurringDetails').classList.toggle('hidden', !this.checked);
@@ -269,8 +318,10 @@
             const location = document.getElementById('eventLocation').value.trim();
             const desc = document.getElementById('eventDesc').value.trim();
             
-            if (!name || !date || !location || !desc) {
-                alert('Please fill in all required fields (Event Name, Date, Location, Description).');
+            const area = areaSelect.value;
+
+            if (!name || !date || !area || !location || !desc) {
+                alert('Please fill in all required fields (Event Name, Date, Area, Location, Description).');
                 return;
             }
 
@@ -283,6 +334,7 @@
                 name: name,
                 date: date,
                 time: document.getElementById('eventTime').value || '',
+                area: area,
                 location: location,
                 description: desc,
                 link: document.getElementById('eventLink').value.trim(),

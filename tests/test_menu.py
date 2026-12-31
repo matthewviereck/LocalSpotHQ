@@ -21,7 +21,7 @@ class TownMenuTests(unittest.TestCase):
         html = menu.more_list(ON, AREAS)
         for href in ('/phoenixville/', '/phoenixville/#events', '/phoenixville/this-weekend/',
                      '/phoenixville/kids/', '/phoenixville/weather/', '/phoenixville/snow-day/',
-                     '/phoenixville/guides/', '/submit.html'):
+                     '/phoenixville/guides/', '/submit.html?area=phoenixville'):
             self.assertIn(f'href="{href}"', html)
 
     def test_leaves_out_pages_that_are_off(self):

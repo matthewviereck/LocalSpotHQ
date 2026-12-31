@@ -202,8 +202,9 @@ jobs:
           # "Submit an event": the page ships with every deploy so it cannot
           # drift from the repo again (a hand-uploaded copy once posted to a
           # folder that no longer exists, and every submission was lost).
-          # The script it posts to, /submit_event.php, is already on the
-          # server and is left as it is.
+          # The script it posts to ships with it, so a new field on the form
+          # (the area, 2026-12-31) is never dropped on arrival.
+          rsync -tz -e "$RSH" web/submit_event.php "$DEPLOY_USER@$HOST:$DOCROOT/submit_event.php"
           rsync -tz -e "$RSH" web/submit.html "$DEPLOY_USER@$HOST:$DOCROOT/submit.html"
 
           # "Promote this event": the Stripe webhook sits next to subscribe.php

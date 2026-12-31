@@ -203,6 +203,7 @@ def inject_all_data(events_file, dining_file, outings_file, plans_file,
         structured_data = _build_structured_data(area_config, events)
         replacements = {
             '{{AREA_NAME}}': area_config.get('name', ''),
+            '{{AREA_SLUG}}': area_config.get('slug', ''),
             '{{NEAR_AREA}}': in_area(area_config, 'near'),
             '{{WEATHER_PLACE}}': weather_place(area_config),
             '{{HIDE_SECTIONS}}': json.dumps(area_config.get('hide_sections', [])),
