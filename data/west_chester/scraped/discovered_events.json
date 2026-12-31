@@ -2292,5 +2292,57 @@
       "image": ""
     },
     "action_link": "https://longwoodgardens.org/events-performances/events/martin-luther-king-jr-day-celebration"
+  },
+  {
+    "id": "discovered_ahm_drone_workshop_20270123",
+    "type": "event",
+    "title": "Drone Workshop (Ages 8-12)",
+    "venue_info": {
+      "name": "American Helicopter Museum, West Chester",
+      "location": {
+        "lat": 39.9787,
+        "lng": -75.5867
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Hands-On",
+        "STEM"
+      ],
+      "price": "$70",
+      "time": "1:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.helicoptermuseum.org/event-details/drone-workshop-2"
+  },
+  {
+    "id": "discovered_cchc_betsy_ross_talk_20270120",
+    "type": "event",
+    "title": "A Mother for America: Betsy Ross Book Talk and Signing with Charles Hardy III",
+    "venue_info": {
+      "name": "Chester County History Center, West Chester",
+      "location": {
+        "lat": 39.9622,
+        "lng": -75.6043
+      }
+    },
+    "raw_date_string": "Jan 20, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "History",
+        "Author Talk"
+      ],
+      "price": "$10",
+      "time": "6:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mycchc.org/calendar-events/a-mother-for-america-how-betsy-ross-became-the-most-famous-woman-in-american-history-book-talk-and-signing/"
   }
 ]
