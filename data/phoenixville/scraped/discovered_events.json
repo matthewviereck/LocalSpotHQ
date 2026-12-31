@@ -322,6 +322,32 @@
     "action_link": "https://www.thegemspringcity.com/event-details/school-of-rock-royersford-presents-2026-fall-end-of-season-performances-2"
   },
   {
+    "id": "discovered_mlk_day_of_service_pottstown_20270118",
+    "type": "event",
+    "title": "MLK Day of Service at Bethel Community Church",
+    "venue_info": {
+      "name": "Bethel Community Church of Pottstown, 575 N Keim St, Pottstown",
+      "location": {
+        "lat": 40.256,
+        "lng": -75.6297
+      }
+    },
+    "raw_date_string": "Jan 18, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Volunteer",
+        "Free"
+      ],
+      "price": "Free",
+      "time": "12:00 PM - 7:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://happeningnext.com/event/mlk-day-of-service-eid3a0efwe8o9"
+  },
+  {
     "id": "discovered_taste_of_phoenixville_20270121",
     "type": "event",
     "title": "Taste of Phoenixville: 25th Anniversary",
@@ -481,6 +507,32 @@
       "image": ""
     },
     "action_link": "https://www.thegemspringcity.com/event-details/wood-flower-plays-0044-a-tribute-to-j-d-crowe-the-new-south-with-special-guest-geoff-gay"
+  },
+  {
+    "id": "discovered_winter_jam_royersford_20270123",
+    "type": "event",
+    "title": "Winter Jam 2027: Four Bands for a Good Cause",
+    "venue_info": {
+      "name": "The Hall at Hookies, Royersford Fire Company, 269 Green St, Royersford",
+      "location": {
+        "lat": 40.1837,
+        "lng": -75.5385
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Charity",
+        "Local Bands"
+      ],
+      "price": "$10 at the door",
+      "time": "6:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://happeningnext.com/event/winter-jam-2027-eid3a0eh1jk2m"
   },
   {
     "id": "discovered_gem_kids_open_mic_20270124",
@@ -825,5 +877,31 @@
       "image": ""
     },
     "action_link": "https://www.thegemspringcity.com/event-details/hayley-jane-band-with-the-full"
+  },
+  {
+    "id": "discovered_vafo_40th_sewing_workshop_20270227",
+    "type": "event",
+    "title": "Sewing Workshop with His Majesty's 40th Regiment of Foot",
+    "venue_info": {
+      "name": "Valley Forge National Historical Park, Valley Forge",
+      "location": {
+        "lat": 40.101382,
+        "lng": -75.422327
+      }
+    },
+    "raw_date_string": "Feb 27, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free",
+        "History"
+      ],
+      "price": "Free",
+      "time": "10:00 AM - 4:00 PM"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.nps.gov/planyourvisit/event-details.htm?id=05245961-AF0A-9589-11F36141A19BA766"
   }
 ]
