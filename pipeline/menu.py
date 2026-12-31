@@ -183,7 +183,7 @@ def more_list(area_config, areas=None, guides=True, camps=False, assets=True):
     inner += _links(town_items(area_config, guides=guides, camps=camps))
     others = [(a.get('name', ''), f"/{a.get('slug', '')}/", True) for a in areas if a.get('slug') != slug]
     inner += '<p class="sm-h">More</p>'
-    inner += _links(others + [('All towns', '/?towns', True), ('Submit an event', '/submit.html', True)])
+    inner += _links(others + [('All towns', '/?towns', True), ('Submit an event', f'/submit.html?area={slug}', True)])
     return (CSS if assets else '') + _details(inner) + (JS if assets else '')
 
 

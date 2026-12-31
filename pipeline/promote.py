@@ -138,7 +138,7 @@ color:var(--ink-faint);font-size:13px}}
 <div class="card card-pad pick" id="pick">
 <p class="eyebrow">Your event</p>
 <p class="title" id="pick-title">Pick an event first</p>
-<p class="meta" id="pick-meta">Find it on <a href="{base_url}/#events">the events list</a> and tap <strong>Promote this event</strong> on its page. Not listed yet? <a href="../submit.html">Add it free</a> first; it shows up after the next morning build.</p>
+<p class="meta" id="pick-meta">Find it on <a href="{base_url}/#events">the events list</a> and tap <strong>Promote this event</strong> on its page. Not listed yet? <a href="/submit.html?area={html.escape(area_config.get('slug', ''))}">Add it free</a> first; it shows up after the next morning build.</p>
 </div>
 
 {pay_block}
