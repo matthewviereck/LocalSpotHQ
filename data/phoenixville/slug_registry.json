@@ -20,35 +20,35 @@
    "title": "15th Comedy Class Graduation Show",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-11",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "2-shows-for-planet-tyrus-tour-at-souljoel-s": {
    "first_seen": "2026-11-15",
    "title": "2 Shows for Planet Tyrus Tour at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-22",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "2-shows-w-comedian-bobcat-goldthwait-at-souljoel-s": {
    "first_seen": "2026-11-15",
    "title": "2 Shows w/ Comedian Bobcat Goldthwait at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-06",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "2-shows-w-comedian-uncle-lazer-at-souljoel-s": {
    "first_seen": "2026-11-15",
    "title": "2 Shows w/ Comedian Uncle Lazer at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "2-shows-w-tell-williams-headlining-souljoel-s": {
    "first_seen": "2026-11-15",
    "title": "2 Shows w/ Tell Williams headlining SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "228-productions-presents-the-whiskey-funeral-tacos-show": {
    "first_seen": "2026-10-05",
@@ -139,7 +139,7 @@
    "title": "4th Annual Health and Wellness Expo",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-16",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "4th-annual-phoenixville-car-show": {
    "first_seen": "2026-08-10",
@@ -160,14 +160,14 @@
    "title": "5 Shows w/ Bryan Callen at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-28",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "5-shows-w-patrick-warburton-at-souljoel-s": {
    "first_seen": "2026-11-15",
    "title": "5 Shows w/ Patrick Warburton at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-14",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "54th-annual-yellow-springs-art-show": {
    "first_seen": "2026-12-12",
@@ -175,7 +175,7 @@
    "venue": "Historic Yellow Springs, Chester Springs",
    "date": "2027-04-24",
    "end": "2027-05-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "63rd-annual-philadelphia-folk-festival-opening-day": {
    "first_seen": "2026-07-15",
@@ -196,7 +196,7 @@
    "title": "80's Dance Party",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "85th-philly-non-sports-card-show": {
    "first_seen": "2026-09-28",
@@ -211,7 +211,7 @@
    "title": "90's vs 2000's Music Dance Party",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-20",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "90s-night": {
    "first_seen": "2026-09-03",
@@ -267,14 +267,21 @@
    "title": "A Night with Spirit (February 24th)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-24",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "a-night-with-spirit-january-27th": {
    "first_seen": "2026-11-15",
    "title": "A Night with Spirit (January 27th)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
+  },
+  "a-night-with-spirit-march-31st": {
+   "first_seen": "2027-01-01",
+   "title": "A Night with Spirit (March 31st)",
+   "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
+   "date": "2027-03-31",
+   "last_seen": "2027-01-01"
   },
   "a-night-with-spirit-november-25th": {
    "first_seen": "2026-11-15",
@@ -338,7 +345,7 @@
    "title": "Afternoon at the Movies: \"A Beautiful Mind\"",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-03-26",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "afternoon-at-the-movies-miracle-on-34th-street": {
    "first_seen": "2026-11-15",
@@ -352,14 +359,14 @@
    "title": "Afternoon at the Movies: \"Ride Like a Girl\"",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "afternoon-at-the-movies-the-straight-story": {
    "first_seen": "2026-11-29",
    "title": "Afternoon at the Movies: \"The Straight Story\"",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-02-26",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "afternoon-at-the-movies-the-zookeeper-s-wife": {
    "first_seen": "2026-11-15",
@@ -380,14 +387,14 @@
    "title": "Al Di Meola Electric band: 50th Anniversary of Elegant Gypsy",
    "venue": "The Colonial Theatre",
    "date": "2027-04-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "alan-morrison-organ-recital": {
    "first_seen": "2026-11-15",
    "title": "Alan Morrison - Organ Recital",
    "venue": "Bomberger Hall, Ursinus College, Collegeville",
    "date": "2027-02-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "alianzas-15th-annual-cultural-diversity-festival": {
    "first_seen": "2026-09-07",
@@ -552,7 +559,7 @@
    "title": "Asi Wind",
    "venue": "The Colonial Theatre",
    "date": "2027-04-08",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "australia-s-girls-night-out-live-wild-nights-world-tour": {
    "first_seen": "2026-11-15",
@@ -580,7 +587,7 @@
    "title": "Away Message at Water Tower Live",
    "venue": "The Water Tower Live at Arnold's, Oaks",
    "date": "2027-02-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "b-c-comedy-open-mic-at-great-american-pub": {
    "first_seen": "2026-08-22",
@@ -622,14 +629,14 @@
    "title": "BANDAPALOOZA returns to The SunnyBrook Ballroom",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-26",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "barkley-cove-with-john-zarfati": {
    "first_seen": "2026-12-30",
    "title": "Barkley Cove with John Zarfati",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-02",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "baron-von-fury-moderate-rock-all-the-living-and-the-dead-live-at-water-tower": {
    "first_seen": "2026-09-11",
@@ -755,14 +762,14 @@
    "title": "Big Feelings, Little Creations with TLC Wellness",
    "venue": "Royersford Free Public Library, Royersford",
    "date": "2027-01-11",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "bilingual-toddler-time": {
    "first_seen": "2026-11-15",
    "title": "Bilingual Toddler Time",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-20",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "billy-gardell-live-stand-up-comedy-at-souljoel-s": {
    "first_seen": "2026-09-21",
@@ -797,7 +804,7 @@
    "title": "Black History Hall of Fame",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-02-18",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "blobfest": {
    "first_seen": "2026-09-14",
@@ -805,7 +812,7 @@
    "venue": "The Colonial Theatre",
    "date": "2027-07-09",
    "end": "2027-07-11",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "blobfest-2026-cirque-du-blobfest": {
    "first_seen": "2026-06-04",
@@ -819,7 +826,7 @@
    "title": "Blobfest - 5K/10K/Half Marathon",
    "venue": "The Colonial Theatre & Downtown",
    "date": "2027-07-11",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "blobfest-afterparty-tribute-of-terror-horror-tribute-bands": {
    "first_seen": "2026-06-29",
@@ -833,14 +840,14 @@
    "title": "Blobfest - Opening Night",
    "venue": "The Colonial Theatre & Downtown",
    "date": "2027-07-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "blobfest-street-fair": {
    "first_seen": "2026-09-03",
    "title": "Blobfest - Street Fair",
    "venue": "The Colonial Theatre & Downtown",
    "date": "2027-07-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "blue-christmas-a-benefit-for-ann-s-heart": {
    "first_seen": "2026-11-04",
@@ -1010,7 +1017,7 @@
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-02",
    "end": "2027-01-03",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "center-court-mid-atlantic-opener": {
    "first_seen": "2026-11-29",
@@ -1018,7 +1025,7 @@
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-16",
    "end": "2027-01-18",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "ceramics-national-exhibition": {
    "first_seen": "2026-09-05",
@@ -1033,7 +1040,7 @@
    "title": "Cheersport Oaks Classic",
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "chester-county-choral-society-winter-holiday-concert": {
    "first_seen": "2026-10-12",
@@ -1061,7 +1068,7 @@
    "title": "Children's Yoga",
    "venue": "Royersford Free Public Library, Royersford",
    "date": "2027-01-13",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "chinaberry-lane-w-just-todd-live-at-the-gem": {
    "first_seen": "2026-07-06",
@@ -1110,7 +1117,7 @@
    "title": "Cinderella Ball Themed Inclusive Dance at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-16",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "circle-mirror-transformation-by-annie-baker": {
    "first_seen": "2026-11-15",
@@ -1243,7 +1250,7 @@
    "title": "Colin Hay with Chris Trapper",
    "venue": "The Colonial Theatre",
    "date": "2027-02-06",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "collegeville-colossal-yard-sale": {
    "first_seen": "2026-08-07",
@@ -1278,21 +1285,21 @@
    "title": "Comedian Bonnie McFarlane headlines at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-19",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-cliff-cash-at-souljoel-s": {
    "first_seen": "2026-12-31",
    "title": "Comedian Cliff Cash at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-craig-shoemaker-headlines-at-souljoel-s": {
    "first_seen": "2026-12-21",
    "title": "Comedian Craig Shoemaker headlines at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-20",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-earl-david-reed-debuts-at-souljoel-s": {
    "first_seen": "2026-11-15",
@@ -1306,28 +1313,28 @@
    "title": "Comedian Ian Michael debuts at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-05",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-joe-list-headlines-at-souljoel-s": {
    "first_seen": "2026-11-15",
    "title": "Comedian Joe List headlines at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-keith-robinson-headlines-souljoel-s": {
    "first_seen": "2026-12-29",
    "title": "Comedian Keith Robinson headlines SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-kerryn-feehan-headlines-souljoel-s": {
    "first_seen": "2026-12-19",
    "title": "Comedian Kerryn Feehan headlines SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-18",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-kevin-farley-headlines-souljoel-s": {
    "first_seen": "2026-11-15",
@@ -1341,21 +1348,21 @@
    "title": "Comedian Liz Miele headlines SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-19",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-marcus-monroe-headlines-souljoel-s": {
    "first_seen": "2026-11-15",
    "title": "Comedian Marcus Monroe headlines SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-13",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-nick-simmons-headlines-souljoel-s": {
    "first_seen": "2026-12-23",
    "title": "Comedian Nick Simmons headlines SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-20",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-rafi-bastos-returns-to-souljoel-s": {
    "first_seen": "2026-11-15",
@@ -1369,14 +1376,14 @@
    "title": "Comedian Rich Aronovitch headlines SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-04",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-rodney-norman-headlines-souljoel-s": {
    "first_seen": "2026-12-29",
    "title": "Comedian Rodney Norman headlines SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-26",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-shelly-belly-live-at-souljoel-s": {
    "first_seen": "2026-08-06",
@@ -1390,14 +1397,14 @@
    "title": "Comedian Tara Cannistraci headlines at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedian-vic-dibitetto-returns-to-souljoel-s": {
    "first_seen": "2026-11-15",
    "title": "Comedian Vic DiBitetto returns to SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-05",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "comedy-at-the-colonial-john-moses-headlines": {
    "first_seen": "2026-08-15",
@@ -1509,14 +1516,14 @@
    "title": "Create Your Own Terrarium",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "crescendo-phoenixville-student-recital": {
    "first_seen": "2026-11-28",
    "title": "Crescendo Phoenixville Student Recital",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-02-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "crowd-pleasers-clue-1985-at-colonial-theatre": {
    "first_seen": "2026-06-29",
@@ -1544,14 +1551,14 @@
    "title": "CuriosityQuest: Bridge Builders",
    "venue": "Royersford Free Public Library, Royersford",
    "date": "2027-01-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "curiosityquest-stem-fun": {
    "first_seen": "2026-11-15",
    "title": "CuriosityQuest - STEM Fun!",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-26",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "dale-jones-live-stand-up-comedy-at-souljoel-s": {
    "first_seen": "2026-10-06",
@@ -1565,14 +1572,14 @@
    "title": "Danny Paisley and the Southern Grass",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-08",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "date-night-comedy-show-for-valentine-s-day": {
    "first_seen": "2026-11-15",
    "title": "Date Night Comedy Show for Valentine's Day",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-11",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "dead-band-grateful-dead-tribute-at-the-gem-music-hall": {
    "first_seen": "2026-11-10",
@@ -1586,14 +1593,14 @@
    "title": "Dead on Live Acoustic & Electric Shakedown Show",
    "venue": "The Colonial Theatre",
    "date": "2027-02-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "death-and-doo-wop-themed-murder-mystery": {
    "first_seen": "2026-11-15",
    "title": "Death and Doo Wop Themed Murder Mystery",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "decoding-your-dog": {
    "first_seen": "2026-11-15",
@@ -1685,21 +1692,21 @@
    "title": "Die Laughing Presents Spare Parts",
    "venue": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
    "date": "2027-02-06",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "digital-literacy-class": {
    "first_seen": "2026-11-15",
    "title": "Digital Literacy Class: Organizing Your Digital Life",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "digital-literacy-class-accessibility": {
    "first_seen": "2026-11-20",
    "title": "Digital Literacy Class: Accessibility",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-02-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "digital-literacy-class-artificial-intelligence-what-is-it-and-how-could-it-aid-y": {
    "first_seen": "2026-11-15",
@@ -1713,7 +1720,7 @@
    "title": "Digital Literacy Class: Frauds & Scams",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-03-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "dinner-with-myself-with-radiant-gray-mulberry-hill-into-sunday": {
    "first_seen": "2026-08-24",
@@ -1776,7 +1783,7 @@
    "title": "Comedian Dru Montana headlines w/ Na'im Ali",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "double-headliner-comedy-show-w-sean-donnelly-and-dan-st-germain": {
    "first_seen": "2026-11-15",
@@ -2044,7 +2051,7 @@
    "title": "Emmaline Be My Valentine Tour",
    "venue": "The Colonial Theatre",
    "date": "2027-02-13",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "endless-summer-5k-music-brews": {
    "first_seen": "2026-08-14",
@@ -2178,7 +2185,7 @@
    "title": "Finding Your Direction: Creating a Future That Fits Who You Are",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-04",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "first-friday-april": {
    "first_seen": "2026-09-03",
@@ -2192,14 +2199,14 @@
    "title": "First Friday - August",
    "venue": "Downtown Phoenixville",
    "date": "2027-08-06",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "first-friday-december": {
    "first_seen": "2026-09-03",
    "title": "First Friday - December",
    "venue": "Downtown Phoenixville",
    "date": "2027-12-03",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "first-friday-downtown-phoenixville": {
    "first_seen": "2026-06-04",
@@ -2234,14 +2241,14 @@
    "title": "First Friday - July",
    "venue": "Downtown Phoenixville",
    "date": "2027-07-02",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "first-friday-june": {
    "first_seen": "2026-09-03",
    "title": "First Friday - June",
    "venue": "Downtown Phoenixville",
    "date": "2027-06-04",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "first-friday-march": {
    "first_seen": "2026-09-03",
@@ -2255,28 +2262,28 @@
    "title": "First Friday - May",
    "venue": "Downtown Phoenixville",
    "date": "2027-05-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "first-friday-november": {
    "first_seen": "2026-09-03",
    "title": "First Friday - November",
    "venue": "Downtown Phoenixville",
    "date": "2027-11-05",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "first-friday-october": {
    "first_seen": "2026-10-01",
    "title": "First Friday - October",
    "venue": "Downtown Phoenixville",
    "date": "2027-10-01",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "first-friday-september": {
    "first_seen": "2026-09-03",
    "title": "First Friday - September",
    "venue": "Downtown Phoenixville",
    "date": "2027-09-03",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "first-sundays-true-bluegrass-jam-at-steel-city-coffeehouse": {
    "first_seen": "2026-10-12",
@@ -2332,7 +2339,7 @@
    "title": "Fourth Wednesday Readers",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "fraktur-bookplate-workshop-with-emily-smucker-beidler": {
    "first_seen": "2026-12-19",
@@ -2437,7 +2444,7 @@
    "title": "Friends of the Brothers",
    "venue": "The Colonial Theatre",
    "date": "2027-09-24",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "fright-night-16mm-horror-double-feature": {
    "first_seen": "2026-06-06",
@@ -2500,14 +2507,14 @@
    "title": "Fun With Physics",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "gaelic-storm-a-night-at-pj-murphy-s": {
    "first_seen": "2026-10-28",
    "title": "Gaelic Storm – A Night At PJ Murphy’s",
    "venue": "The Colonial Theatre",
    "date": "2027-03-26",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "gem-fest-2026-multi-venue-music-arts-festival": {
    "first_seen": "2026-08-02",
@@ -2529,7 +2536,7 @@
    "title": "George's Music RockStars Program: Matinee Show",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "german-christmas-market-weihnachtsmarkt-at-franklin-commons": {
    "first_seen": "2026-11-04",
@@ -2543,7 +2550,7 @@
    "title": "Gilligan's Island Themed Bingo at SunnyBrook (January 20th)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-20",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "girls-exploring-tomorrow-s-technology-gett": {
    "first_seen": "2026-09-30",
@@ -2606,7 +2613,7 @@
    "title": "Grand Th3ft Audio",
    "venue": "The Water Tower Live at Arnold's, Oaks",
    "date": "2027-03-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "grateful-allman-band-experience-live-at-the-gem": {
    "first_seen": "2026-10-03",
@@ -2642,7 +2649,7 @@
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-09",
    "end": "2027-01-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "greg-giraldo-jr-brendan-smith-live-comedy-double-headline": {
    "first_seen": "2026-08-06",
@@ -2712,7 +2719,7 @@
    "title": "Harlem Wizards vs. PASD Teachers",
    "venue": "Phoenixville Area Middle School Gym, 1000 Purple Pride Pkwy, Phoenixville",
    "date": "2027-01-08",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "harmonizing-perspectives-art-opening-reception-at-ravensgate": {
    "first_seen": "2026-07-06",
@@ -2747,7 +2754,7 @@
    "title": "Hayley Jane Band with The Full",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-02-19",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "hazy-cosmic-jive-a-night-of-bowie": {
    "first_seen": "2026-09-22",
@@ -2784,7 +2791,7 @@
    "title": "HEY NOW at Water Tower Live",
    "venue": "The Water Tower Live at Arnold's, Oaks",
    "date": "2027-03-20",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "hezekiah-jones-friends-third-annual-candlelight-concert": {
    "first_seen": "2026-12-13",
@@ -2798,7 +2805,7 @@
    "title": "High Noon: A Tribute to Lynyrd Skynyrd & Southern Rock",
    "venue": "The Colonial Theatre",
    "date": "2027-01-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "highway-run-journey-heart-pat-benatar-tribute-at-the-gem": {
    "first_seen": "2026-07-07",
@@ -2876,7 +2883,7 @@
    "title": "History on the Rocks: The Sundance Kid",
    "venue": "The Colonial Theatre",
    "date": "2027-01-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "hocus-pocus-ghouls-night-out-adult-only-screening-dance-party": {
    "first_seen": "2026-10-01",
@@ -3024,7 +3031,7 @@
    "title": "In-Person Book Club",
    "venue": "Royersford Free Public Library, Royersford",
    "date": "2027-01-14",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "indenhofen-farmstead-holiday-open-house-skippack-historical-society": {
    "first_seen": "2026-11-22",
@@ -3045,14 +3052,14 @@
    "title": "Indoors Meditative Sound Bath & Sips",
    "venue": "Evansburg Vineyards, Collegeville",
    "date": "2027-01-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "inject-the-venom-with-blackest-of-the-black": {
    "first_seen": "2026-12-30",
    "title": "Inject The Venom with Blackest of The Black",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-16",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "international-cheese-and-wine-festival": {
    "first_seen": "2026-09-20",
@@ -3110,14 +3117,14 @@
    "title": "Jackson Taylor Blues Company and The Kenchmen",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-15",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "jake-mosca": {
    "first_seen": "2026-12-19",
    "title": "Jake Mosca",
    "venue": "Troubles End Brewing, 50 West Third Avenue",
    "date": "2027-01-15",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "jam-pan-live-jam-band-night-at-the-gem": {
    "first_seen": "2026-08-06",
@@ -3198,7 +3205,7 @@
   },
   "john-cassidy-all-ages-magic-show": {
    "first_seen": "2026-08-13",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "title": "All Ages Magic Show w/ John Cassidy",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-06"
@@ -3208,7 +3215,7 @@
    "title": "JOHNNYSWIM One Day Worktapes Tour",
    "venue": "The Colonial Theatre",
    "date": "2027-02-05",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "judy-collins-sweet-judy-blue-eyes-farewell-tour": {
    "first_seen": "2026-09-03",
@@ -3294,14 +3301,14 @@
    "title": "Kids Dance Party",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-16",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "kids-open-mic-at-the-gem-music-hall": {
    "first_seen": "2026-12-30",
    "title": "Kids Open Mic at The Gem Music Hall",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-24",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "kids-rave-party-at-philly-expo-center-raverkids": {
    "first_seen": "2026-07-03",
@@ -3343,7 +3350,7 @@
    "title": "King of The Twist: Chubby Checker at SunnyBrook",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "kitty-rotten-all-halloween-eve-bash-at-water-tower-live": {
    "first_seen": "2026-10-12",
@@ -3385,7 +3392,7 @@
    "title": "Lazy Villains, The No Good Crowd, and Slim Chance",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-02-06",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "leading-zero-live-at-molly-maguire-s": {
    "first_seen": "2026-07-12",
@@ -3413,14 +3420,14 @@
    "title": "LEGO Club",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-19",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "lego-league": {
    "first_seen": "2026-11-15",
    "title": "LEGO LEAGUE",
    "venue": "Spring City Public Library, 245 Broad St, Spring City",
    "date": "2027-01-02",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "lenape-brass-holiday-concert": {
    "first_seen": "2026-11-15",
@@ -3434,7 +3441,7 @@
    "title": "Let's Taco-Bout It! Dinner & Play Night",
    "venue": "Collegeville, 305 2nd Ave #212, Collegeville",
    "date": "2027-01-08",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "lfo-o-town-live-at-rivet-canteen-assembly": {
    "first_seen": "2026-12-12",
@@ -3455,7 +3462,7 @@
    "title": "Library Event",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-28",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "lights-camera-pottstown-4th-annual-film-festival": {
    "first_seen": "2026-09-26",
@@ -3477,7 +3484,7 @@
    "title": "Limerick Community Alliance Fundraiser Comedy Show",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-04",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "limerick-township-summer-concert-school-of-rock-performers": {
    "first_seen": "2026-07-29",
@@ -3519,7 +3526,7 @@
    "title": "Line Dancing with Boot Scootin Becky",
    "venue": "The Water Tower Live at Arnold's, Oaks",
    "date": "2027-01-04",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "line-dancing-with-boot-scootin-becky-at-sunnybrook": {
    "first_seen": "2026-09-03",
@@ -3540,7 +3547,7 @@
    "title": "Little Mania returns to SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-18",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "little-mania-wrestling-mini-champions-massive-thrills": {
    "first_seen": "2026-09-15",
@@ -3603,7 +3610,7 @@
    "title": "Live Band Karaoke with The Troubles End House Band",
    "venue": "Troubles End Brewing, 50 West Third Avenue",
    "date": "2027-01-08",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "live-music-at-the-water-tower-friday-night-show": {
    "first_seen": "2026-07-22",
@@ -3680,7 +3687,7 @@
    "title": "Lucas Brown - Organ Recital",
    "venue": "Bomberger Hall, Ursinus College, Collegeville",
    "date": "2027-02-28",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "lucky-leaf-expo-philadelphia-2026": {
    "first_seen": "2026-07-15",
@@ -3694,7 +3701,7 @@
    "title": "Magic Themed Bingo at SunnyBrook (February 17th)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-17",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "magnificent-d-live-music-at-twelve78-brewing": {
    "first_seen": "2026-10-03",
@@ -3722,7 +3729,7 @@
    "title": "Mahjong 101: Learn How to Play Mahjong (January 13th)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-13",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "mahjong-101-learn-how-to-play-mahjong-november-25th": {
    "first_seen": "2026-11-15",
@@ -3743,7 +3750,7 @@
    "title": "Mahjong Guided Play",
    "venue": "Evansburg Vineyards, Collegeville",
    "date": "2027-01-31",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "make-holiday-swags": {
    "first_seen": "2026-11-15",
@@ -3757,7 +3764,7 @@
    "title": "Makin' Music",
    "venue": "Royersford Free Public Library, Royersford",
    "date": "2027-01-04",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "mamma-mania-the-american-tribute-to-abba": {
    "first_seen": "2026-08-12",
@@ -3778,7 +3785,7 @@
    "title": "March Madness Themed Bingo at SunnyBrook (March 3rd)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-03",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "mary-friggin-christmas-tour-w-aunt-mary-pat-at-souljoel-s": {
    "first_seen": "2026-11-15",
@@ -3876,7 +3883,7 @@
    "title": "Spring Craft Show inside the SunnyBrook Ballroom",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-13",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "mid-week-laughs-w-jay-yoder": {
    "first_seen": "2026-11-15",
@@ -3897,7 +3904,7 @@
    "title": "Mighty Manatees Return to Water Tower Live",
    "venue": "The Water Tower Live at Arnold's, Oaks",
    "date": "2027-01-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "mike-britt-chuck-nice-double-headliner-comedy-at-souljoel-s": {
    "first_seen": "2026-10-12",
@@ -3948,7 +3955,7 @@
    "title": "MLK Day of Service at Bethel Community Church",
    "venue": "Bethel Community Church of Pottstown, 575 N Keim St, Pottstown",
    "date": "2027-01-18",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "mojo-hotel-a-tribute-to-the-doors": {
    "first_seen": "2026-08-14",
@@ -3969,7 +3976,7 @@
    "title": "Money Made Clear with Bullpen Financial",
    "venue": "Royersford Free Public Library, Royersford",
    "date": "2027-01-26",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "monster-mania-con-69-horror-film-memorabilia-convention": {
    "first_seen": "2026-09-29",
@@ -3998,14 +4005,14 @@
    "title": "MOTOWN BRUNCH: GOOD FOOD, GREAT MUSIC & TIMELESS CLASSICS!",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-13",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "movie-night": {
    "first_seen": "2026-11-15",
    "title": "Movie Night: \"The Odyssey\"",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-14",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "movie-night-the-sheep-detectives": {
    "first_seen": "2026-11-15",
@@ -4054,21 +4061,21 @@
    "title": "Mrs Roper Themed Bingo at SunnyBrook (January 6th)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-06",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "musicians-to-watch-abigail-brand-jes-dermody-claire-meach": {
    "first_seen": "2026-12-15",
    "title": "MUSICIANS TO WATCH: ABIGAIL BRAND JES DERMODY CLAIRE MEACH",
    "venue": "Steel City Coffeehouse & Brewery",
    "date": "2027-01-16",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "mystic-volleyball-club-fundraiser-comedy-show": {
    "first_seen": "2026-12-17",
    "title": "Mystic Volleyball Club Fundraiser Comedy Show",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-04",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "nat-attack-annual-80-s-rock-show": {
    "first_seen": "2026-11-15",
@@ -4104,7 +4111,7 @@
    "title": "Nature's Little Explorers",
    "venue": "Royersford Free Public Library, Royersford",
    "date": "2027-01-08",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "nature-s-little-explorers-animal-families": {
    "first_seen": "2026-11-15",
@@ -4118,21 +4125,21 @@
    "title": "Nature's Little Explorers - Claws, Scales and Tails",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "nature-s-little-explorers-egg-citing-spring": {
    "first_seen": "2026-12-21",
    "title": "Nature's Little Explorers - Egg-citing Spring",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-03-19",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "nature-s-little-explorers-i-heart-owls": {
    "first_seen": "2026-12-10",
    "title": "Nature's Little Explorers - I Heart Owls",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-02-19",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "nature-s-little-explorers-turtle-time": {
    "first_seen": "2026-11-15",
@@ -4168,14 +4175,14 @@
    "title": "New! SCPL Cookbook Club",
    "venue": "Spring City Public Library, 245 Broad St, Spring City",
    "date": "2027-01-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "new-wave-nights-80s-new-wave-classic-alternative-tribute-at-rivet": {
    "first_seen": "2026-12-12",
    "title": "New Wave Nights: 80s New Wave Tribute at Rivet",
    "venue": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
    "date": "2027-01-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "new-wave-nights-live-at-the-gem-spring-city": {
    "first_seen": "2026-11-22",
@@ -4274,7 +4281,7 @@
    "title": "NYC Comedy TakeOver At Steel",
    "venue": "Steel City Coffeehouse & Brewery",
    "date": "2027-01-15",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "oaks-christmas-market": {
    "first_seen": "2026-11-08",
@@ -4312,7 +4319,7 @@
    "title": "OFF BOOK – THE IMPROVISED MUSICAL",
    "venue": "The Colonial Theatre",
    "date": "2027-02-20",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "oktoberruck-phoenixville-fall-food-truck-event": {
    "first_seen": "2026-09-22",
@@ -4326,7 +4333,7 @@
    "title": "Old School Returns to Water Tower Live",
    "venue": "The Water Tower Live at Arnold's, Oaks",
    "date": "2027-03-06",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "old-school-with-cross-eyed-mary-live-at-water-tower-live": {
    "first_seen": "2026-10-12",
@@ -4354,7 +4361,7 @@
    "title": "Organ Fairchild with EMM!",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-02-05",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "orion-communities-presents-orion-communities-presents-music-for-everyone-vanessa": {
    "first_seen": "2026-09-03",
@@ -4485,14 +4492,14 @@
    "title": "Perk Valley School District Essay Contest Winner Announcement",
    "venue": "Schwenksville Elementary, Ursinus College, Collegeville",
    "date": "2027-01-20",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "perkiomen-valley-school-district-remembers-dr-martin-luther-king-jr": {
    "first_seen": "2026-12-16",
    "title": "Perkiomen Valley School District Remembers Dr. Martin Luther King Jr.",
    "venue": "Perkiomen Valley High School (Cafeteria and Classrooms), Ursinus College, Collegeville",
    "date": "2027-01-18",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "pet-sounds-live-a-beach-boys-celebration": {
    "first_seen": "2026-08-19",
@@ -4521,7 +4528,7 @@
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-14",
    "end": "2027-01-17",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "philadelphia-fishing-show": {
    "first_seen": "2026-11-22",
@@ -4529,7 +4536,7 @@
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-08",
    "end": "2027-01-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "philadelphia-gift-show": {
    "first_seen": "2026-12-13",
@@ -4537,7 +4544,7 @@
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-31",
    "end": "2027-02-02",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "philadelphia-golf-show": {
    "first_seen": "2026-12-19",
@@ -4545,7 +4552,7 @@
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-02-05",
    "end": "2027-02-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "philadelphia-oddities-curiosities-expo": {
    "first_seen": "2026-07-19",
@@ -4587,7 +4594,7 @@
    "title": "Chocolate Wine and Whiskey Festival",
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "philly-phavorites-expo": {
    "first_seen": "2026-06-24",
@@ -4615,14 +4622,14 @@
    "title": "Phoenix Chamber & The Colonial Present Phoenix Chamber: Concert III",
    "venue": "The Colonial Theatre",
    "date": "2027-03-16",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "phoenix-chamber-the-colonial-present-phoenix-chamber-concert-iv": {
    "first_seen": "2026-09-30",
    "title": "Phoenix Chamber & The Colonial Present Phoenix Chamber: Concert IV",
    "venue": "The Colonial Theatre",
    "date": "2027-05-18",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "phoenix-chamber-the-colonial-present-phoenix-chamber-music-concert-ii": {
    "first_seen": "2026-09-30",
@@ -4692,7 +4699,7 @@
    "title": "Phoenixville Chinese New Year Party",
    "venue": "Kuntao Martial Arts Club, 238 Church St, Phoenixville",
    "date": "2027-02-06",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "phoenixville-fall-fest-trunk-or-treat": {
    "first_seen": "2026-09-20",
@@ -4710,7 +4717,7 @@
   },
   "phoenixville-farmers-market": {
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "title": "Phoenixville Farmers Market",
    "venue": "Under Gay Street Bridge",
    "date": "2027-01-02"
@@ -4916,7 +4923,7 @@
    "title": "Phuture Phantoms Designer Bag Bingo",
    "venue": "Kimberton Fire Company & Fairgrounds, 61 Firehouse Ln, Kimberton",
    "date": "2027-01-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "pioneer-pole-buildings-40th-annual-motorsports-racecar-and-trade-show": {
    "first_seen": "2026-12-07",
@@ -4924,7 +4931,7 @@
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-22",
    "end": "2027-01-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "plantella": {
    "first_seen": "2026-12-20",
@@ -4932,7 +4939,7 @@
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-02-06",
    "end": "2027-02-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "pluto-tv-summer-of-cinema-free-movie-weekend-at-colonial-theatre": {
    "first_seen": "2026-06-09",
@@ -4988,7 +4995,7 @@
    "title": "Pottstown Polar Bear Swim and New Year's Day Bonfire",
    "venue": "Riverfront Park, 140 College Dr, Pottstown",
    "date": "2027-01-01",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "practical-magic-witchy-wednesday-at-colonial-theatre": {
    "first_seen": "2026-10-01",
@@ -5002,28 +5009,28 @@
    "title": "Pre-Valentine's Day 90's R&B Sing Along Experience",
    "venue": "Oaks Center Cinema, 180 Mill Rd, Oaks",
    "date": "2027-02-06",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "preschool-ballet-class": {
    "first_seen": "2026-11-15",
    "title": "Preschool Ballet Class",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-08",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "preschool-playtime": {
    "first_seen": "2026-12-10",
    "title": "Preschool Playtime",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-15",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "preschool-yoga-mindfulness-class": {
    "first_seen": "2026-12-10",
    "title": "Preschool Yoga Mindfulness Class",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-22",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "prfm-afterparty-vacant-progress-f-o-d-animalha-s": {
    "first_seen": "2026-08-05",
@@ -5086,7 +5093,7 @@
    "title": "Px3 with Apple Juice Jones",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "pxv-inside-out-music-series-final-sunday-of-the-season": {
    "first_seen": "2026-09-04",
@@ -5157,7 +5164,7 @@
    "title": "Reads & Company Presents Pam Jenoff, Author of The Society of Forgotten Wives: Live in Phoenixville",
    "venue": "The Colonial Theatre",
    "date": "2027-02-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "real-diamond-band-a-tribute-to-neil-diamond": {
    "first_seen": "2026-08-14",
@@ -5304,7 +5311,7 @@
    "title": "Salsa & Bachata Night w/ Lessons inside SunnyBrook",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-28",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "salsa-bachata-night-with-dance-lessons-at-souljoel-s": {
    "first_seen": "2026-09-12",
@@ -5368,7 +5375,7 @@
    "title": "School of Rock Royersford: End of Season Performances",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-16",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "school-of-rock-royersford-summer-of-festivals-day-1": {
    "first_seen": "2026-08-22",
@@ -5431,7 +5438,7 @@
    "title": "SCPL Book Club",
    "venue": "Spring City Public Library, 245 Broad St, Spring City",
    "date": "2027-01-28",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "second-sundays-kids-teens-open-mic-at-steel-city": {
    "first_seen": "2026-09-29",
@@ -5452,7 +5459,7 @@
    "title": "Sentinels of the Sea: What Dolphins Reveal About a Changing Ocean, and How Can AI Help",
    "venue": "Olin Auditorium, Ursinus College, Collegeville",
    "date": "2027-03-24",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "sewing-the-symbol-history-of-flag-manufacturing-in-se-pennsylvania": {
    "first_seen": "2026-09-03",
@@ -5466,7 +5473,7 @@
    "title": "Sewing Workshop with His Majesty's 40th Regiment of Foot",
    "venue": "Valley Forge National Historical Park, Valley Forge",
    "date": "2027-02-27",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "shannon-curtis-80s-kids-2-live-at-the-gem": {
    "first_seen": "2026-09-07",
@@ -5480,7 +5487,7 @@
    "title": "Shark 2.0 at Water Tower Live",
    "venue": "The Water Tower Live at Arnold's, Oaks",
    "date": "2027-01-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "shelly-belly-live-stand-up-comedy-at-souljoel-s": {
    "first_seen": "2026-09-23",
@@ -5509,7 +5516,7 @@
    "venue": "Greater Philadelphia Expo Center",
    "date": "2027-01-08",
    "end": "2027-01-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "sinatra-bobby-darin-desimone-brothers-matinee-show": {
    "first_seen": "2026-08-14",
@@ -5587,14 +5594,14 @@
    "title": "Sock Hop w/ Flaming Dick and the Hot Rods at SunnyBrook",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "solas-shamrock-city-tell-god-the-devil-tour": {
    "first_seen": "2026-11-04",
    "title": "SOLAS SHAMROCK CITY Tell God & The Devil Tour 2027",
    "venue": "The Colonial Theatre",
    "date": "2027-03-13",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "songwriter-night-rob-tait-band-andrea-nardello-kate-mills": {
    "first_seen": "2026-09-11",
@@ -5609,7 +5616,7 @@
    "venue": "Valley Forge Casino Resort, 1160 1st Ave, King of Prussia",
    "date": "2027-02-18",
    "end": "2027-02-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "souljoel-s-alumni-allstars-comedy-show": {
    "first_seen": "2026-09-30",
@@ -5644,14 +5651,14 @@
    "title": "Spanish Story Time",
    "venue": "Royersford Free Public Library, Royersford",
    "date": "2027-01-25",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "special-characters-and-lackadaisical-lemon": {
    "first_seen": "2026-12-30",
    "title": "Special Characters and Lackadaisical Lemon",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-14",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "special-event-2-shows-w-ben-bailey": {
    "first_seen": "2026-11-15",
@@ -5679,14 +5686,14 @@
    "title": "Special Friday Night All Ages Line Dancing with 92.5 WXTU",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-19",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "special-friday-night-all-ages-line-dancing-with-boot-scootin-becky": {
    "first_seen": "2026-11-15",
    "title": "Special Friday Night All Ages Line Dancing with Boot Scootin Becky",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-15",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "special-friday-night-all-ages-line-dancing-with-jeff-kurkjian-from-92-5-wxtu": {
    "first_seen": "2026-11-15",
@@ -5714,7 +5721,7 @@
    "title": "Special Music Event: Shot of Southern inside SunnyBrook",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "special-thanksgiving-story-time": {
    "first_seen": "2026-11-15",
@@ -5728,7 +5735,7 @@
    "title": "Special Valentine's Event: The Power Play Reunion Show at SunnyBrook",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-13",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "spirit-of-phoenixville-halloween-parade-trunk-or-treat": {
    "first_seen": "2026-09-20",
@@ -5791,7 +5798,7 @@
    "title": "Spring-Ford Music Association Designer Purse Bingo",
    "venue": "Royersford Fire Department Banquet Hall, 269 Green St, Royersford",
    "date": "2027-02-19",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "spring-theater-auditions": {
    "first_seen": "2026-11-23",
@@ -5805,28 +5812,28 @@
    "title": "St Paddy's Day Themed Bingo at SunnyBrook (March 17th)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-17",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "stage-door-series-let-s-go-to-the-movies": {
    "first_seen": "2026-12-03",
    "title": "Stage Door Series: Let’s Go to the Movies!",
    "venue": "The Colonial Theatre",
    "date": "2027-01-30",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "stand-up-comedy-class-at-souljoel-s-january": {
    "first_seen": "2026-11-15",
    "title": "Stand-Up Comedy Class at SoulJoel's (January)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-06",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "stand-up-comedy-class-at-souljoel-s-march": {
    "first_seen": "2026-12-12",
    "title": "Stand-Up Comedy Class at SoulJoel's (March)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "start-making-sense-talking-heads-tribute": {
    "first_seen": "2026-09-24",
@@ -5854,7 +5861,7 @@
    "title": "Steel Chef Phoenixville 2027",
    "venue": "HEART Campus, 146 Church St, Phoenixville",
    "date": "2027-01-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "steel-city-comedy-night": {
    "first_seen": "2026-08-29",
@@ -5868,7 +5875,7 @@
    "title": "Steel Pulse “Reggae Against Racism” World Tour 2026",
    "venue": "The Colonial Theatre",
    "date": "2027-04-10",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "steps-toward-recovery-phoenixville-community-walk": {
    "first_seen": "2026-07-25",
@@ -5896,7 +5903,7 @@
    "title": "Stir, Simmer, Sweeten! A Colonial Treats Workshop",
    "venue": "Pottsgrove Manor, 100 W King St, Pottstown",
    "date": "2027-02-13",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "stone-cold-the-jackal-live-comedy-at-souljoel-s": {
    "first_seen": "2026-11-09",
@@ -5917,14 +5924,14 @@
    "title": "Story Time with the LeRoux School of Dance",
    "venue": "Royersford Free Public Library, Royersford",
    "date": "2027-01-08",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "story-time-with-the-woman-s-club-of-royersford": {
    "first_seen": "2026-12-19",
    "title": "Story Time with the Woman's Club of Royersford",
    "venue": "Royersford Free Public Library, Royersford",
    "date": "2027-01-22",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "storytime-in-the-park-at-lower-perkiomen-valley-park": {
    "first_seen": "2026-09-03",
@@ -6036,7 +6043,7 @@
    "title": "Taste of Phoenixville: 25th Anniversary",
    "venue": "Franklin Commons, 400 Franklin Ave, Phoenixville",
    "date": "2027-01-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "tavern-night-at-dewees-tavern-german-buffet": {
    "first_seen": "2026-09-03",
@@ -6050,7 +6057,7 @@
    "title": "TELL ME LIES a Celebration of Fleetwood Mac",
    "venue": "The Colonial Theatre",
    "date": "2027-01-15",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "tell-williams-live-stand-up-comedy": {
    "first_seen": "2026-07-29",
@@ -6064,7 +6071,7 @@
    "title": "Terri Camilari Album Release show with opener Tracy Colletto",
    "venue": "Steel City Coffeehouse & Brewery",
    "date": "2027-01-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "thanksgiving-eve-comedy-showcase": {
    "first_seen": "2026-11-15",
@@ -6078,7 +6085,7 @@
    "title": "The 29ers",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-02-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "the-4th-annual-phoenixville-film-festival": {
    "first_seen": "2026-09-03",
@@ -6149,7 +6156,7 @@
    "title": "THE COLONIAL PRESENTS REZA | Edge of Illusion",
    "venue": "The Colonial Theatre",
    "date": "2027-01-28",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "the-cybertronic-spree-transformers-40th-anniversary-concert": {
    "first_seen": "2026-08-15",
@@ -6250,19 +6257,26 @@
    "date": "2026-10-14",
    "last_seen": "2026-10-14"
   },
+  "the-last-big-band-live-jazz-at-rivet": {
+   "first_seen": "2027-01-01",
+   "title": "The Last Big Band: Live Jazz at Rivet",
+   "venue": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
+   "date": "2027-02-10",
+   "last_seen": "2027-01-01"
+  },
   "the-learning-experience-family-fun-night": {
    "first_seen": "2026-12-28",
    "title": "The Learning Experience Family Fun Night!",
    "venue": "The Barn Yard, 305 2nd Ave, Collegeville",
    "date": "2027-02-24",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "the-legendary-bob-pantano-dance-party": {
    "first_seen": "2026-12-12",
    "title": "The Legendary Bob Pantano Dance Party",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "the-lightning-thief-the-percy-jackson-musical-methacton-community-theater": {
    "first_seen": "2026-09-07",
@@ -6358,6 +6372,13 @@
    "date": "2026-12-06",
    "last_seen": "2026-12-06"
   },
+  "the-platinum-series-last-track-standing-hip-hop-competition": {
+   "first_seen": "2027-01-01",
+   "title": "The Platinum Series: Last Track Standing (Hip-Hop Competition)",
+   "venue": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
+   "date": "2027-01-08",
+   "last_seen": "2027-01-01"
+  },
   "the-regulars-darth-brandon-tight-spiral-morning-person": {
    "first_seen": "2026-08-29",
    "last_seen": "2026-09-10",
@@ -6412,14 +6433,14 @@
    "title": "The Vibe Philadelphia: R&B and Dance Act",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-22",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "the-war-and-treaty": {
    "first_seen": "2026-12-07",
    "title": "The War And Treaty",
    "venue": "The Colonial Theatre",
    "date": "2027-05-13",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "the-wedding-funeral": {
    "first_seen": "2026-06-11",
@@ -6462,14 +6483,14 @@
    "title": "Three Course Wine & Food Pairing Dinner",
    "venue": "Evansburg Vineyards, Collegeville",
    "date": "2027-01-29",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "thriller-book-club": {
    "first_seen": "2026-12-19",
    "title": "Thriller Book Club",
    "venue": "Royersford Free Public Library, Royersford",
    "date": "2027-01-11",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "thrilling-thursdays-kookoo-the-cartoon-magician-free-family-show": {
    "first_seen": "2026-07-15",
@@ -6483,7 +6504,7 @@
    "title": "Tier One Tales: Stories of The Greatest Seal Team 6 Missions in History",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-01-08",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "tony-dabas-live-stand-up-comedy": {
    "first_seen": "2026-07-29",
@@ -6667,7 +6688,7 @@
    "title": "Ursinus College Wind Ensemble Concert",
    "venue": "Berman Museum, Ursinus College, Collegeville",
    "date": "2027-02-19",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "ursinus-college-wind-ensemble-halloween-spectacular": {
    "first_seen": "2026-10-02",
@@ -6703,35 +6724,35 @@
    "title": "Valentine's Day Story Time",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-02-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "valentine-s-day-themed-bingo-at-sunnybrook-february-3rd": {
    "first_seen": "2026-11-15",
    "title": "Valentine's Day Themed Bingo at SunnyBrook (February 3rd)",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-03",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "valentine-s-day-themed-inclusive-dance-at-souljoel-s": {
    "first_seen": "2026-12-29",
    "title": "Valentine's Day Themed Inclusive Dance at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-06",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "valentine-s-day-weekend-w-am-radio-and-the-horns": {
    "first_seen": "2026-11-15",
    "title": "Valentine's Day Weekend w/ AM Radio and the Horns",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "valentine-s-day-weekend-w-comedian-caroline-rhea-at-souljoel-s": {
    "first_seen": "2026-12-16",
    "title": "Valentine's Day Weekend w/ Comedian Caroline Rhea at SoulJoel's",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-02-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "valley-forge-art-in-the-park-pawlings-farm": {
    "first_seen": "2026-07-20",
@@ -6822,21 +6843,21 @@
    "title": "Water Tower Live presents DJ Gabagool's Lover Karaoke",
    "venue": "The Water Tower Live at Arnold's, Oaks",
    "date": "2027-02-12",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "water-tower-live-presents-fitz-magee": {
    "first_seen": "2026-12-09",
    "title": "Water Tower Live Presents Fitz Magee",
    "venue": "The Water Tower Live at Arnold's, Oaks",
    "date": "2027-02-20",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "water-tower-live-presents-main-line-school-of-rock": {
    "first_seen": "2026-12-23",
    "title": "Water Tower Live presents Main Line School of Rock",
    "venue": "The Water Tower Live at Arnold's, Oaks",
    "date": "2027-03-13",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "watsky-x-infinity-anniversary-tour": {
    "first_seen": "2026-09-03",
@@ -6850,7 +6871,7 @@
    "title": "WCR Mahjong Group",
    "venue": "Spring City Public Library, 245 Broad St, Spring City",
    "date": "2027-01-04",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "west-vincent-fall-fest": {
    "first_seen": "2026-10-09",
@@ -6871,7 +6892,7 @@
    "title": "WHYY Bridging Blocks: Is Free Speech Truly Free?",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-21",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "wicked-gluten-free-expo-greater-philadelphia": {
    "first_seen": "2026-06-19",
@@ -6900,7 +6921,7 @@
    "title": "Wine-Ing Down Comedy Show",
    "venue": "Evansburg Vineyards, Collegeville",
    "date": "2027-01-22",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "winemaker-s-tour-tasting-at-evansburg-vineyards": {
    "first_seen": "2026-09-03",
@@ -6942,7 +6963,7 @@
    "title": "Winter Jam 2027: Four Bands for a Good Cause",
    "venue": "The Hall at Hookies, Royersford Fire Company, 269 Green St, Royersford",
    "date": "2027-01-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "winter-luminary-nights-at-jenkins-arboretum-gardens": {
    "first_seen": "2026-11-23",
@@ -6978,21 +6999,21 @@
    "title": "Wood Flower Plays \"0044\": A Tribute to J.D. Crowe & The New South",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-23",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "words-in-progress-a-writer-s-support-group": {
    "first_seen": "2026-11-15",
    "title": "Words in Progress: A Writer's Support Group",
    "venue": "Phoenixville Public Library, 183 Second Ave, Phoenixville",
    "date": "2027-01-16",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "world-war-ii-dance-w-swing-fever": {
    "first_seen": "2026-12-17",
    "title": "World War II Dance w/ Swing Fever",
    "venue": "SoulJoel's at SunnyBrook, 50 SunnyBrook Rd, Pottstown",
    "date": "2027-03-07",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "wuffjam-annual-dog-friendly-festival-at-reeves-park": {
    "first_seen": "2026-08-21",
@@ -7041,7 +7062,7 @@
    "title": "Zendog: A Grateful Dead Tribute",
    "venue": "The Gem Music Hall, 66 N Main St, Spring City",
    "date": "2027-01-09",
-   "last_seen": "2026-12-31"
+   "last_seen": "2027-01-01"
   },
   "zoey-the-iconic-live-at-the-gem-spring-city": {
    "first_seen": "2026-09-21",
