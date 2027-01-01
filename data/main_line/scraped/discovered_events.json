@@ -202,32 +202,6 @@
     "action_link": "https://delcolibraries.libcal.com/event/18238695"
   },
   {
-    "id": "discovered_tpl_family_escape_room_20261230",
-    "type": "event",
-    "title": "Family Escape Room",
-    "venue_info": {
-      "name": "Tredyffrin Public Library, Strafford",
-      "location": {
-        "lat": 40.056,
-        "lng": -75.403
-      }
-    },
-    "raw_date_string": "Dec 30, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Free",
-        "Indoor",
-        "Registration"
-      ],
-      "time": "1:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://ccls.libcal.com/event/18047715"
-  },
-  {
     "id": "discovered_tpl_camerata_20270116",
     "type": "event",
     "title": "Camerata Philadelphia Concert",
@@ -435,30 +409,6 @@
       "image": ""
     },
     "action_link": "https://www.eastern.edu/events/eu-playwriting-festival"
-  },
-  {
-    "id": "discovered_nova_wbb_georgetown_20261230",
-    "type": "event",
-    "title": "Villanova Women's Basketball vs. Georgetown",
-    "venue_info": {
-      "name": "Finneran Pavilion, Villanova",
-      "location": {
-        "lat": 40.0349,
-        "lng": -75.3378
-      }
-    },
-    "raw_date_string": "Dec 30, 2026",
-    "attributes": {
-      "category": "Sports",
-      "vibes": [
-        "Indoor"
-      ],
-      "time": "7:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://villanova.com/sports/womens-basketball/schedule"
   },
   {
     "id": "discovered_bm_farmers_market_20270102",
@@ -923,31 +873,6 @@
     "action_link": "https://marketspread.com/market/15456/bryn-mawr-farmers-market/events/105248/"
   },
   {
-    "id": "discovered_pennwynne_drive_in_movie_20261230",
-    "type": "event",
-    "title": "\"Drive In\" Movie Matinee (Toy Story 5)",
-    "venue_info": {
-      "name": "Penn Wynne Library, Wynnewood",
-      "location": {
-        "lat": 39.988,
-        "lng": -75.264
-      }
-    },
-    "raw_date_string": "Dec 30, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Indoor",
-        "Family"
-      ],
-      "time": "2:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://lmls.libcal.com/event/17898258"
-  },
-  {
     "id": "discovered_belmont_community_vision_board_20270102",
     "type": "event",
     "title": "Community 2027 Vision Board",
@@ -1325,54 +1250,6 @@
     "action_link": "https://mainlineart.org/event/lunar-new-year-celebration-4"
   },
   {
-    "id": "discovered_118north_love_you_to_tribute_to_the_b_20261230",
-    "type": "event",
-    "title": "Love You To: Tribute to The Beatles",
-    "venue_info": {
-      "name": "118 North, Wayne",
-      "location": {
-        "lat": 40.0445,
-        "lng": -75.388
-      }
-    },
-    "raw_date_string": "Dec 30, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "21+"
-      ],
-      "price": "$15"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://118northwayne.com/calendar/"
-  },
-  {
-    "id": "discovered_118north_new_year_s_eve_with_basic_ca_20261231",
-    "type": "event",
-    "title": "New Year's Eve with Basic Cable",
-    "venue_info": {
-      "name": "118 North, Wayne",
-      "location": {
-        "lat": 40.0445,
-        "lng": -75.388
-      }
-    },
-    "raw_date_string": "Dec 31, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "21+"
-      ],
-      "price": "$75"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://118northwayne.com/calendar/"
-  },
-  {
     "id": "discovered_118north_julia_miralles_owen_schwinn_20270102",
     "type": "event",
     "title": "Julia Miralles + Owen Schwinn",
@@ -1447,7 +1324,7 @@
   {
     "id": "discovered_118north_tony_trischka_20270106",
     "type": "event",
-    "title": "Tony Trischka",
+    "title": "Tony Trischka with Danny Black (of Good Old War)",
     "venue_info": {
       "name": "118 North, Wayne",
       "location": {
@@ -2495,33 +2372,6 @@
     "action_link": "https://www.brynmawr.edu/inside/latest/events/basketball-vs-muhlenberg-college"
   },
   {
-    "id": "discovered_harriton_meet_the_menagerie_20261230",
-    "type": "event",
-    "title": "Meet the Menagerie at Harriton House",
-    "venue_info": {
-      "name": "Harriton House, Bryn Mawr",
-      "location": {
-        "lat": 40.0353,
-        "lng": -75.3105
-      }
-    },
-    "raw_date_string": "Dec 30, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Free",
-        "Outdoor",
-        "Animals"
-      ],
-      "price": "Free",
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://harritonhouse.org/"
-  },
-  {
     "id": "discovered_bmpc_impressions_20270110",
     "type": "event",
     "title": "Impressions: Lauren Hallquist Anderson (exhibition)",
@@ -2545,32 +2395,6 @@
       "image": ""
     },
     "action_link": "https://www.bmpc.org/Impressions"
-  },
-  {
-    "id": "discovered_lolas_noon_years_eve_20261231",
-    "type": "event",
-    "title": "Noon Year's Eve Family Celebration at Lola's Garden",
-    "venue_info": {
-      "name": "Lola's Garden, Suburban Square, Ardmore",
-      "location": {
-        "lat": 40.009,
-        "lng": -75.2867
-      }
-    },
-    "raw_date_string": "Dec 31, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family",
-        "New Year"
-      ],
-      "price": "$45 adults, $22 children",
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.lolasgardenrestaurant.com/noon-years-eve"
   },
   {
     "id": "discovered_goat_tree_cycle_20270109",
@@ -3641,55 +3465,6 @@
     "action_link": "https://haverfordathletics.com/sports/womens-basketball/schedule"
   },
   {
-    "id": "discovered_pschs_holiday_skating_20261228",
-    "type": "event",
-    "title": "Holiday Public Skating Sessions",
-    "venue_info": {
-      "name": "Philadelphia Skating Club & Humane Society, Ardmore",
-      "location": {
-        "lat": 40.001,
-        "lng": -75.2955
-      }
-    },
-    "raw_date_string": "Dec 28 - 30, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Family",
-        "Indoor"
-      ],
-      "price": "$10, skate rental $5"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://pschs.org/public-skating"
-  },
-  {
-    "id": "discovered_charstave_jon_dichter_20261230",
-    "type": "event",
-    "title": "Live Music: Jon Dichter",
-    "venue_info": {
-      "name": "Char & Stave, Ardmore",
-      "location": {
-        "lat": 40.0079,
-        "lng": -75.2893
-      }
-    },
-    "raw_date_string": "Dec 30, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Live Music",
-        "Nightlife"
-      ]
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.charandstave.com/events"
-  },
-  {
     "id": "discovered_charstave_deb_callahan_20270106",
     "type": "event",
     "title": "Live Music: Deb Callahan",
@@ -4087,33 +3862,6 @@
       "image": ""
     },
     "action_link": "https://www.phillyjcc.com/event/penn-2/"
-  },
-  {
-    "id": "discovered_mluc_nye_family_party_20261231",
-    "type": "event",
-    "title": "Early New Year's Eve Family Party",
-    "venue_info": {
-      "name": "Main Line Unitarian Church, Devon",
-      "location": {
-        "lat": 40.0335,
-        "lng": -75.418
-      }
-    },
-    "raw_date_string": "Dec 31, 2026",
-    "attributes": {
-      "category": "Kids & Family",
-      "vibes": [
-        "Free",
-        "Family",
-        "New Year"
-      ],
-      "price": "Free",
-      "time": "5:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://mluc.org/event/early-new-years-eve-family-party-2026/"
   },
   {
     "id": "discovered_mluc_open_mic_20270108",
@@ -5792,5 +5540,893 @@
       "image": ""
     },
     "action_link": "https://lmls.libcal.com/event/18303231"
+  },
+  {
+    "id": "discovered_sju_wbb_george_washington_20270103",
+    "type": "event",
+    "title": "Saint Joseph's Women's Basketball vs. George Washington (CYO Day)",
+    "venue_info": {
+      "name": "Hagan Arena, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.9951,
+        "lng": -75.2405
+      }
+    },
+    "raw_date_string": "Jan 3, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://sjuhawks.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_sju_wbb_la_salle_20270106",
+    "type": "event",
+    "title": "Saint Joseph's Women's Basketball vs. La Salle",
+    "venue_info": {
+      "name": "Hagan Arena, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.9951,
+        "lng": -75.2405
+      }
+    },
+    "raw_date_string": "Jan 6, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://sjuhawks.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_sju_mbb_george_mason_20270109",
+    "type": "event",
+    "title": "Saint Joseph's Men's Basketball vs. George Mason",
+    "venue_info": {
+      "name": "Hagan Arena, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.9951,
+        "lng": -75.2405
+      }
+    },
+    "raw_date_string": "Jan 9, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://sjuhawks.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_sju_wbb_davidson_20270117",
+    "type": "event",
+    "title": "Saint Joseph's Women's Basketball vs. Davidson (Princess and Pirates, Alumni Game)",
+    "venue_info": {
+      "name": "Hagan Arena, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.9951,
+        "lng": -75.2405
+      }
+    },
+    "raw_date_string": "Jan 17, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://sjuhawks.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_sju_mbb_vcu_20270118",
+    "type": "event",
+    "title": "Saint Joseph's Men's Basketball vs. VCU",
+    "venue_info": {
+      "name": "Hagan Arena, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.9951,
+        "lng": -75.2405
+      }
+    },
+    "raw_date_string": "Jan 18, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://sjuhawks.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_sju_wbb_fordham_20270120",
+    "type": "event",
+    "title": "Saint Joseph's Women's Basketball vs. Fordham",
+    "venue_info": {
+      "name": "Hagan Arena, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.9951,
+        "lng": -75.2405
+      }
+    },
+    "raw_date_string": "Jan 20, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://sjuhawks.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_sju_mbb_saint_louis_20270123",
+    "type": "event",
+    "title": "Saint Joseph's Men's Basketball vs. Saint Louis",
+    "venue_info": {
+      "name": "Hagan Arena, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.9951,
+        "lng": -75.2405
+      }
+    },
+    "raw_date_string": "Jan 23, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://sjuhawks.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_sju_wbb_loyola_chicago_20270130",
+    "type": "event",
+    "title": "Saint Joseph's Women's Basketball vs. Loyola Chicago (National Girls & Women in Sports Day)",
+    "venue_info": {
+      "name": "Hagan Arena, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.9951,
+        "lng": -75.2405
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://sjuhawks.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_sju_mbb_la_salle_20270206",
+    "type": "event",
+    "title": "Saint Joseph's Men's Basketball vs. La Salle",
+    "venue_info": {
+      "name": "Hagan Arena, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.9951,
+        "lng": -75.2405
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://sjuhawks.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_sju_mbb_fordham_20270209",
+    "type": "event",
+    "title": "Saint Joseph's Men's Basketball vs. Fordham",
+    "venue_info": {
+      "name": "Hagan Arena, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.9951,
+        "lng": -75.2405
+      }
+    },
+    "raw_date_string": "Feb 9, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://sjuhawks.com/sports/mens-basketball/schedule"
+  },
+  {
+    "id": "discovered_sju_wbb_st_bonaventure_20270210",
+    "type": "event",
+    "title": "Saint Joseph's Women's Basketball vs. St. Bonaventure",
+    "venue_info": {
+      "name": "Hagan Arena, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.9951,
+        "lng": -75.2405
+      }
+    },
+    "raw_date_string": "Feb 10, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://sjuhawks.com/sports/womens-basketball/schedule"
+  },
+  {
+    "id": "discovered_jcc_learn_lite_bites_20270112",
+    "type": "event",
+    "title": "Learn and Lite Bites: Advanced Care Planning (Main Line Health talk and light lunch)",
+    "venue_info": {
+      "name": "Kaiserman JCC, Wynnewood",
+      "location": {
+        "lat": 39.99,
+        "lng": -75.277
+      }
+    },
+    "raw_date_string": "Jan 12, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.phillyjcc.com/event/jan-lalb/"
+  },
+  {
+    "id": "discovered_jcc_mlk_day_20270118",
+    "type": "event",
+    "title": "MLK Day At The J (day of service, all ages)",
+    "venue_info": {
+      "name": "Kaiserman JCC, Wynnewood",
+      "location": {
+        "lat": 39.99,
+        "lng": -75.277
+      }
+    },
+    "raw_date_string": "Jan 18, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.phillyjcc.com/event/mlk2027/"
+  },
+  {
+    "id": "discovered_jcc_diamond_art_tree_of_life_20270125",
+    "type": "event",
+    "title": "Diamond Art: Tree of Life Edition (Gems at the J workshop)",
+    "venue_info": {
+      "name": "Kaiserman JCC, Wynnewood",
+      "location": {
+        "lat": 39.99,
+        "lng": -75.277
+      }
+    },
+    "raw_date_string": "Jan 25, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [],
+      "price": "$20"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.phillyjcc.com/event/diamond-tree/"
+  },
+  {
+    "id": "discovered_maguire_curator_tour_20270205",
+    "type": "event",
+    "title": "Force/Field Curator Tour with Erin Downey, Ph.D.",
+    "venue_info": {
+      "name": "Frances M. Maguire Art Museum, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.999,
+        "lng": -75.247
+      }
+    },
+    "raw_date_string": "Feb 5, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [],
+      "price": "RSVP required"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.sju.edu/maguire-art-museum/exhibitions/force-field"
+  },
+  {
+    "id": "discovered_maguire_maker_meetup_20270207",
+    "type": "event",
+    "title": "Maker Meetup: Community Art Day at the Museum (knitting circle, papermaking)",
+    "venue_info": {
+      "name": "Frances M. Maguire Art Museum, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.999,
+        "lng": -75.247
+      }
+    },
+    "raw_date_string": "Feb 7, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [],
+      "price": "RSVP required"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.sju.edu/maguire-art-museum/exhibitions/fiber-art"
+  },
+  {
+    "id": "discovered_maguire_paint_sip_unwind_20270211",
+    "type": "event",
+    "title": "Paint, Sip, and Unwind! (guided painting with mocktails)",
+    "venue_info": {
+      "name": "Frances M. Maguire Art Museum, Saint Joseph's University, Merion",
+      "location": {
+        "lat": 39.999,
+        "lng": -75.247
+      }
+    },
+    "raw_date_string": "Feb 11, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [],
+      "price": "RSVP required"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.sju.edu/maguire-art-museum/exhibitions/force-field"
+  },
+  {
+    "id": "discovered_penn_wynne_card_crafts_20270211",
+    "type": "event",
+    "title": "Card Crafts (drop in, families, kids and teens)",
+    "venue_info": {
+      "name": "Penn Wynne Library, Wynnewood",
+      "location": {
+        "lat": 39.988,
+        "lng": -75.264
+      }
+    },
+    "raw_date_string": "Feb 11, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://lmls.libcal.com/event/18205749"
+  },
+  {
+    "id": "discovered_wac_valentines_dinner_20270211",
+    "type": "event",
+    "title": "Valentines Dinner with Wine Pairing with Chef Karen Bentz",
+    "venue_info": {
+      "name": "Wayne Art Center, Wayne",
+      "location": {
+        "lat": 40.0468,
+        "lng": -75.3905
+      }
+    },
+    "raw_date_string": "Feb 11, 2027",
+    "attributes": {
+      "category": "Food & Drink",
+      "vibes": [],
+      "price": "$85 members, $100 non-members"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://wayneart.org/events/2211/valentines-dinner-with-wine-pairing-with-chef-karen-bentz"
+  },
+  {
+    "id": "discovered_wac_art_of_fantasy_20270206",
+    "type": "event",
+    "title": "Drawing Workshop: The Art of Fantasy (ages 7+)",
+    "venue_info": {
+      "name": "Wayne Art Center, Wayne",
+      "location": {
+        "lat": 40.0468,
+        "lng": -75.3905
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [],
+      "price": "$60"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://wayneart.org/events/2220/drawing-workshop-the-art-of-fantasy"
+  },
+  {
+    "id": "discovered_willows_courage_to_change_20270114",
+    "type": "event",
+    "title": "The Courage to Change, Rise, and Reclaim: The Power of Community in Healing from Domestic Violence",
+    "venue_info": {
+      "name": "Willows Mansion, Radnor",
+      "location": {
+        "lat": 40.0188,
+        "lng": -75.3948
+      }
+    },
+    "raw_date_string": "Jan 14, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free (registration requested)"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://willowsparkpreserve.org/events/wellness-series-courage-to-change/"
+  },
+  {
+    "id": "discovered_willows_wellness_bonney_20270205",
+    "type": "event",
+    "title": "Spring Wellness Series: A Functional Medicine Approach to Lifelong Health with Dr. Seema Bonney",
+    "venue_info": {
+      "name": "Willows Mansion, Radnor",
+      "location": {
+        "lat": 40.0188,
+        "lng": -75.3948
+      }
+    },
+    "raw_date_string": "Feb 5, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free (registration requested)"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://willowsparkpreserve.org/events/wellness-series-spring-2027-1/"
+  },
+  {
+    "id": "discovered_mpb_journaling_kaplan_mayer_20270110",
+    "type": "event",
+    "title": "Hope & New Beginnings: A Journaling Workshop with Gabrielle Kaplan-Mayer",
+    "venue_info": {
+      "name": "Main Point Books, Wayne",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.3878
+      }
+    },
+    "raw_date_string": "Jan 10, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [],
+      "price": "See site (includes book)"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mainpointbooks.com/event/2027-01-10/hope-new-beginnings-journaling-workshop-gabrielle-kaplan-mayer"
+  },
+  {
+    "id": "discovered_mpb_midnight_release_party_20270111",
+    "type": "event",
+    "title": "The Court of Forgotten Melody Midnight Release Party",
+    "venue_info": {
+      "name": "Main Point Books, Wayne",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.3878
+      }
+    },
+    "raw_date_string": "Jan 11, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [],
+      "price": "$50 (one admission + book), $75 (two admissions + book)"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mainpointbooks.com/event/2027-01-11/court-forgotten-melody-midnight-release-party"
+  },
+  {
+    "id": "discovered_mpb_other_legacies_poets_20270121",
+    "type": "event",
+    "title": "Other Legacies: Great Unsung American Poets, with editor Adrienne Perry",
+    "venue_info": {
+      "name": "Main Point Books, Wayne",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.3878
+      }
+    },
+    "raw_date_string": "Jan 21, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free (registration requested)"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mainpointbooks.com/event/2027-01-21/other-legacies-great-unsung-american-poets-editor-adrienne-perry"
+  },
+  {
+    "id": "discovered_tredyffrin_pa_research_tools_20270211",
+    "type": "event",
+    "title": "Ten New Tools for Pennsylvania Research, by Kory L. Meyersink (Main Line Genealogy Club)",
+    "venue_info": {
+      "name": "Tredyffrin Public Library, Strafford",
+      "location": {
+        "lat": 40.056,
+        "lng": -75.403
+      }
+    },
+    "raw_date_string": "Feb 11, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18324676"
+  },
+  {
+    "id": "discovered_easttown_crafting_for_community_20270118",
+    "type": "event",
+    "title": "Crafting for Community with CHS's Black Student Union (MLK Day, all ages)",
+    "venue_info": {
+      "name": "Easttown Library, Berwyn",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.4389
+      }
+    },
+    "raw_date_string": "Jan 18, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18343877"
+  },
+  {
+    "id": "discovered_easttown_rock_n_roll_20270118",
+    "type": "event",
+    "title": "Rock n Roll: Bach to Rock Music for Little Ones (ages 1 to 3)",
+    "venue_info": {
+      "name": "Easttown Library, Berwyn",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.4389
+      }
+    },
+    "raw_date_string": "Jan 18, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18323906"
+  },
+  {
+    "id": "discovered_easttown_snapology_fidget_spinners_20270130",
+    "type": "event",
+    "title": "Snapology: Fidget Spinners (ages 6 to 11)",
+    "venue_info": {
+      "name": "Easttown Library, Berwyn",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.4389
+      }
+    },
+    "raw_date_string": "Jan 30, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18344540"
+  },
+  {
+    "id": "discovered_easttown_bookish_trivia_20270206",
+    "type": "event",
+    "title": "Bookish Trivia (with Prizes!), Take Your Child to the Library Day",
+    "venue_info": {
+      "name": "Easttown Library, Berwyn",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.4389
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18349830"
+  },
+  {
+    "id": "discovered_easttown_opera_whimsy_20270212",
+    "type": "event",
+    "title": "Opera Whimsy for Littles with Opera on Tap Philadelphia",
+    "venue_info": {
+      "name": "Easttown Library, Berwyn",
+      "location": {
+        "lat": 40.0451,
+        "lng": -75.4389
+      }
+    },
+    "raw_date_string": "Feb 12, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://ccls.libcal.com/event/18323261"
+  },
+  {
+    "id": "discovered_radnor_reading_rocks_20270212",
+    "type": "event",
+    "title": "Reading Rocks! Music, Dance and Comedy Show with Mr. Matt from Turtle Dance Music",
+    "venue_info": {
+      "name": "Radnor Memorial Library, Wayne",
+      "location": {
+        "lat": 40.0436,
+        "lng": -75.3889
+      }
+    },
+    "raw_date_string": "Feb 12, 2027",
+    "attributes": {
+      "category": "Kids & Family",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://delcolibraries.libcal.com/event/18292830"
+  },
+  {
+    "id": "discovered_bmfi_open_screen_monday_20270104",
+    "type": "event",
+    "title": "Open Screen Monday (local filmmakers screen their work)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.0228,
+        "lng": -75.3186
+      }
+    },
+    "raw_date_string": "Jan 4, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/open-screen-monday-1/"
+  },
+  {
+    "id": "discovered_bmfi_open_screen_monday_20270201",
+    "type": "event",
+    "title": "Open Screen Monday (local filmmakers screen their work)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.0228,
+        "lng": -75.3186
+      }
+    },
+    "raw_date_string": "Feb 1, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Free"
+      ],
+      "price": "Free"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/open-screen-monday-1/"
+  },
+  {
+    "id": "discovered_bmfi_secretary_seminar_20270211",
+    "type": "event",
+    "title": "Secretary with Cinema Classics Seminar (Alice Bullitt)",
+    "venue_info": {
+      "name": "Bryn Mawr Film Institute, Bryn Mawr",
+      "location": {
+        "lat": 40.0228,
+        "lng": -75.3186
+      }
+    },
+    "raw_date_string": "Feb 11, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://brynmawrfilm.org/event/secretary/"
+  },
+  {
+    "id": "discovered_cbw_cozy_craft_night_20270127",
+    "type": "event",
+    "title": "Cozy Craft Night at Children's Book World (bring your own craft)",
+    "venue_info": {
+      "name": "Children's Book World, Haverford",
+      "location": {
+        "lat": 40.0138,
+        "lng": -75.2996
+      }
+    },
+    "raw_date_string": "Jan 27, 2027",
+    "attributes": {
+      "category": "Community Event",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://childrensbookworld.net/event/cozy-craft-night-at-cbw-for-january/"
+  },
+  {
+    "id": "discovered_villanova_wlax_monmouth_20270206",
+    "type": "event",
+    "title": "Villanova Women's Lacrosse vs. Monmouth",
+    "venue_info": {
+      "name": "Villanova Stadium, Villanova",
+      "location": {
+        "lat": 40.0357,
+        "lng": -75.338
+      }
+    },
+    "raw_date_string": "Feb 6, 2027",
+    "attributes": {
+      "category": "Sports",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanova.com/sports/womens-lacrosse/schedule/2027"
+  },
+  {
+    "id": "discovered_villanova_theatre_passage_20270211",
+    "type": "event",
+    "title": "Passage by Christopher Chen (Villanova Theatre)",
+    "venue_info": {
+      "name": "Court Theatre, Mullen Center for the Performing Arts, Villanova",
+      "location": {
+        "lat": 40.0338,
+        "lng": -75.3372
+      }
+    },
+    "raw_date_string": "Feb 11 - 21, 2027",
+    "attributes": {
+      "category": "Theater",
+      "vibes": [],
+      "price": "See site"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://villanovatheatre.org/passage/"
+  },
+  {
+    "id": "discovered_mlac_creatively_cupid_20270212",
+    "type": "event",
+    "title": "Creatively Cupid: Couples Valentine Workshops (BYOB)",
+    "venue_info": {
+      "name": "Main Line Art Center, Haverford",
+      "location": {
+        "lat": 40.0128,
+        "lng": -75.3001
+      }
+    },
+    "raw_date_string": "Feb 12, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [],
+      "price": "$65 per pair members, $70 per pair non-members"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mainlineart.org/event/creatively-cupid-couples-valentine-workshops-3"
   }
 ]
