@@ -1,32 +1,5 @@
 [
   {
-    "id": "discovered_gem_stateside_nye_20261231",
-    "type": "event",
-    "title": "Stateside with Groot and DJ HA: New Year's Eve at The Gem",
-    "venue_info": {
-      "name": "The Gem Music Hall, 66 N Main St, Spring City",
-      "location": {
-        "lat": 40.1782,
-        "lng": -75.5478
-      }
-    },
-    "raw_date_string": "Dec 31, 2026",
-    "attributes": {
-      "category": "Live Music",
-      "vibes": [
-        "Live Music",
-        "New Year's Eve",
-        "Spring City"
-      ],
-      "price": "$15+",
-      "time": "8:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.thegemspringcity.com/event-details/stateside-with-groot-and-dj-ha"
-  },
-  {
     "id": "discovered_pottstown_polar_bear_swim_20270101",
     "type": "event",
     "title": "Pottstown Polar Bear Swim and New Year's Day Bonfire",
@@ -52,33 +25,6 @@
       "image": ""
     },
     "action_link": "https://happeningnext.com/event/pottstown-polar-bear-swim-eid3a0e8xmsto"
-  },
-  {
-    "id": "discovered_polar_paddle_20270102",
-    "type": "event",
-    "title": "Polar Paddle 2027 Kayak Race",
-    "venue_info": {
-      "name": "Trinley River Park, Limerick Township",
-      "location": {
-        "lat": 40.2075,
-        "lng": -75.572
-      }
-    },
-    "raw_date_string": "Jan 2, 2027",
-    "attributes": {
-      "category": "Sports",
-      "vibes": [
-        "Outdoor",
-        "Kayaking",
-        "Schuylkill River"
-      ],
-      "price": "Check Link",
-      "time": "11:00 AM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://happeningnext.com/event/polar-paddle-2027-eid3a0ea39rd8"
   },
   {
     "id": "discovered_gem_barkley_cove_20270102",
@@ -159,6 +105,31 @@
       "image": ""
     },
     "action_link": "https://phoenixvillechamber.org/news-events/events/harlem-wizards-vs-pasd-teachers"
+  },
+  {
+    "id": "discovered_rivet_last_track_standing_20270108",
+    "type": "event",
+    "title": "The Platinum Series: Last Track Standing (Hip-Hop Competition)",
+    "venue_info": {
+      "name": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
+      "location": {
+        "lat": 40.2459,
+        "lng": -75.6462
+      }
+    },
+    "raw_date_string": "Jan 8, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Nightlife"
+      ],
+      "time": "7:30 PM",
+      "price": "$17.85"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventbrite.com/e/the-platinum-series-last-track-standing-hip-hop-competition-tickets-2004835782795"
   },
   {
     "id": "discovered_gem_zendog_20270109",
@@ -745,6 +716,31 @@
       "image": ""
     },
     "action_link": "https://happeningnext.com/event/pre-valentines-day-90s-randampb-sing-along-experience-eid1ef0lapa2l1r"
+  },
+  {
+    "id": "discovered_rivet_last_big_band_20270210",
+    "type": "event",
+    "title": "The Last Big Band: Live Jazz at Rivet",
+    "venue_info": {
+      "name": "Rivet: Canteen & Assembly, 238 E High St, Pottstown",
+      "location": {
+        "lat": 40.2459,
+        "lng": -75.6462
+      }
+    },
+    "raw_date_string": "Feb 10, 2027",
+    "attributes": {
+      "category": "Live Music",
+      "vibes": [
+        "Jazz"
+      ],
+      "time": "6:00 PM",
+      "price": "$17.85"
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.eventbrite.com/e/the-last-big-band-live-jazz-at-rivet-tickets-2007938167110"
   },
   {
     "id": "discovered_gem_the_29ers_20270212",
