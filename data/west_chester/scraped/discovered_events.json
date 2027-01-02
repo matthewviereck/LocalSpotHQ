@@ -2311,5 +2311,80 @@
       "image": ""
     },
     "action_link": "https://mycchc.org/calendar-events/book-discussion-the-womans-hour/"
+  },
+  {
+    "id": "discovered_cchc_penn_holme_streets_20270121",
+    "type": "event",
+    "title": "Blinded by the Winter Light? William Penn, Thomas Holme and West Chester's Streets (virtual talk)",
+    "venue_info": {
+      "name": "Chester County History Center, West Chester",
+      "location": {
+        "lat": 39.9619,
+        "lng": -75.605
+      }
+    },
+    "raw_date_string": "Jan 21, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Virtual",
+        "History"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://mycchc.org/calendar-events/blinded-by-the-winter-light-the-340-year-long-influence-of-william-penn-and-thomas-holme-on-west-chesters-streets/"
+  },
+  {
+    "id": "discovered_brandywine_burchfield_20270131",
+    "type": "event",
+    "title": "Watercolor Stories: The Art of Charles E. Burchfield (exhibition)",
+    "venue_info": {
+      "name": "Brandywine Museum of Art, Chadds Ford",
+      "location": {
+        "lat": 39.8718,
+        "lng": -75.593
+      }
+    },
+    "raw_date_string": "Jan 31 - May 2, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Museum",
+        "Indoor"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brandywine.org/museum/exhibitions/watercolor-stories-art-charles-e-burchfield"
+  },
+  {
+    "id": "discovered_brandywine_wyeth_1982_20270220",
+    "type": "event",
+    "title": "Andrew Wyeth: 1982 (exhibition)",
+    "venue_info": {
+      "name": "Brandywine Museum of Art, Chadds Ford",
+      "location": {
+        "lat": 39.8718,
+        "lng": -75.593
+      }
+    },
+    "raw_date_string": "Feb 20 - Jul 11, 2027",
+    "attributes": {
+      "category": "Art & Culture",
+      "vibes": [
+        "Museum",
+        "Indoor"
+      ],
+      "price": ""
+    },
+    "media": {
+      "image": ""
+    },
+    "action_link": "https://www.brandywine.org/museum/exhibitions/andrew-wyeth-1982"
   }
 ]
