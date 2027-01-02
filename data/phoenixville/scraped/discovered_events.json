@@ -1,32 +1,5 @@
 [
   {
-    "id": "discovered_pottstown_polar_bear_swim_20270101",
-    "type": "event",
-    "title": "Pottstown Polar Bear Swim and New Year's Day Bonfire",
-    "venue_info": {
-      "name": "Riverfront Park, 140 College Dr, Pottstown",
-      "location": {
-        "lat": 40.2437,
-        "lng": -75.6577
-      }
-    },
-    "raw_date_string": "Jan 1, 2027",
-    "attributes": {
-      "category": "Community Event",
-      "vibes": [
-        "Free",
-        "Outdoor",
-        "New Year's Day"
-      ],
-      "price": "Free",
-      "time": "9:30 AM registration, 10:30 AM plunge"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://happeningnext.com/event/pottstown-polar-bear-swim-eid3a0e8xmsto"
-  },
-  {
     "id": "discovered_gem_barkley_cove_20270102",
     "type": "event",
     "title": "Barkley Cove with John Zarfati",
@@ -873,31 +846,5 @@
       "image": ""
     },
     "action_link": "https://www.thegemspringcity.com/event-details/hayley-jane-band-with-the-full"
-  },
-  {
-    "id": "discovered_vafo_40th_sewing_workshop_20270227",
-    "type": "event",
-    "title": "Sewing Workshop with His Majesty's 40th Regiment of Foot",
-    "venue_info": {
-      "name": "Valley Forge National Historical Park, Valley Forge",
-      "location": {
-        "lat": 40.101382,
-        "lng": -75.422327
-      }
-    },
-    "raw_date_string": "Feb 27, 2027",
-    "attributes": {
-      "category": "Art & Culture",
-      "vibes": [
-        "Free",
-        "History"
-      ],
-      "price": "Free",
-      "time": "10:00 AM - 4:00 PM"
-    },
-    "media": {
-      "image": ""
-    },
-    "action_link": "https://www.nps.gov/planyourvisit/event-details.htm?id=05245961-AF0A-9589-11F36141A19BA766"
   }
 ]
